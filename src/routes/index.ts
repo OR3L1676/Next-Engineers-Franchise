@@ -1,6 +1,7 @@
 import { createBrowserRouter } from "react-router-dom";
-import React from "react";
-import Layout from "../layout/layout.tsx";
+import React, { type ReactNode } from "react";
+import HomePage from "../pages/home/HomePage.tsx";
+import Layout from "../layout/Layout.tsx";
 
 export const router = createBrowserRouter([
   {
@@ -12,7 +13,7 @@ export const router = createBrowserRouter([
       "error while showing the page"
     ),
     children: [
-      { index: true, element: React.createElement("div", null, "home page") },
+      { index: true, element: React.createElement(HomePage) },
       {
         path: "progress",
         element: React.createElement("div", null, "progress page"),
