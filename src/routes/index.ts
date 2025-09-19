@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router-dom";
-import React, { type ReactNode } from "react";
+import React from "react";
 import HomePage from "../pages/home/HomePage.tsx";
 import Layout from "../layout/Layout.tsx";
 

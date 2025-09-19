@@ -1,5 +1,5 @@
 import { useTheme } from "@mui/material";
-import background from "../assets/header/Next-Engineers-Background.avif";
+import background from "../assets/homepage/Next-Engineers-Background.avif";
 
 export const backgroundNext = (_color: "primary" | "secondary") => {
   const theme = useTheme();

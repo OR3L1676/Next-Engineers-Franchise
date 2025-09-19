@@ -1,6 +1,7 @@
 import { Box } from "@mui/material";
 import Summery from "./Summery";
 import background from "../../assets/header/Next-Engineers-Background.avif";
+import Interview from "./Interview";
 
 const HomePage = () => {
   console.log("backgroundNext called with color:", background);
@@ -12,7 +13,8 @@ const HomePage = () => {
         width: "100%",
       }}
     >
-      <Summery backgroundType="primary" />
+      <Summery />
+      <Interview />
     </Box>
   );
 };
