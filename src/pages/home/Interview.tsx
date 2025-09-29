@@ -17,7 +17,7 @@ const Interview = () => {
         sx={{
           display: "grid",
           gridTemplateColumns: {
-            lg: "minmax(400px, 1fr) 600px",
+            lg: "minmax(400px, 1fr) 800px",
             md: "minmax(400px, 1fr) 400px",
             sm: "1fr",
             xs: "1fr",
@@ -29,13 +29,13 @@ const Interview = () => {
             width: "100%",
             display: "flex",
             justifyContent: "center",
-            backgroundColor: "gray",
           }}
         >
           <img
             style={{
               width: "650px",
               height: "auto",
+              objectFit: "cover",
             }}
             src={movingModel}
           />
@@ -52,6 +52,7 @@ const Interview = () => {
             color="primary.main"
             fontSize={{ lg: "29px", md: "25px", sm: "20px", xs: "15px" }}
             fontWeight={600}
+            marginLeft={"10px"}
             maxWidth={{ lg: "460px", md: "400px", sm: "350px", xs: "400px" }}
           >
             Îmbunătățiți cunoștințele și abilitățile de învățare ale copiilor
@@ -62,16 +63,16 @@ const Interview = () => {
               <Typography
                 color="textPrimary"
                 fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
-                fontWeight={500}
+                fontWeight={300}
+                fontFamily={"Arial, Helvetica, sans-serif"}
                 maxWidth={{
                   lg: "510px",
                   md: "460px",
                   sm: "410px",
                   xs: "360px",
                 }}
-                key={text}
                 margin={0}
-                padding={0}
+                key={text}
               >
                 {text}
               </Typography>

@@ -1,11 +1,9 @@
 import { Box } from "@mui/material";
 import Summery from "./Summery";
-import background from "../../assets/header/Next-Engineers-Background.avif";
 import Interview from "./Interview";
+import OurMethodology from "./OurMethodology";
 
 const HomePage = () => {
-  console.log("backgroundNext called with color:", background);
-
   return (
     <Box
       sx={{
@@ -15,6 +13,7 @@ const HomePage = () => {
     >
       <Summery />
       <Interview />
+      <OurMethodology />
     </Box>
   );
 };
