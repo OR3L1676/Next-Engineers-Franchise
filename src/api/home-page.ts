@@ -1,8 +1,9 @@
-import { useQuery } from "@tanstack/react-query";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import img1 from "../assets/homepage/our-methodology/תמונה-שבועז-הכין-עם-טישטוש-של-החוברת-בעברית.jpg";
 import img2 from "../assets/homepage/our-methodology/ילד-מחייך-לאליה.jpg";
 import img3 from "../assets/homepage/our-methodology/משחק-פרצופים.jpg";
 import img4 from "../assets/homepage/our-methodology/DSC_6388.avif";
+import { createItem } from "./api";
 
 type CardContent = {
   title: string;
@@ -48,6 +49,30 @@ export const useOurMethodology = () => {
     queryFn: async () => {
       await new Promise((resolve) => setTimeout(resolve, 100));
       return cardContent;
+    },
+  });
+};
+
+export const useContactUsMut = () => {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: async ({
+      ...args
+    }: {
+      firstName: string;
+      lastName: string;
+      phone: string;
+      email: string;
+      address: string;
+      message: string;
+    }) => {
+      await createItem("contact-us", {
+        args,
+      });
+      return cardContent;
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ["contact-us"] });
     },
   });
 };

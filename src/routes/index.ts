@@ -26,6 +26,12 @@ export const router = createBrowserRouter([
         path: "contact",
         element: React.createElement("div", null, "contact page"),
       },
+
+      // franchaisees routes
+      {
+        path: ":franchiseName/*",
+        element: React.createElement("div", null, "franchaisees page"),
+      },
     ],
   },
 ]);

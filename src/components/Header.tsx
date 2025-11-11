@@ -22,6 +22,7 @@ const Header = () => {
         justifyContent: "center",
         alignItems: "center",
         height: "100%",
+        width: "100%",
       }}
     >
       <Box
@@ -57,6 +58,7 @@ const Header = () => {
             justifyContent: "space-between",
             alignItems: "center",
             gap: "20px",
+            width: "100%",
           }}
         >
           {navigateButtons.map((button) => (

@@ -17,7 +17,7 @@ const Interview = () => {
         sx={{
           display: "grid",
           gridTemplateColumns: {
-            lg: "minmax(400px, 1fr) 800px",
+            lg: "minmax(400px, 1fr) 700px",
             md: "minmax(400px, 1fr) 400px",
             sm: "1fr",
             xs: "1fr",
@@ -26,14 +26,14 @@ const Interview = () => {
       >
         <Box
           sx={{
-            width: "100%",
+            width: { lg: "650px", md: "500px", sm: "100%", xs: "100%" },
             display: "flex",
             justifyContent: "center",
           }}
         >
           <img
             style={{
-              width: "650px",
+              width: "100%",
               height: "auto",
               objectFit: "cover",
             }}
@@ -45,6 +45,7 @@ const Interview = () => {
             width: "100%",
             display: "flex",
             flexDirection: "column",
+            alignItems: "center",
             gap: "40px",
           }}
         >

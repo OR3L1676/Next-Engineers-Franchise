@@ -17,7 +17,7 @@ const Layout = () => {
           position: "fixed",
           top: 0,
           left: 0,
-          width: "100vw",
+          width: "100%",
           height: "130px",
           borderBottom: "1px solid gray",
           backgroundColor: "white",
