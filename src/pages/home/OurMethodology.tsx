@@ -1,10 +1,10 @@
 import PartContainer from "../../components/PartContainer";
 import { Box, Typography } from "@mui/material";
 import Card from "../../components/Card";
-import { useOurMethodology } from "../../api/home-page";
+import { useOurMethodologyQuery } from "../../api/home-page";
 
 const OurMethodology = () => {
-  const { data: cardContent, isLoading } = useOurMethodology();
+  const { data: cardContent, isLoading } = useOurMethodologyQuery();
   if (isLoading) {
     return <div>Loading...</div>;
   }

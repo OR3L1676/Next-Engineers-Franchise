@@ -4,6 +4,8 @@ import img2 from "../assets/homepage/our-methodology/ילד-מחייך-לאלי�
 import img3 from "../assets/homepage/our-methodology/משחק-פרצופים.jpg";
 import img4 from "../assets/homepage/our-methodology/DSC_6388.avif";
 import { createItem } from "./api";
+import type { Languages } from "../types/general";
+import { homePageContentSwitch } from "../pages/home/page-content-switch/page-content-switch";
 
 type CardContent = {
   title: string;
@@ -43,12 +45,22 @@ const cardContent: CardContent[] = [
   },
 ];
 
-export const useOurMethodology = () => {
+export const useOurMethodologyQuery = () => {
   return useQuery({
     queryKey: ["our-methodology"],
     queryFn: async () => {
       await new Promise((resolve) => setTimeout(resolve, 100));
       return cardContent;
+    },
+  });
+};
+
+export const useHomePageQuery = ({ lang }: { lang: Languages }) => {
+  return useQuery({
+    queryKey: ["home-page"],
+    queryFn: async () => {
+      await new Promise((resolve) => setTimeout(resolve, 100));
+      return homePageContentSwitch(lang);
     },
   });
 };

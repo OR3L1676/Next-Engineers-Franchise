@@ -1,8 +1,12 @@
 import { Box, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
 import movingModel from "../../assets/homepage/moving_model.gif";
+import { HomePageContext } from "../../context/homePageContext";
+import { useContext } from "react";
 
 const Interview = () => {
+  const homePage = useContext(HomePageContext);
+  const Summery = homePage?.data.Summery;
   const texts: string[] = [
     "Metoda noastră unică de predare le permite copiilor să învețe cu plăcere și să își dezvolte abilitățile. În programele noastre, copiii studiază concepte fundamentale din fizică, inginerie și matematică (STEAM), precum și multe alte domenii importante și interesante. Le oferim elevilor noștri o oportunitate unică de a aplica principiile educației STEAM într-un mod practic și creativ.",
     "Elevii noștri proiectează, construiesc și experimentează cu structuri și mecanisme diverse, ceea ce le permite să exploreze soluționarea problemelor din viața reală și să își dezvolte gândirea critică. Această abordare practică nu doar că îmbunătățește cunoștințele academice, ci și stimulează creativitatea, munca în echipă și abilitățile de comunicare.",
@@ -57,7 +61,7 @@ const Interview = () => {
             maxWidth={{ lg: "460px", md: "400px", sm: "350px", xs: "400px" }}
           >
             Îmbunătățiți cunoștințele și abilitățile de învățare ale copiilor
-            dumneavoastră cu programele "Inginerii generației viitoare"
+            dumneavoastră cu programele "Inginerii generației viitoare
           </Typography>
           <Box>
             {texts.map((text) => (

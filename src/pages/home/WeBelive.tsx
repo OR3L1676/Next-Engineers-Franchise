@@ -1,4 +1,4 @@
-import { Box, Typography, Divider, Stack } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
 import webeliveImage from "../../assets/homepage/we-belive/kids_with_models.avif";
 

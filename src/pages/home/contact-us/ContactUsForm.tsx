@@ -1,17 +1,5 @@
-import { useState } from "react";
 import { useForm, type SubmitHandler, Controller } from "react-hook-form";
-import axios from "axios";
-import {
-  Box,
-  Button,
-  Grid,
-  IconButton,
-  TextField,
-  Typography,
-  Snackbar,
-  Alert,
-  Stack,
-} from "@mui/material";
+import { Box, Button, Grid, IconButton, Stack } from "@mui/material";
 import {
   FaFacebook,
   FaInstagram,
@@ -22,7 +10,11 @@ import {
 import { toastify } from "../../../components/CustomToast";
 import TextFieldForm from "../../../components/form/TextFieldForm";
 import { useContactUsMut } from "../../../api/home-page";
-import type { ContactUsFormData } from "./contact-us-form-schema";
+import {
+  contactUsFormSchema,
+  type ContactUsFormData,
+} from "./contact-us-form-schema";
+import { zodResolver } from "@hookform/resolvers/zod";
 
 interface ContactFormInputs {
   firstName?: string;
@@ -48,7 +40,7 @@ const ContactUsForm = () => {
       address: "",
       message: "",
     },
-    resolver: 
+    resolver: zodResolver(contactUsFormSchema),
   });
 
   const { mutate: submitForm } = useContactUsMut();
