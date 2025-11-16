@@ -57,8 +57,9 @@ const Interview = () => {
             {header}
           </Typography>
           <Box>
-            {body?.map((text) => (
+            {body?.map((text, index) => (
               <Typography
+                key={index}
                 color="textPrimary"
                 fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
                 fontWeight={300}
@@ -70,7 +71,6 @@ const Interview = () => {
                   xs: "360px",
                 }}
                 margin={0}
-                key={text}
               >
                 {text}
               </Typography>

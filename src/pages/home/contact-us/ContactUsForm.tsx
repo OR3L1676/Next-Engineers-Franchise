@@ -15,6 +15,8 @@ import {
   type ContactUsFormData,
 } from "./contact-us-form-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
+import { useContext } from "react";
+import { HomePageContext } from "../../../context/homePageContext";
 
 interface ContactFormInputs {
   firstName?: string;
@@ -44,14 +46,18 @@ const ContactUsForm = () => {
   });
 
   const { mutate: submitForm } = useContactUsMut();
-  const inputsArray = [
-    { label: "שם פרטי", name: "firstName", required: false },
-    { label: "שם משפחה", name: "lastName", required: false },
-    { label: "כתובת מייל", name: "email", required: true },
-    { label: "טלפון", name: "phoneNumber", required: true },
-    { label: "כתובת", name: "address", required: false },
-    { label: "הודעה", name: "message", required: false },
-  ];
+  // const inputsArray = [
+  //   { label: "שם פרטי", name: "firstName", required: false },
+  //   { label: "שם משפחה", name: "lastName", required: false },
+  //   { label: "כתובת מייל", name: "email", required: true },
+  //   { label: "טלפון", name: "phoneNumber", required: true },
+  //   { label: "כתובת", name: "address", required: false },
+  //   { label: "הודעה", name: "message", required: false },
+  // ];
+  const HomePage = useContext(HomePageContext);
+  const ContactUs = HomePage?.data.ContactUs;
+  const formInputs = ContactUs?.formInputs;
+
   const onSubmit: SubmitHandler<ContactFormInputs> = async (data) => {
     try {
       const cleaned = {
@@ -98,7 +104,7 @@ const ContactUsForm = () => {
       }}
     >
       <Grid container spacing={3}>
-        {inputsArray.map((input) => (
+        {formInputs?.map((input) => (
           <Grid
             size={input.name === "message" || input.name === "address" ? 12 : 6}
             key={input.name}
