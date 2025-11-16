@@ -2,8 +2,15 @@ import { Box, Typography } from "@mui/material";
 import contactImge from "../../../assets/homepage/contact-us-imge.avif";
 import ContactUsForm from "./ContactUsForm";
 import contactusformimage from "../../../assets/homepage/contact-us-form-image.webp";
+import { HomePageContext } from "../../../context/homePageContext";
+import { useContext } from "react";
 
 const ContactUsPage = () => {
+  const homePage = useContext(HomePageContext);
+  const ContactUs = homePage?.data.ContactUs;
+  const header = ContactUs?.header;
+  const subHeader = ContactUs?.subHeader;
+  const body = ContactUs?.body;
   return (
     <Box
       sx={{
@@ -46,7 +53,7 @@ const ContactUsPage = () => {
             textAlign="center"
             marginY={0}
           >
-            ?אז למה אתם מחכים
+            {header}
           </Typography>
           <Typography
             color="rgb(59, 196, 2)"
@@ -56,7 +63,7 @@ const ContactUsPage = () => {
             marginBottom={"20px"}
             textAlign="center"
           >
-            !הצטרפו למשפחה שלנו
+            {subHeader}
           </Typography>
           <Typography
             color="primary.main"
@@ -65,10 +72,9 @@ const ContactUsPage = () => {
             variant="body1"
             marginBottom={"20px"}
             textAlign="right"
+            whiteSpace={"pre-line"}
           >
-            יצירת קשר <br />
-            רשת מהנדסי הדור הבא <br />
-            nextengineers@gmail.com :מייל
+            {body}
           </Typography>
         </Box>
         <Box

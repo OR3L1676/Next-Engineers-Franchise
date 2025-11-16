@@ -1,7 +1,7 @@
 import { createBrowserRouter } from "react-router-dom";
 import React from "react";
+import Layout from "../layout/layout.tsx";
 import HomePage from "../pages/home/HomePage.tsx";
-import Layout from "../layout/Layout.tsx";
 
 export const router = createBrowserRouter([
   {

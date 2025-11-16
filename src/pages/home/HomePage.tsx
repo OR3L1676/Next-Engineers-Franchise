@@ -21,7 +21,7 @@ const HomePage = () => {
     return <div>Error loading home page data</div>;
   }
 
-  if (!isLoading || !homePageData) {
+  if (isLoading || !homePageData) {
     return <div>Loading...</div>;
   }
 

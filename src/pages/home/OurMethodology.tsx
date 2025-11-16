@@ -2,12 +2,20 @@ import PartContainer from "../../components/PartContainer";
 import { Box, Typography } from "@mui/material";
 import Card from "../../components/Card";
 import { useOurMethodologyQuery } from "../../api/home-page";
+import { HomePageContext } from "../../context/homePageContext";
+import { useContext } from "react";
 
 const OurMethodology = () => {
-  const { data: cardContent, isLoading } = useOurMethodologyQuery();
-  if (isLoading) {
-    return <div>Loading...</div>;
-  }
+  // const { data: cardContent, isLoading } = useOurMethodologyQuery();
+
+  const homePage = useContext(HomePageContext);
+  const OurMethodology = homePage?.data.OurMethodology;
+  const header = OurMethodology?.header;
+  const body = OurMethodology?.body;
+  const cards = OurMethodology?.cards;
+  // if (isLoading) {
+  //   return <div>Loading...</div>;
+  // }
   return (
     <PartContainer backgroundType="primary">
       <Box
@@ -28,16 +36,19 @@ const OurMethodology = () => {
           fontWeight={600}
           maxWidth={{ lg: "800px", md: "600px", sm: "400px", xs: "300px" }}
         >
-          Our methodology
+          {header}
         </Typography>
         <Typography
           color="primary.contrastText"
           fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
           fontWeight={500}
           maxWidth={{ lg: "800px", md: "600px", sm: "400px", xs: "300px" }}
+          whiteSpace={"pre-line"}
+          lineHeight={0.8}
         >
-          The common ground for all our programs is the teaching methods.
-          <br /> our teaching method is based on four principals:
+          {/* The common ground for all our programs is the teaching methods.
+          <br /> our teaching method is based on four principals: */}
+          {body}
         </Typography>
 
         <Box
@@ -55,7 +66,7 @@ const OurMethodology = () => {
             marginTop: "20px",
           }}
         >
-          {cardContent?.map((content, index) => (
+          {cards?.map((content, index) => (
             <Card
               key={index}
               img={content.img}

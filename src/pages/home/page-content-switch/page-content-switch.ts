@@ -35,7 +35,7 @@ const RON = {
   OurMethodology: {
     header: "Our methodology",
     body: `The common ground for all our programs is the teaching methods.
-          <br /> our teaching method is based on four principals:`,
+          \n our teaching method is based on four principals:`,
     cards: [
       {
         title: "Învățare autonomă:",
@@ -81,6 +81,11 @@ const RON = {
               conținuturilor educaționale și a abilităților de gândire.`,
     image: webeliveImage,
     video: "https://www.youtube.com/embed/Z-CiJWCAUP8",
+  },
+  ContactUs: {
+    header: "Deci, ce mai aștepți? Hai să începem!",
+    subHeader: "Alătură-te familiei noastre!",
+    body: "Contactați-ne \n Rețeaua Inginerii Generației Viitoare \n nextengineers@gmail.com :Email",
   },
 } as const;
 
