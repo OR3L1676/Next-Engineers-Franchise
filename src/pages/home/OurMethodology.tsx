@@ -1,7 +1,6 @@
 import PartContainer from "../../components/PartContainer";
 import { Box, Typography } from "@mui/material";
 import Card from "../../components/Card";
-import { useOurMethodologyQuery } from "../../api/home-page";
 import { HomePageContext } from "../../context/homePageContext";
 import { useContext } from "react";
 

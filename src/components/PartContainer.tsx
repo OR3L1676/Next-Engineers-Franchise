@@ -1,15 +1,19 @@
-import { type ReactNode } from "react";
+import type { ReactNode, CSSProperties } from "react";
 import type { BackgroundType } from "../types/general";
 import { backgroundNext } from "../tools/backgroundNext";
 
 type Props = {
   backgroundType?: BackgroundType["backgroundType"];
   children: ReactNode;
-};
+} & CSSProperties;
 
-const PartContainer = ({ backgroundType = "primary", children }: Props) => {
+const PartContainer = ({
+  backgroundType = "primary",
+  children,
+  ...css
+}: Props) => {
   return (
-    <div style={{ ...backgroundNext(backgroundType), padding: "40px" }}>
+    <div style={{ padding: "40px", ...css, ...backgroundNext(backgroundType) }}>
       {children}
     </div>
   );

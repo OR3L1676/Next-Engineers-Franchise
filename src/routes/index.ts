@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router-dom";
 import React from "react";
 import Layout from "../layout/layout.tsx";
 import HomePage from "../pages/home/HomePage.tsx";
+import PlansPage from "../pages/plans/Plans.tsx";
 
 export const router = createBrowserRouter([
   {
@@ -16,7 +17,7 @@ export const router = createBrowserRouter([
       { index: true, element: React.createElement(HomePage) },
       {
         path: "progress",
-        element: React.createElement("div", null, "progress page"),
+        element: React.createElement(PlansPage),
       },
       {
         path: "workshops",
