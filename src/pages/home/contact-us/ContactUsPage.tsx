@@ -2,15 +2,15 @@ import { Box, Typography } from "@mui/material";
 import contactImge from "../../../assets/homepage/contact-us-imge.avif";
 import ContactUsForm from "./ContactUsForm";
 import contactusformimage from "../../../assets/homepage/contact-us-form-image.webp";
-import { HomePageContext } from "../../../context/homePageContext";
-import { useContext } from "react";
+import { ContactUsFormInputs } from "./contact-us-form-inputs";
 
 const ContactUsPage = () => {
-  const homePage = useContext(HomePageContext);
-  const ContactUs = homePage?.data.ContactUs;
-  const header = ContactUs?.header;
-  const subHeader = ContactUs?.subHeader;
-  const body = ContactUs?.body;
+  // const homePage = useContext(HomePageContext);
+  // const ContactUs = homePage?.data;
+  // const header = ContactUs?.header;
+  // const subHeader = ContactUs?.subHeader;
+  // const body = ContactUs?.body;
+  const { header, body, subHeader } = ContactUsFormInputs;
   return (
     <Box
       sx={{

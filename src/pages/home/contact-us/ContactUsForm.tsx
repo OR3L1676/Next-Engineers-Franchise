@@ -1,4 +1,4 @@
-import { useForm, type SubmitHandler, Controller } from "react-hook-form";
+import { useForm, type SubmitHandler } from "react-hook-form";
 import { Box, Button, Grid, IconButton, Stack } from "@mui/material";
 import {
   FaFacebook,
@@ -17,6 +17,7 @@ import {
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useContext } from "react";
 import { HomePageContext } from "../../../context/homePageContext";
+import { ContactUsFormInputs } from "./contact-us-form-inputs";
 
 interface ContactFormInputs {
   firstName?: string;
@@ -54,9 +55,7 @@ const ContactUsForm = () => {
   //   { label: "כתובת", name: "address", required: false },
   //   { label: "הודעה", name: "message", required: false },
   // ];
-  const HomePage = useContext(HomePageContext);
-  const ContactUs = HomePage?.data.ContactUs;
-  const formInputs = ContactUs?.formInputs;
+  const formInputs = ContactUsFormInputs?.formInputs;
 
   const onSubmit: SubmitHandler<ContactFormInputs> = async (data) => {
     try {
