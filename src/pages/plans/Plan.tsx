@@ -135,6 +135,7 @@ const Plan = ({
                 whiteSpace: "pre-line",
                 direction: "rtl",
                 textAlign: "justify",
+                lineHeight: 1.2,
               }}
             >
               {programDes}

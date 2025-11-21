@@ -7,6 +7,8 @@ import "react-toastify/dist/ReactToastify.css";
 import App from "./App.tsx";
 import CustomToast from "./components/CustomToast.tsx";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import "i18next";
+import "./i18n/i18n.ts";
 
 const queryClient = new QueryClient();
 

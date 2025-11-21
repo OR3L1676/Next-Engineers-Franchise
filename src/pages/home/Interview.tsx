@@ -3,12 +3,14 @@ import PartContainer from "../../components/PartContainer";
 import movingModel from "../../assets/homepage/moving_model.gif";
 import { HomePageContext } from "../../context/homePageContext";
 import { useContext } from "react";
+import { useTranslation } from "react-i18next";
 
 const Interview = () => {
-  const homePage = useContext(HomePageContext);
-  const Interview = homePage?.data.Interview;
-  const header = Interview?.header;
-  const body = Interview?.body;
+  const { t } = useTranslation("home");
+  // const homePage = useContext(HomePageContext);
+  const body = t("Interview.body", { returnObjects: true }) as string[];
+  const header = t("Interview.header");
+
   return (
     <PartContainer backgroundType="secondary">
       <Box

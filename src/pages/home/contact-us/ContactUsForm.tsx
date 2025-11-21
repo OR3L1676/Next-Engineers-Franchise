@@ -15,8 +15,6 @@ import {
   type ContactUsFormData,
 } from "./contact-us-form-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useContext } from "react";
-import { HomePageContext } from "../../../context/homePageContext";
 import { ContactUsFormInputs } from "./contact-us-form-inputs";
 
 interface ContactFormInputs {

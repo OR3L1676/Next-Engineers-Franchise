@@ -1,8 +1,14 @@
 import { Box, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
 import webeliveImage from "../../assets/homepage/we-belive/kids_with_models.avif";
+import { useTranslation } from "react-i18next";
 
 const WeBelive = () => {
+  const { t } = useTranslation("home");
+  const header = t("WeBelive.header");
+  const body = t("WeBelive.body");
+  const image = t("WeBelive.image");
+  const video = t("WeBelive.video");
   return (
     <PartContainer backgroundType="secondary">
       <Box

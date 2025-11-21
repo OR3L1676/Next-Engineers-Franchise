@@ -3,10 +3,14 @@ import { Box, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
 import { useContext } from "react";
 import { HomePageContext } from "../../context/homePageContext";
+import { useTranslation } from "react-i18next";
 
 const Summery = () => {
-  const homePage = useContext(HomePageContext);
-  const Summery = homePage?.data.Summery;
+  // const homePage = useContext(HomePageContext);
+  // const Summery = homePage?.data.Summery;
+  const { t } = useTranslation("home");
+  const header = t("Summery.header");
+  const body = t("Summery.body");
   return (
     <PartContainer backgroundType="primary">
       <Box
@@ -25,7 +29,7 @@ const Summery = () => {
           marginBottom="20px"
           maxWidth={{ lg: "800px", md: "700px", sm: "500px", xs: "450px" }}
         >
-          {Summery?.header}
+          {header}
         </Typography>
         <Typography
           fontSize={{ lg: "16px", md: "16px", sm: "14px", xs: "12px" }}
@@ -34,7 +38,7 @@ const Summery = () => {
           fontWeight={500}
           maxWidth={{ lg: "850px", md: "750px", sm: "600px", xs: "500px" }}
         >
-          {Summery?.body}
+          {body}
         </Typography>
       </Box>
     </PartContainer>

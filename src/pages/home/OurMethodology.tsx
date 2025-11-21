@@ -3,15 +3,21 @@ import { Box, Typography } from "@mui/material";
 import Card from "../../components/Card";
 import { HomePageContext } from "../../context/homePageContext";
 import { useContext } from "react";
+import { useTranslation } from "react-i18next";
 
 const OurMethodology = () => {
   // const { data: cardContent, isLoading } = useOurMethodologyQuery();
-
-  const homePage = useContext(HomePageContext);
-  const OurMethodology = homePage?.data.OurMethodology;
-  const header = OurMethodology?.header;
-  const body = OurMethodology?.body;
-  const cards = OurMethodology?.cards;
+  const { t } = useTranslation("home");
+  // const homePage = useContext(HomePageContext);
+  // const OurMethodology = homePage?.data.OurMethodology;
+  const header = t("OurMethodology.header");
+  const body = t("OurMethodology.body");
+  const cards = t("OurMethodology.cards", { returnObjects: true }) as {
+    title: string;
+    description: string;
+    img: string;
+    color: string;
+  }[];
   // if (isLoading) {
   //   return <div>Loading...</div>;
   // }
