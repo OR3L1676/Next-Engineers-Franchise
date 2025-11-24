@@ -1,8 +1,6 @@
 import PartContainer from "../../components/PartContainer";
 import { Box, Typography } from "@mui/material";
 import Card from "../../components/Card";
-import { HomePageContext } from "../../context/homePageContext";
-import { useContext } from "react";
 import { useTranslation } from "react-i18next";
 
 const OurMethodology = () => {

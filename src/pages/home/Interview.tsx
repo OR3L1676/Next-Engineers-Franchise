@@ -1,8 +1,6 @@
 import { Box, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
 import movingModel from "../../assets/homepage/moving_model.gif";
-import { HomePageContext } from "../../context/homePageContext";
-import { useContext } from "react";
 import { useTranslation } from "react-i18next";
 
 const Interview = () => {

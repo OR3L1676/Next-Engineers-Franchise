@@ -15,7 +15,7 @@ import {
   type ContactUsFormData,
 } from "./contact-us-form-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { ContactUsFormInputs } from "./contact-us-form-inputs";
+import { t } from "i18next";
 
 interface ContactFormInputs {
   firstName?: string;
@@ -25,6 +25,12 @@ interface ContactFormInputs {
   address?: string;
   message?: string;
 }
+
+type FormInput = {
+  label: string;
+  name: keyof ContactFormInputs;
+  required: boolean;
+};
 
 const ContactUsForm = () => {
   const {
@@ -53,7 +59,11 @@ const ContactUsForm = () => {
   //   { label: "כתובת", name: "address", required: false },
   //   { label: "הודעה", name: "message", required: false },
   // ];
-  const formInputs = ContactUsFormInputs?.formInputs;
+  // const formInputs = ContactUsFormInputs?.formInputs;
+  const formInputs = t("ContactuUs.formInputs", {
+    returnObjects: true,
+  }) as FormInput[];
+  console.log({ formInputs });
 
   const onSubmit: SubmitHandler<ContactFormInputs> = async (data) => {
     try {

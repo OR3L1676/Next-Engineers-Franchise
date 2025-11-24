@@ -42,9 +42,7 @@ const WeBelive = () => {
               fontWeight={600}
               textAlign={"left"}
             >
-              Credem într-o învățare <br />
-              experimentală, plăcută și <br />
-              provocatoare
+              {header}
             </Typography>
             <Typography
               color="text.primary"
@@ -52,14 +50,7 @@ const WeBelive = () => {
               fontWeight={500}
               textAlign={"left"}
             >
-              Credem în învățarea prin experimentare – un proces care dezvoltă
-              în copii pasiunea pentru cunoaștere, îmbogățește experiența de
-              învățare și le stimulează creativitatea, gândirea critică și
-              capacitatea de a învăța autonom. Particularitatea programului
-              nostru constă în faptul că reușește să „atingă” fiecare elev,
-              valorificând dorința naturală a copiilor de a se juca, construi și
-              crea, transformând acest impuls într-un instrument de integrare a
-              conținuturilor educaționale și a abilităților de gândire.
+              {body}
             </Typography>
           </Box>
           <Box>
@@ -94,7 +85,7 @@ const WeBelive = () => {
         <iframe
           width="94%"
           height="530"
-          src="https://www.youtube.com/embed/Z-CiJWCAUP8"
+          src={video}
           title="YouTube video player"
           frameBorder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

@@ -43,9 +43,22 @@
     ]
   },
   "WeBelive": {
-    "header": "Credem într-o învățare <br /> experimentală, plăcută și <br /> provocatoare",
+    "header": "Credem într-o învățare experimentală, plăcută și provocatoare",
     "body": "Credem în învățarea prin experimentare – un proces care dezvoltă în copii pasiunea pentru cunoaștere, îmbogățește experiența de învățare și le stimulează creativitatea, gândirea critică și capacitatea de a învăța autonom. Particularitatea programului nostru constă în faptul că reușește să „atingă” fiecare elev, valorificând dorința naturală a copiilor de a se juca, construi și crea, transformând acest impuls într-un instrument de integrare a conținuturilor educaționale și a abilităților de gândire.",
     "image": "webeliveImage",
     "video": "https://www.youtube.com/embed/Z-CiJWCAUP8"
+  },
+  "ContactuUs": {
+    "header": "Deci, ce mai aștepți? Hai să începem!",
+    "subHeader": "Alătură-te familiei noastre!",
+    "body": "Contactați-ne \n Rețeaua Inginerii Generației Viitoare \n nextengineers@gmail.com :Email",
+    "formInputs": [
+      { "label": "Prenume", "name": "firstName", "required": false },
+      { "label": "Nume", "name": "lastName", "required": false },
+      { "label": "Adresă de email", "name": "email", "required": true },
+      { "label": "Telefon", "name": "phoneNumber", "required": true },
+      { "label": "Adresă", "name": "address", "required": false },
+      { "label": "Mesaj", "name": "message", "required": false }
+    ]
   }
 }
