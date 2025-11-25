@@ -1,13 +1,19 @@
 import { Box, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
-import movingModel from "../../assets/homepage/moving_model.gif";
 import { useTranslation } from "react-i18next";
+import images from "../../assets/images";
 
 const Interview = () => {
   const { t } = useTranslation("home");
   // const homePage = useContext(HomePageContext);
   const body = t("Interview.body", { returnObjects: true }) as string[];
   const header = t("Interview.header");
+
+  const {
+    homePage: {
+      Interview: { movingModel },
+    },
+  } = images;
 
   return (
     <PartContainer backgroundType="secondary">

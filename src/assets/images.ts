@@ -1,0 +1,76 @@
+import aboutUsImage from "./about-us/03355b_333b5e4c885b4babba52d71e11a0e7fa~mv2-75dfa008.webp";
+import headerImage from "./header/גרסת RGB לדיגיטיל - לוגו  עגול פרוס באנגלית-01.avif";
+
+import contactUsImage from "./homepage/contact-us-imge.avif";
+import nextEngineersBg from "./homepage/Next-Engineers-Background.avif";
+
+/* our-methodology */
+import om_dsc6388 from "./homepage/our-methodology/DSC_6388.avif";
+import om_kid_smile from "./homepage/our-methodology/ילד-מחייך-לאליה.jpg";
+import om_faces from "./homepage/our-methodology/משחק-פרצופים.jpg";
+import om_shavuaz from "./homepage/our-methodology/תמונה-שבועז-הכין-עם-טישטוש-של-החוברת-בעברית.jpg";
+
+/* we-belive */
+import weBelieveImage from "./homepage/we-belive/kids_with_models.avif";
+
+/* plans (backgrounds + logos) */
+import mamageniusBackground from "./plans-src/mamageniusbackground.webp";
+import crazyInventorsBackground from "./plans-src/crazyinventorsbackground.webp";
+import inventorsSquaredBackground from "./plans-src/inventorsquaredbackground1.webp";
+import robologieBackground from "./plans-src/robologiebackground.webp";
+import firstGradeBackground from "./plans-src/firstgradebackground.webp";
+import secondGradeBackground from "./plans-src/secondgradebackground.webp";
+
+/* plans logos (filenames include Hebrew) */
+import mamageniusLogo from "./plans-src/גאון_של_אמא.webp";
+import crazyInventorsLogo from "./plans-src/ממציאים_משוגעים.webp";
+import inventorsSquaredLogo from "./plans-src/ממציאים_בריבוע.webp";
+import robologieLogo from "./plans-src/רובולוגי.webp";
+import firstGradesLogo from "./plans-src/תלן.webp";
+import movingModel from "./homepage/moving_model.gif";
+/* export structured by page */
+export const images = {
+  header: {
+    headerImage,
+  },
+  aboutUsPage: {
+    aboutUsImage,
+  },
+  contactUs: {
+    contactUsImage,
+  },
+  homePage: {
+    nextEngineersBg,
+    ourMethodology: {
+      DSC_6388: om_dsc6388,
+      kidSmile: om_kid_smile,
+      faces: om_faces,
+      shavuaz: om_shavuaz,
+    },
+    weBelive: {
+      weBelieveImage,
+    },
+    Interview: {
+      movingModel,
+    },
+  },
+  plans: {
+    backgrounds: {
+      mamageniusBackground,
+      crazyInventorsBackground,
+      inventorsSquaredBackground,
+      robologieBackground,
+      firstGradeBackground,
+      secondGradeBackground,
+    },
+    logos: {
+      mamageniusLogo,
+      crazyInventorsLogo,
+      inventorsSquaredLogo,
+      robologieLogo,
+      firstGradesLogo,
+    },
+  },
+};
+
+export default images;

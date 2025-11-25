@@ -1,8 +1,5 @@
 import { Box, Typography } from "@mui/material";
-
 import PartContainer from "../../components/PartContainer";
-import { useContext } from "react";
-import { HomePageContext } from "../../context/homePageContext";
 import { useTranslation } from "react-i18next";
 
 const Summery = () => {

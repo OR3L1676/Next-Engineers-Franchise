@@ -3,15 +3,6 @@ import { createItem } from "./api";
 import type { Languages } from "../types/general";
 import { homePageContentSwitch } from "../pages/home/page-content-switch/page-content-switch";
 
-export const useOurMethodologyQuery = () => {
-  return useQuery({
-    queryKey: ["our-methodology"],
-    queryFn: async () => {
-      await new Promise((resolve) => setTimeout(resolve, 100));
-    },
-  });
-};
-
 export const useHomePageQuery = ({ lang }: { lang: Languages }) => {
   return useQuery({
     queryKey: ["home-page"],

@@ -2,6 +2,7 @@ import PartContainer from "../../components/PartContainer";
 import { Box, Typography } from "@mui/material";
 import Card from "../../components/Card";
 import { useTranslation } from "react-i18next";
+import images from "../../assets/images";
 
 const OurMethodology = () => {
   // const { data: cardContent, isLoading } = useOurMethodologyQuery();
@@ -10,10 +11,12 @@ const OurMethodology = () => {
   // const OurMethodology = homePage?.data.OurMethodology;
   const header = t("OurMethodology.header");
   const body = t("OurMethodology.body");
+  const cardImages = images.homePage.ourMethodology;
+  type CardImageKey = keyof typeof cardImages;
   const cards = t("OurMethodology.cards", { returnObjects: true }) as {
     title: string;
     description: string;
-    img: string;
+    img: CardImageKey;
     color: string;
   }[];
   // if (isLoading) {
@@ -72,7 +75,7 @@ const OurMethodology = () => {
           {cards?.map((content, index) => (
             <Card
               key={index}
-              img={content.img}
+              img={cardImages[content.img]}
               content={content}
               color={content.color}
             />

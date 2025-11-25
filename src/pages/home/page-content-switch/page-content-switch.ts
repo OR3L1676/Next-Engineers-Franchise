@@ -88,11 +88,11 @@ export type HomePageType = typeof RON;
 
 export const homePageContentSwitch = (lang: Languages) => {
   switch (lang) {
-    case Languages.RON:
+    case Languages.RO:
       return RON;
-    case Languages.ENG:
+    case Languages.EN:
       return "";
-    case Languages.HEB:
+    case Languages.HE:
       return "";
 
     default:
