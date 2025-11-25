@@ -9,7 +9,7 @@ import ContactUsPage from "../home/contact-us/ContactUsPage";
 const PlansPage = () => {
   const theme = useTheme();
   const isLargeScreen = useMediaQuery(theme.breakpoints.up("md"));
-  const { data: PlansPage } = usePlansPageQuery({ lang: Languages.RON });
+  const { data: PlansPage } = usePlansPageQuery({ lang: Languages.RO });
   if (!PlansPage) {
     return <div>Loading...</div>;
   }

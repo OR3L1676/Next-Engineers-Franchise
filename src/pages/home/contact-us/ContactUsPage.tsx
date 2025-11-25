@@ -2,12 +2,13 @@ import { Box, Typography } from "@mui/material";
 import contactImge from "../../../assets/homepage/contact-us-imge.avif";
 import ContactUsForm from "./ContactUsForm";
 import contactusformimage from "../../../assets/homepage/contact-us-form-image.webp";
-import { t } from "i18next";
+import { useTranslation } from "react-i18next";
 
 const ContactUsPage = () => {
+  const { t } = useTranslation("home");
   const header = t("ContactUs.header");
-  const body = t("ContactUs.body");
   const subHeader = t("ContactUs.subHeader");
+  const body = t("ContactUs.body");
   return (
     <Box
       sx={{
@@ -64,7 +65,7 @@ const ContactUsPage = () => {
           </Typography>
           <Typography
             color="primary.main"
-            fontSize={{ lg: "1rem", md: "25px", sm: "20px", xs: "15px" }}
+            fontSize={{ lg: "1rem", md: "0.9rem", sm: "0.8rem", xs: "0.7rem" }}
             fontWeight={600}
             variant="body1"
             marginBottom={"20px"}

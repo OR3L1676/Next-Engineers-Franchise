@@ -3,8 +3,7 @@ export type BackgroundType = {
 };
 
 export enum Languages {
-  HEB = "Heb",
-  ENG = "Eng",
-  RON = "Ron",
+  HE = "he",
+  EN = "en",
+  RO = "ro",
 }
-
