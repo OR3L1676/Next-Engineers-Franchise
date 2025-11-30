@@ -5,6 +5,7 @@ import HomePage from "../pages/home/HomePage.tsx";
 import PlansPage from "../pages/plans/Plans.tsx";
 import ContactUsPage from "../pages/home/contact-us/ContactUsPage.tsx";
 import AboutUs from "../pages/about-us/AboutUs.tsx";
+import Workshop from "../pages/workshop/Workshop.tsx";
 
 export const router = createBrowserRouter([
   {
@@ -23,7 +24,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "workshops",
-        element: React.createElement("div", null, "workshops page"),
+        element: <Workshop />,
       },
       {
         path: "contact",

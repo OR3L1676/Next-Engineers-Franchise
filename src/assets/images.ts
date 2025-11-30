@@ -27,7 +27,26 @@ import crazyInventorsLogo from "./plans-src/ממציאים_משוגעים.webp";
 import inventorsSquaredLogo from "./plans-src/ממציאים_בריבוע.webp";
 import robologieLogo from "./plans-src/רובולוגי.webp";
 import firstGradesLogo from "./plans-src/תלן.webp";
+import secondGradesLogo from "./plans-src/תלן.webp";
 import movingModel from "./homepage/moving_model.gif";
+
+/* workshop logos */
+import steamWorkshopImg from "./workshop/steam_workShop.avif";
+import goldenAgeWorkshopImg from "./workshop/GOLDEN AGE EN-19-19.avif";
+import birthdayWorkshopImg from "./workshop/ENGימי_הולדת-01.avif";
+import summerCampWorkshopImg from "./workshop/ENG-קייטנות-01-01.avif";
+import teamworkWorkshopImg from "./workshop/-engעבודת_צוות-01.avif";
+import dreamBuildersWorkshopImg from "./workshop/-ENGבוני_החלומות-01.avif";
+
+/* workshop images */
+import steamWorkshop from "./workshop/steam_workShop.avif";
+import workshop_birthdayimage from "./workshop/workshop_birthdayimage.avif";
+import workshop_campsimage from "./workshop/workshop_campsimage.avif";
+import workshop_dreambuildersimage from "./workshop/workshop_dreambuildersimage.avif";
+import workshop_goldenageimage from "./workshop/workshop_goldenageimage.avif";
+import workshop_steamworkshopimage from "./workshop/workshop_steamworkshopimage.avif";
+import workshop_teamworkimage from "./workshop/workshop_teamworkimage.avif";
+
 /* export structured by page */
 export const images = {
   header: {
@@ -69,6 +88,26 @@ export const images = {
       inventorsSquaredLogo,
       robologieLogo,
       firstGradesLogo,
+      secondGradesLogo,
+    },
+  },
+  workshop: {
+    images: {
+      steamWorkshop,
+      workshop_birthdayimage,
+      workshop_campsimage,
+      workshop_dreambuildersimage,
+      workshop_goldenageimage,
+      workshop_steamworkshopimage,
+      workshop_teamworkimage,
+    },
+    logos: {
+      steamWorkshopImg,
+      goldenAgeWorkshopImg,
+      birthdayWorkshopImg,
+      summerCampWorkshopImg,
+      teamworkWorkshopImg,
+      dreamBuildersWorkshopImg,
     },
   },
 };

@@ -1,0 +1,43 @@
+{
+  "workshopTitle": "Atelier",
+  "workshopDescription": "Bine ați venit la atelierul nostru! Aici veți găsi resurse și informații pentru a vă ajuta să vă dezvoltați abilitățile și cunoștințele.",
+  "workshopvideo": "https://www.youtube.com/embed/E4yhAqNaBUw",
+  "workshops": [
+    {
+      "image": "workshop1.jpg",
+      "logo": "steamWorkshopImg",
+      "title": "STEAM THEME",
+      "description": "Our STEAM educational workshops offer a diverse range of themes designed to engage children in hands-on learning experiences. From engineering models to environmental science and creative arts, each workshop combines science, technology, engineering, arts and mathematics to inspire innovation and critical thinking. These workshops are tailored to different age groups, providing a dynamic and interactive environment where students can explore their passions and develop new skills in a collaborative setting. We also offer unique workshops where parents and children can learn together, strengthening bonds through shared exploration and creativity."
+    },
+    {
+      "image": "workshop_campsimage",
+      "logo": "summerCampWorkshopImg",
+      "title": "CAMPS",
+      "description": "Our camps are tailored for vacation periods, offering a unique blend of excitement, enjoyment, and challenge alongside science and engineering. We offer flexible options to suit different needs, ranging from individual workshops to comprehensive multi-day camps. These camps are designed to immerse participants in the exciting world of STEAM, Whether through a single workshop or an extended camp, participants can explore diverse themes, develop new skills, and enjoy a dynamic, engaging environment that promotes both education and fun."
+    },
+    {
+      "image": "workshop_birthdayimage",
+      "logo": "birthdayWorkshopImg",
+      "title": "BIRTHDAYS",
+      "description": "Our special birthday parties provide children with a delightful and exciting experience. The birthday child can choose in advance the model that the kids will build, selecting from a range of themes we’ve specifically developed for birthdays. Our parties include everything needed for a perfect celebration: social games, a challenging workshop to build an exciting motorized model, a cake ceremony, music, professional hosting, and goodie bags."
+    },
+    {
+      "image": "workshop_goldenageimage",
+      "logo": "goldenAgeWorkshopImg",
+      "title": "GOLDEN AGE",
+      "description": "Our \"Golden Age\" program is specifically designed for elderly individuals, offering an engaging and enriching experience. These workshops are tailored to the interests and abilities of seniors, providing opportunities for lifelong learning, creativity, and social interaction. Through hands-on activities and collaborative projects, participants can explore new skills, stimulate their minds, and enjoy meaningful connections in a supportive and friendly environment."
+    },
+    {
+      "image": "workshop_dreambuildersimage",
+      "logo": "dreamBuildersWorkshopImg",
+      "title": "DREAM BUILDERS",
+      "description": "Our \"Dream Builders\" program is thoughtfully designed for individuals with disabilities, offering a supportive and inclusive environment where participants can explore the STEAM approach. These workshops are adapted to meet diverse needs and abilities, providing opportunities for creative expression, skill development, and personal achievement. Through hands-on projects and collaborative activities, participants can build confidence, connect with others, and discover their potential in a nurturing and empowering setting."
+    },
+    {
+      "image": "workshop_teamworkimage",
+      "logo": "teamworkWorkshopImg",
+      "title": "Teamwork",
+      "description": "Our programs for social gatherings, such as team-building events and corporate workshops, are designed to foster collaboration, creativity, and communication. Combining elements of STEAM, these programs offer engaging and interactive experiences that bring people together in a fun and productive environment. Whether it's through hands-on projects, problem-solving challenges, or creative activities, participants can strengthen their teamwork skills, build connections, and enjoy a memorable and rewarding experience that promotes unity and innovation."
+    }
+  ]
+}

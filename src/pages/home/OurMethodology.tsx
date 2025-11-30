@@ -46,11 +46,11 @@ const OurMethodology = () => {
         </Typography>
         <Typography
           color="primary.contrastText"
-          fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
-          fontWeight={500}
+          fontSize={{ lg: "24px", md: "22px", sm: "20px", xs: "18px" }}
+          fontWeight={600}
           maxWidth={{ lg: "800px", md: "600px", sm: "400px", xs: "300px" }}
           whiteSpace={"pre-line"}
-          lineHeight={0.8}
+          lineHeight={1}
         >
           {/* The common ground for all our programs is the teaching methods.
           <br /> our teaching method is based on four principals: */}
@@ -72,14 +72,15 @@ const OurMethodology = () => {
             marginTop: "20px",
           }}
         >
-          {cards?.map((content, index) => (
-            <Card
-              key={index}
-              img={cardImages[content.img]}
-              content={content}
-              color={content.color}
-            />
-          ))}
+          {Array.isArray(cards) &&
+            cards?.map((content, index) => (
+              <Card
+                key={index}
+                img={cardImages[content.img]}
+                content={content}
+                color={content.color}
+              />
+            ))}
         </Box>
       </Box>
     </PartContainer>

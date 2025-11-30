@@ -1,4 +1,5 @@
 import { Box, Typography, useMediaQuery, useTheme, Stack } from "@mui/material";
+import images from "../../assets/images";
 
 interface Props {
   programHeader: string;
@@ -22,11 +23,17 @@ const Plan = ({
   const theme = useTheme();
   const isLargeScreen = useMediaQuery(theme.breakpoints.up("md"));
 
+  const programSource = images.plans;
+
   return (
     <>
       <Box
         sx={{
-          backgroundImage: `url(${programImage})`,
+          backgroundImage: `url(${
+            programSource.backgrounds[
+              programImage as keyof typeof programSource.backgrounds
+            ]
+          })`,
           backgroundSize: "cover",
           backgroundPosition: "center",
           width: "100%",
@@ -63,7 +70,12 @@ const Plan = ({
               {/* Logo - absolutely positioned like in Chakra */}
               <Box
                 component="img"
-                src={programLogo}
+                src={
+                  programSource.logos[
+                    programLogo as keyof typeof programSource.logos
+                  ]
+                }
+                // src={programSource[programLogo]}
                 alt="לוגו התוכנית"
                 sx={{
                   position: "absolute",

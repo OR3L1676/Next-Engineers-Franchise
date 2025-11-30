@@ -63,24 +63,25 @@ const Interview = () => {
             {header}
           </Typography>
           <Box>
-            {body?.map((text, index) => (
-              <Typography
-                key={index}
-                color="textPrimary"
-                fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
-                fontWeight={300}
-                fontFamily={"Arial, Helvetica, sans-serif"}
-                maxWidth={{
-                  lg: "510px",
-                  md: "460px",
-                  sm: "410px",
-                  xs: "360px",
-                }}
-                margin={0}
-              >
-                {text}
-              </Typography>
-            ))}
+            {Array.isArray(body) &&
+              body?.map((text, index) => (
+                <Typography
+                  key={index}
+                  color="textPrimary"
+                  fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
+                  fontWeight={300}
+                  fontFamily={"Arial, Helvetica, sans-serif"}
+                  maxWidth={{
+                    lg: "510px",
+                    md: "460px",
+                    sm: "410px",
+                    xs: "360px",
+                  }}
+                  margin={0}
+                >
+                  {text}
+                </Typography>
+              ))}
           </Box>
         </Box>
       </Box>

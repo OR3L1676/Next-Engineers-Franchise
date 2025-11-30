@@ -13,7 +13,6 @@ const PlansPage = () => {
   if (!PlansPage) {
     return <div>Loading...</div>;
   }
-  console.log({ PlansPage });
 
   const plans = PlansPage.plans;
   const header = PlansPage.header;
