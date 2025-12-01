@@ -3,29 +3,32 @@ import React from "react";
 import Layout from "../layout/layout.tsx";
 import HomePage from "../pages/home/HomePage.tsx";
 import PlansPage from "../pages/plans/Plans.tsx";
+import ContactUsPage from "../pages/home/contact-us/ContactUsPage.tsx";
+import AboutUs from "../pages/about-us/AboutUs.tsx";
+import Workshop from "../pages/workshop/Workshop.tsx";
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    element: React.createElement(Layout),
+    element: <Layout />,
     errorElement: React.createElement(
       "div",
       null,
       "error while showing the page"
     ),
     children: [
-      { index: true, element: React.createElement(HomePage) },
+      { index: true, element: <HomePage /> },
       {
         path: "progress",
-        element: React.createElement(PlansPage),
+        element: <PlansPage />,
       },
       {
         path: "workshops",
-        element: React.createElement("div", null, "workshops page"),
+        element: <Workshop />,
       },
       {
         path: "contact",
-        element: React.createElement("div", null, "contact page"),
+        element: <AboutUs />,
       },
 
       // franchaisees routes

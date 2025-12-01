@@ -15,9 +15,7 @@ import {
   type ContactUsFormData,
 } from "./contact-us-form-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useContext } from "react";
-import { HomePageContext } from "../../../context/homePageContext";
-import { ContactUsFormInputs } from "./contact-us-form-inputs";
+import { useTranslation } from "react-i18next";
 
 interface ContactFormInputs {
   firstName?: string;
@@ -27,6 +25,12 @@ interface ContactFormInputs {
   address?: string;
   message?: string;
 }
+
+type FormInput = {
+  label: string;
+  name: keyof ContactFormInputs;
+  required: boolean;
+};
 
 const ContactUsForm = () => {
   const {
@@ -55,7 +59,13 @@ const ContactUsForm = () => {
   //   { label: "כתובת", name: "address", required: false },
   //   { label: "הודעה", name: "message", required: false },
   // ];
-  const formInputs = ContactUsFormInputs?.formInputs;
+  // const formInputs = ContactUsFormInputs?.formInputs;
+  const { t } = useTranslation("home");
+  const formInputs = t("ContactUs.formInputs", {
+    returnObjects: true,
+  }) as FormInput[];
+
+  console.log({ formInputs });
 
   const onSubmit: SubmitHandler<ContactFormInputs> = async (data) => {
     try {
@@ -103,20 +113,23 @@ const ContactUsForm = () => {
       }}
     >
       <Grid container spacing={3}>
-        {formInputs?.map((input) => (
-          <Grid
-            size={input.name === "message" || input.name === "address" ? 12 : 6}
-            key={input.name}
-            marginBottom={6}
-          >
-            <TextFieldForm
-              label={input.label}
-              name={input.name}
-              control={control}
-              required={input.required}
-            />
-          </Grid>
-        ))}
+        {Array.isArray(formInputs) &&
+          formInputs?.map((input) => (
+            <Grid
+              size={
+                input.name === "message" || input.name === "address" ? 12 : 6
+              }
+              key={input.name}
+              marginBottom={6}
+            >
+              <TextFieldForm
+                label={input.label}
+                name={input.name}
+                control={control}
+                required={input.required}
+              />
+            </Grid>
+          ))}
       </Grid>
 
       <Stack direction="row" justifyContent="center" spacing={3} mt={5} mb={5}>

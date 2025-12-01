@@ -9,11 +9,14 @@ import ContactUsPage from "../home/contact-us/ContactUsPage";
 const PlansPage = () => {
   const theme = useTheme();
   const isLargeScreen = useMediaQuery(theme.breakpoints.up("md"));
-  const { data: PlansPage } = usePlansPageQuery({ lang: Languages.RON });
+  const { data: PlansPage } = usePlansPageQuery({ lang: Languages.RO });
   if (!PlansPage) {
     return <div>Loading...</div>;
   }
+
   const plans = PlansPage.plans;
+  const header = PlansPage.header;
+  const body = PlansPage.body;
   return (
     <>
       <PartContainer backgroundType="primary" padding="0">
@@ -27,7 +30,7 @@ const PlansPage = () => {
               fontWeight: 700,
             }}
           >
-            התוכניות שלנו
+            {header}
           </Typography>
 
           <Typography
@@ -38,9 +41,7 @@ const PlansPage = () => {
               textAlign: "justify",
             }}
           >
-            התכניות החינוכיות שלנו נבנו בהתאם לאוכלוסיות יעד שונות. השיעורים
-            שלנו מבוססים על שבוע, במשך 10 חודשים בשנה. התכניות בנויות כך שהן
-            מאפשרות לילדים להמשיך לתכנית המשך, לאחר שסיימו את התכנית הבסיסית.
+            {body}
           </Typography>
         </Box>
 

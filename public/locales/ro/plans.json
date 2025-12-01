@@ -1,0 +1,60 @@
+{
+  "header": "Planurile noastre",
+  "body": "Programele noastre educaționale sunt concepute pentru a satisface nevoile diferitelor grupuri țintă. Lecțiile noastre se desfășoară pe parcursul unei săptămâni, timp de 10 luni pe an. Programele sunt concepute pentru a permite copiilor să continue un program de continuare după finalizarea programului de bază.",
+  "plans": [
+    {
+      "programHeader": "Geniul Mamei",
+      "progrmHeaderDes1": "Vârste: 4-6",
+      "progrmHeaderDes2": "60 minute lecție",
+      "programImage": "mamageniusBackground",
+      "programLogo": "mamageniusLogo",
+      "colorPDes": "#FEDB03",
+      "programDes": "Programul \"Geniul Mamei\" expune copiii de vârstă preșcolară la concepte și cunoștințe de bază din diverse domenii.\nPe parcursul lecțiilor, copiii folosesc un set unic de construcție pe care l-am dezvoltat, împreună cu instrucțiuni de asamblare create special pentru programul \"Geniul Mamei\".\nCu ajutorul setului, ei planifică și construiesc în fiecare lecție modele simple și captivante, care ilustrează cunoștințele la care au fost expuși.\nLecțiile noastre includ experimente, precum și activități ludice și de grup, care permit copiilor să își consolideze abilitățile personale și sociale și să își îmbunătățească încrederea în sine.\n\nCredem că tinerii copii care sunt expuși unui proces de învățare experiențial și puternic, care folosește jocul și distracția, dezvoltă o dragoste pentru învățare, oferindu-le instrumente pentru succes în prezent și în viitor."
+    },
+    {
+      "programHeader": "Inventatori Nebuni",
+      "progrmHeaderDes1": "Vârste: clasele I-II",
+      "progrmHeaderDes2": "60-75 minute lecție",
+      "programImage": "crazyInventorsBackground",
+      "programLogo": "crazyInventorsLogo",
+      "colorPDes": "#3BC402",
+      "programDes": "Programul \"Inventatori Nebuni\" a fost dezvoltat pentru copiii din ciclul primar, în clasele I-II.\nProgramul expune copiii la diferite concepte din domeniile cunoașterii, științei, tehnologiei și matematicii.\n\nFiecare lecție începe cu o parte teoretică prezentată într-un mod experiențial: poveste, demonstrație sau joc introductiv. Apoi, copiii primesc seturi unice și elegante de construcție, dezvoltate de \"Inginerii Viitorului\", împreună cu instrucțiuni de asamblare, prin care planifică și construiesc modelul lecției.\n\nProcesul de învățare este experiențial, ludic și provocator. Copiii noștri aproape că nu simt că au venit să învețe, deoarece învățarea are loc prin multă distracție, entuziasm și bucuria creației.\nLecțiile sunt predate într-un mod clar, astfel încât cunoștințele noi se bazează pe cele anterioare, iar conceptele deja învățate sunt revizuite, aprofundate și explorate din noi perspective."
+    },
+    {
+      "programHeader": "Inventatori la Pătrat",
+      "progrmHeaderDes1": "Vârste: clasele III-V",
+      "progrmHeaderDes2": "60-75 minute lecție",
+      "programImage": "inventorsSquaredBackground",
+      "programLogo": "inventorsSquaredLogo",
+      "colorPDes": "#3AB9FF",
+      "programDes": "Programul \"Inventatori la Pătrat\" a fost dezvoltat pentru copiii din ciclul primar, în clasele III-V.\nÎn timpul programului, se extind cunoștințele și conceptele deja dobândite și se aprofundează subiecte suplimentare din domeniile științei, ingineriei, tehnologiei, matematicii și creativității (STEAM).\n\nCopiii folosesc seturi unice de asamblare și instrucțiuni, construind modele care ilustrează principiile studiate în lecție.\nMajoritatea modelelor includ o propunere de activitate de joc sau o sarcină de extindere și provocare pentru avansați.\n\nÎn lecții, copiii dobândesc cunoștințe teoretice și aplicate, similare ca structură cu o parte din ceea ce este predat în instituțiile de învățământ superior, și își dezvoltă diverse abilități."
+    },
+    {
+      "programHeader": "Robologie",
+      "progrmHeaderDes1": "Școală: clasele III-V",
+      "progrmHeaderDes2": "45-60 minute lecție",
+      "programImage": "robologieBackground",
+      "programLogo": "robologieLogo",
+      "colorPDes": "#FF5454",
+      "programDes": "Programul este potrivit pentru copiii din ciclul primar, clasele I-II. Pe parcursul programului, copiii dobândesc cunoștințe teoretice și practice în știință, inginerie și matematică. Ei folosesc seturi unice de activități, prin care construiesc diferite și captivante modele, care ilustrează principiile studiate.\n\nCopiii învață în mod experiențial și independent, folosind jocul și observarea modului de funcționare al modelelor. Lecțiile sunt însoțite de provocări și sarcini care îi încurajează să gândească inventiv și să își folosească imaginația.\n\nProgramul folosește un model de învățare spiralată, care permite elevilor să învețe un subiect și să îl întâlnească din nou mai târziu la un nivel mai profund și detaliat.\n\nProgramul este similar cu „Geniul Mamei”, dar este adaptat mediului școlar."
+    },
+    {
+      "programHeader": "Inginerii Viitorului",
+      "progrmHeaderDes1": "Școală: clasele I-II",
+      "progrmHeaderDes2": "45 minute lecție",
+      "programImage": "firstGradeBackground",
+      "programLogo": "firstGradesLogo",
+      "colorPDes": "#FEDB03",
+      "programDes": "Programul este potrivit pentru copiii din ciclul primar, clasele I-II. Pe parcursul programului, copiii dobândesc cunoștințe teoretice și practice în știință, inginerie și matematică. Ei folosesc seturi de activități unice, construind modele captivante care ilustrează principiile studiate.\n\nCopiii învață în mod experiențial și independent prin joc și observarea modului de funcționare al modelelor. Lecțiile sunt însoțite de provocări și sarcini care îi încurajează să gândească inventiv și să își folosească imaginația.\n\nProgramul folosește modelul de învățare spiralată, care permite elevilor să învețe un subiect și să îl reîntâlnească ulterior la un nivel mai profund.\n\nProgramul este similar cu „Geniul Mamei”, dar adaptat mediului școlar."
+    },
+    {
+      "programHeader": "Inginerii Viitorului",
+      "progrmHeaderDes1": "Școală: clasele III-V",
+      "progrmHeaderDes2": "45 minute lecție",
+      "programImage": "secondGradeBackground",
+      "programLogo": "secondGradesLogo",
+      "colorPDes": "#3BC402",
+      "programDes": "Programul este potrivit pentru copiii din ciclul primar, clasele I-II. Pe parcursul programului, copiii dobândesc cunoștințe teoretice și practice în domeniile științei, ingineriei și matematicii. Ei folosesc seturi speciale de activitate pentru a construi diverse modele captivante care demonstrează principiile predate.\n\nCopiii învață printr-o metodă experiențială și independentă, folosind jocul și observând modul în care funcționează modelele. Lecțiile sunt însoțite de provocări și sarcini care îi motivează să gândească inventiv și să își folosească imaginația.\n\nProgramul aplică modelul de învățare spiralată, care permite elevilor să se reîntâlnească cu un subiect la un nivel mai profund și detaliat pe măsură ce progresează.\n\nProgramul este similar cu „Geniul Mamei”, fiind adaptat mediului școlar."
+    }
+  ]
+}

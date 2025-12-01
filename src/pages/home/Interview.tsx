@@ -1,14 +1,20 @@
 import { Box, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
-import movingModel from "../../assets/homepage/moving_model.gif";
-import { HomePageContext } from "../../context/homePageContext";
-import { useContext } from "react";
+import { useTranslation } from "react-i18next";
+import images from "../../assets/images";
 
 const Interview = () => {
-  const homePage = useContext(HomePageContext);
-  const Interview = homePage?.data.Interview;
-  const header = Interview?.header;
-  const body = Interview?.body;
+  const { t } = useTranslation("home");
+  // const homePage = useContext(HomePageContext);
+  const body = t("Interview.body", { returnObjects: true }) as string[];
+  const header = t("Interview.header");
+
+  const {
+    homePage: {
+      Interview: { movingModel },
+    },
+  } = images;
+
   return (
     <PartContainer backgroundType="secondary">
       <Box
@@ -57,24 +63,25 @@ const Interview = () => {
             {header}
           </Typography>
           <Box>
-            {body?.map((text, index) => (
-              <Typography
-                key={index}
-                color="textPrimary"
-                fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
-                fontWeight={300}
-                fontFamily={"Arial, Helvetica, sans-serif"}
-                maxWidth={{
-                  lg: "510px",
-                  md: "460px",
-                  sm: "410px",
-                  xs: "360px",
-                }}
-                margin={0}
-              >
-                {text}
-              </Typography>
-            ))}
+            {Array.isArray(body) &&
+              body?.map((text, index) => (
+                <Typography
+                  key={index}
+                  color="textPrimary"
+                  fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
+                  fontWeight={300}
+                  fontFamily={"Arial, Helvetica, sans-serif"}
+                  maxWidth={{
+                    lg: "510px",
+                    md: "460px",
+                    sm: "410px",
+                    xs: "360px",
+                  }}
+                  margin={0}
+                >
+                  {text}
+                </Typography>
+              ))}
           </Box>
         </Box>
       </Box>

@@ -1,17 +1,24 @@
 import PartContainer from "../../components/PartContainer";
 import { Box, Typography } from "@mui/material";
 import Card from "../../components/Card";
-import { HomePageContext } from "../../context/homePageContext";
-import { useContext } from "react";
+import { useTranslation } from "react-i18next";
+import images from "../../assets/images";
 
 const OurMethodology = () => {
   // const { data: cardContent, isLoading } = useOurMethodologyQuery();
-
-  const homePage = useContext(HomePageContext);
-  const OurMethodology = homePage?.data.OurMethodology;
-  const header = OurMethodology?.header;
-  const body = OurMethodology?.body;
-  const cards = OurMethodology?.cards;
+  const { t } = useTranslation("home");
+  // const homePage = useContext(HomePageContext);
+  // const OurMethodology = homePage?.data.OurMethodology;
+  const header = t("OurMethodology.header");
+  const body = t("OurMethodology.body");
+  const cardImages = images.homePage.ourMethodology;
+  type CardImageKey = keyof typeof cardImages;
+  const cards = t("OurMethodology.cards", { returnObjects: true }) as {
+    title: string;
+    description: string;
+    img: CardImageKey;
+    color: string;
+  }[];
   // if (isLoading) {
   //   return <div>Loading...</div>;
   // }
@@ -39,11 +46,11 @@ const OurMethodology = () => {
         </Typography>
         <Typography
           color="primary.contrastText"
-          fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
-          fontWeight={500}
+          fontSize={{ lg: "24px", md: "22px", sm: "20px", xs: "18px" }}
+          fontWeight={600}
           maxWidth={{ lg: "800px", md: "600px", sm: "400px", xs: "300px" }}
           whiteSpace={"pre-line"}
-          lineHeight={0.8}
+          lineHeight={1}
         >
           {/* The common ground for all our programs is the teaching methods.
           <br /> our teaching method is based on four principals: */}
@@ -65,14 +72,15 @@ const OurMethodology = () => {
             marginTop: "20px",
           }}
         >
-          {cards?.map((content, index) => (
-            <Card
-              key={index}
-              img={content.img}
-              content={content}
-              color={content.color}
-            />
-          ))}
+          {Array.isArray(cards) &&
+            cards?.map((content, index) => (
+              <Card
+                key={index}
+                img={cardImages[content.img]}
+                content={content}
+                color={content.color}
+              />
+            ))}
         </Box>
       </Box>
     </PartContainer>

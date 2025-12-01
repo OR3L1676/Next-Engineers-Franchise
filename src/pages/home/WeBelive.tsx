@@ -1,8 +1,16 @@
 import { Box, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
-import webeliveImage from "../../assets/homepage/we-belive/kids_with_models.avif";
+import { useTranslation } from "react-i18next";
+import images from "../../assets/images";
 
 const WeBelive = () => {
+  const { t } = useTranslation("home");
+  const header = t("WeBelive.header");
+  const body = t("WeBelive.body");
+  const image = t("WeBelive.image") as keyof typeof images.homePage.weBelive;
+  const video = t("WeBelive.video");
+  const webeliveImage = images.homePage.weBelive[image];
+
   return (
     <PartContainer backgroundType="secondary">
       <Box
@@ -36,9 +44,7 @@ const WeBelive = () => {
               fontWeight={600}
               textAlign={"left"}
             >
-              Credem într-o învățare <br />
-              experimentală, plăcută și <br />
-              provocatoare
+              {header}
             </Typography>
             <Typography
               color="text.primary"
@@ -46,14 +52,7 @@ const WeBelive = () => {
               fontWeight={500}
               textAlign={"left"}
             >
-              Credem în învățarea prin experimentare – un proces care dezvoltă
-              în copii pasiunea pentru cunoaștere, îmbogățește experiența de
-              învățare și le stimulează creativitatea, gândirea critică și
-              capacitatea de a învăța autonom. Particularitatea programului
-              nostru constă în faptul că reușește să „atingă” fiecare elev,
-              valorificând dorința naturală a copiilor de a se juca, construi și
-              crea, transformând acest impuls într-un instrument de integrare a
-              conținuturilor educaționale și a abilităților de gândire.
+              {body}
             </Typography>
           </Box>
           <Box>
@@ -88,7 +87,7 @@ const WeBelive = () => {
         <iframe
           width="94%"
           height="530"
-          src="https://www.youtube.com/embed/Z-CiJWCAUP8"
+          src={video}
           title="YouTube video player"
           frameBorder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

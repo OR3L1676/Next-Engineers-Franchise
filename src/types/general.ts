@@ -3,8 +3,19 @@ export type BackgroundType = {
 };
 
 export enum Languages {
-  HEB = "Heb",
-  ENG = "Eng",
-  RON = "Ron",
+  HE = "he",
+  EN = "en",
+  RO = "ro",
 }
 
+export type WorkshopType = {
+  image: string;
+  logo: string;
+  title: string;
+  description: string;
+};
+
+export type WorkshopImages = {
+  images: { [key: string]: string };
+  logos: { [key: string]: string };
+};
