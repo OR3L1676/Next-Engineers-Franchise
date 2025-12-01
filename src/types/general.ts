@@ -19,3 +19,18 @@ export type WorkshopImages = {
   images: { [key: string]: string };
   logos: { [key: string]: string };
 };
+
+export type PlanType = {
+  programHeader: string;
+  progrmHeaderDes1: string;
+  progrmHeaderDes2: string;
+  programImage: string;
+  programLogo: string;
+  colorPDes: string;
+  programDes: string;
+};
+export type PlansPage = {
+  plans: PlanType[];
+  header: string;
+  body: string;
+};

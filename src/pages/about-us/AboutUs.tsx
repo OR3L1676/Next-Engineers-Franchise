@@ -1,8 +1,12 @@
 import { Box, Typography } from "@mui/material";
 import aboutUsImage from "../../assets/about-us/03355b_333b5e4c885b4babba52d71e11a0e7fa~mv2-75dfa008.webp";
 import ContactUsPage from "../home/contact-us/ContactUsPage";
+import { useTranslation } from "react-i18next";
 
 const AboutUs = () => {
+  const { t } = useTranslation("about-us");
+  const header = t("header");
+  const body = t("body");
   return (
     <Box
       sx={{
@@ -22,7 +26,7 @@ const AboutUs = () => {
         }}
       >
         <Typography variant="h1" fontSize={"4rem"} fontWeight={600} mb={4}>
-          {"אודותינו"}
+          {header}
         </Typography>
         <Typography
           variant="body1"
@@ -32,14 +36,9 @@ const AboutUs = () => {
             textAlign: "justify",
             fontSize: "1.25rem",
           }}
-        >{`רשת מהנדסי הדור הבא פעילה במאות מרכזי למידה - בחינוך הפורמלי והבלתי פורמלי, כגון בתי ספר, מתנ"סים, פעילויות לאחר בית הספר וצרכים מיוחדים.​
-
-החברה פיתחה ומפעילה חוגים ותכניות העשרה ללמידה חווייתית.
-בתוכניות שלנו הילדים בונים מודלים, והם ממחישים את העקרונות החינוכיים הנלמדים בכיתה. הם בונים וממציאים את הדגמים באמצעות לבנים חכמות ואביזרים אחרים. כך הם לומדים על עקרונות הנדסיים ומדעיים, ומפתחים מיומנויות שונות.
-
-התכניות משלבות למידה ופיתוח מיומנויות, בתחומי ההנדסה, המדעים, הפיזיקה, הטכנולוגיה והמתמטיקה, על פי מודל החינוך STEAM, לצד משחקים, כיף ובידור. ‏
-
-במהלך התכניות, הילדים עושים שימוש בערכות למידה ועבודה, המכילות חלקי הרכבה ייעודיים, מנועים חשמליים וכו'.`}</Typography>
+        >
+          {body}
+        </Typography>
       </Box>
       <img
         src={aboutUsImage}

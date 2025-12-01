@@ -6,7 +6,7 @@ i18n
   .use(HttpBackend) // load translation files
   .use(initReactI18next)
   .init({
-    fallbackLng: "en",
+    fallbackLng: "he",
     lng: "ro",
     debug: false,
     interpolation: {

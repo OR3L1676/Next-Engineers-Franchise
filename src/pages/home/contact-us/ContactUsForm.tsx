@@ -65,8 +65,6 @@ const ContactUsForm = () => {
     returnObjects: true,
   }) as FormInput[];
 
-  console.log({ formInputs });
-
   const onSubmit: SubmitHandler<ContactFormInputs> = async (data) => {
     try {
       const cleaned = {

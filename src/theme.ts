@@ -23,8 +23,6 @@ declare module "@mui/material/styles" {
 }
 
 export const useTheme = (direction: "ltr" | "rtl") => {
-  console.log({ direction });
-
   return createTheme({
     direction,
     palette: {
