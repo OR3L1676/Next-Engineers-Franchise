@@ -18,6 +18,7 @@ const WorkShopHeader = ({
       width="100%"
       backgroundType="primary"
       padding="0"
+      paddingBottom="30px"
       flexDirection="column"
       alignItems="center"
       justifyContent="center"

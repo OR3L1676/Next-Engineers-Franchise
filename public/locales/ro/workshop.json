@@ -1,4 +1,43 @@
 {
-    "title": "Our Workshops",
-
+  "workshopTitle": "Ateliere",
+  "workshopDescription": "Bine ați venit la secțiunea noastră de ateliere! Aici veți găsi resurse și informații care vă vor ajuta să vă dezvoltați abilitățile și cunoștințele.",
+  "workshopvideo": "https://www.youtube.com/embed/E4yhAqNaBUw",
+  "workshops": [
+    {
+      "image": "workshop_steamtheme",
+      "logo": "steamWorkshopImg",
+      "title": "STEAM THEME",
+      "description": "Atelierele noastre educaționale STEAM oferă o gamă diversificată de teme menite să implice copiii în activități practice și captivante. De la modele inginerești la științe ale mediului și arte creative, fiecare atelier combină știința, tehnologia, ingineria, arta și matematica pentru a inspira inovația și gândirea critică. Aceste ateliere sunt adaptate diferitelor grupe de vârstă, oferind un mediu dinamic și interactiv în care elevii își pot explora pasiunile și pot dezvolta noi abilități într-un cadru colaborativ. Oferim, de asemenea, ateliere unice în care părinții și copiii pot învăța împreună, consolidând legăturile prin explorare și creativitate comună."
+    },
+    {
+      "image": "workshop_campsimage",
+      "logo": "summerCampWorkshopImg",
+      "title": "TABERE",
+      "description": "Taberele noastre sunt concepute pentru perioadele de vacanță și oferă un amestec unic de entuziasm, distracție și provocări alături de știință și inginerie. Oferim opțiuni flexibile pentru diferite nevoi, de la ateliere individuale până la tabere complexe de mai multe zile. Aceste programe sunt create pentru a introduce participanții în lumea fascinantă a STEAM. Fie că este vorba de un singur atelier sau de o tabără extinsă, participanții pot explora teme diverse, pot dobândi abilități noi și se pot bucura de un mediu dinamic și captivant care îmbină educația cu distracția."
+    },
+    {
+      "image": "workshop_birthdayimage",
+      "logo": "birthdayWorkshopImg",
+      "title": "ZILE DE NAȘTERE",
+      "description": "Evenimentele noastre speciale pentru zilele de naștere oferă copiilor o experiență încântătoare și plină de entuziasm. Sărbătoritul poate alege în avans modelul pe care copiii îl vor construi, selectând dintr-o gamă de teme dezvoltate special pentru aniversări. Petrecerile noastre includ tot ceea ce este necesar pentru o celebrare perfectă: jocuri sociale, un atelier provocator pentru construirea unui model motorizat captivant, ceremonia tortului, muzică, gazde profesioniste și pachete cadou."
+    },
+    {
+      "image": "workshop_goldenageimage",
+      "logo": "goldenAgeWorkshopImg",
+      "title": "VÂRSTA DE AUR",
+      "description": "Programul nostru „Vârsta de Aur” este conceput special pentru persoane vârstnice, oferind o experiență captivantă și îmbogățitoare. Aceste ateliere sunt adaptate intereselor și abilităților seniorilor, oferind oportunități pentru învățare continuă, creativitate și interacțiune socială. Prin activități practice și proiecte colaborative, participanții pot explora noi abilități, își pot stimula mintea și se pot bucura de conexiuni semnificative într-un mediu prietenos și sprijinitor."
+    },
+    {
+      "image": "workshop_dreambuildersimage",
+      "logo": "dreamBuildersWorkshopImg",
+      "title": "CONSTRUCTORII DE VISE",
+      "description": "Programul nostru „Constructorii de vise” este conceput cu grijă pentru persoanele cu dizabilități, oferind un mediu inclusiv și sprijinitor în care participanții pot explora abordarea STEAM. Aceste ateliere sunt adaptate pentru a răspunde diferitelor nevoi și abilități, oferind oportunități de expresie creativă, dezvoltare a abilităților și realizări personale. Prin proiecte practice și activități colaborative, participanții își pot dezvolta încrederea, pot interacționa cu ceilalți și își pot descoperi potențialul într-un cadru plin de susținere și încurajare."
+    },
+    {
+      "image": "workshop_teamworkimage",
+      "logo": "teamworkWorkshopImg",
+      "title": "LUCRU ÎN ECHIPĂ",
+      "description": "Programele noastre pentru evenimente sociale, precum activități de team-building sau workshopuri corporate, sunt concepute pentru a stimula colaborarea, creativitatea și comunicarea. Combinând elemente din STEAM, aceste programe oferă experiențe captivante și interactive care aduc oamenii împreună într-un mod distractiv și productiv. Prin proiecte practice, provocări de rezolvare a problemelor sau activități creative, participanții își pot consolida abilitățile de lucru în echipă, pot crea conexiuni și se pot bucura de o experiență memorabilă care promovează inovația și unitatea."
+    }
+  ]
 }

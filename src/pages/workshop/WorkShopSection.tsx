@@ -10,9 +10,6 @@ type Props = {
 
 const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
   const isEven = index % 2 === 0;
-  console.log(workshopImages.logos);
-  console.log(workshop.logo);
-  console.log(workshopImages.logos[workshop.logo]);
 
   return (
     <PartContainer backgroundType="secondary" padding="0">
@@ -32,30 +29,40 @@ const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
         {/* TEXT BLOCK */}
         <Box
           sx={{
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            marginX: "auto",
             order: {
               xs: 1,
               sm: 1,
-              md: isEven ? 1 : 2,
-              lg: isEven ? 1 : 2,
+              md: isEven ? 2 : 1,
+              lg: isEven ? 2 : 1,
             },
           }}
         >
           <img
             style={{
-              maxWidth: "200px",
+              maxWidth: "257px",
               height: "auto",
+              margin: "0 auto",
             }}
             src={workshopImages.logos[workshop.logo]}
             alt="next engineers workshop logo"
           />
-          <Typography variant="h2" color="primary.main" textAlign="center">
+          <Typography
+            variant="h1"
+            fontSize="37px"
+            fontWeight={600}
+            color="primary.main"
+          >
             {workshop.title}
           </Typography>
 
           <Typography
             variant="body1"
             color="text.secondary"
-            sx={{ marginTop: "10px" }}
+            sx={{ maxWidth: "471px", marginTop: "10px", textAlign: "justify" }}
           >
             {workshop.description}
           </Typography>
@@ -64,11 +71,17 @@ const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
         {/* IMAGE BLOCK */}
         <Box
           sx={{
+            backgroundColor:
+              workshop.image === "workshop_steamtheme"
+                ? "nextColors.yellow"
+                : workshop.image === "workshop_goldenageimage"
+                ? "nextColors.blue"
+                : "transparent",
             order: {
               xs: 2,
               sm: 2,
-              md: isEven ? 2 : 1,
-              lg: isEven ? 2 : 1,
+              md: isEven ? 1 : 2,
+              lg: isEven ? 1 : 2,
             },
           }}
         >

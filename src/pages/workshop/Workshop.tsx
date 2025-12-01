@@ -6,6 +6,7 @@ import type { WorkshopImages, WorkshopType } from "../../types/general";
 import WorkShopHeader from "./WorkShopHeader";
 import WorkShopBody from "./WorkShopBody";
 import images from "../../assets/images";
+import ContactUsPage from "../home/contact-us/ContactUsPage";
 
 const Workshop = () => {
   const { t } = useTranslation("workshop");
@@ -22,7 +23,6 @@ const Workshop = () => {
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
-        gap: "30px",
       }}
     >
       <WorkShopHeader
@@ -31,6 +31,7 @@ const Workshop = () => {
         workshopvideo={workshopvideo}
       />
       <WorkShopBody workshops={workshops} workshopImages={workshopImages} />
+      <ContactUsPage />
     </Box>
   );
 };

@@ -1,4 +1,26 @@
+import { green, red } from "@mui/material/colors";
 import { createTheme } from "@mui/material/styles";
+
+declare module "@mui/material/styles" {
+  interface Palette {
+    nextColors: {
+      blue: string;
+      orange: string;
+      yellow: string;
+      green: string;
+      red: string;
+    };
+  }
+  interface PaletteOptions {
+    nextColors?: {
+      blue?: string;
+      orange?: string;
+      yellow?: string;
+      green?: string;
+      red?: string;
+    };
+  }
+}
 
 export const useTheme = (direction: "ltr" | "rtl") => {
   console.log({ direction });
@@ -21,7 +43,15 @@ export const useTheme = (direction: "ltr" | "rtl") => {
         primary: "#222",
         secondary: "#666",
       },
+      nextColors: {
+        blue: "#39b8ff",
+        orange: "#ffb839",
+        yellow: "#fedb03",
+        green: "#3fc307",
+        red: "#fd0103",
+      },
     },
+
     typography: {
       fontFamily: "Roboto, Arial, sans-serif",
       button: {

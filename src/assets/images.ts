@@ -40,6 +40,7 @@ import dreamBuildersWorkshopImg from "./workshop/-ENGבוני_החלומות-01.
 
 /* workshop images */
 import steamWorkshop from "./workshop/steam_workShop.avif";
+import workshop_steamtheme from "./workshop/workshop_steamtheme.avif";
 import workshop_birthdayimage from "./workshop/workshop_birthdayimage.avif";
 import workshop_campsimage from "./workshop/workshop_campsimage.avif";
 import workshop_dreambuildersimage from "./workshop/workshop_dreambuildersimage.avif";
@@ -100,6 +101,7 @@ export const images = {
       workshop_goldenageimage,
       workshop_steamworkshopimage,
       workshop_teamworkimage,
+      workshop_steamtheme,
     },
     logos: {
       steamWorkshopImg,
