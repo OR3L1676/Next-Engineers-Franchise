@@ -29,9 +29,9 @@ const Summery = () => {
           {header}
         </Typography>
         <Typography
-          fontSize={{ lg: "16px", md: "16px", sm: "14px", xs: "12px" }}
+          fontSize={{ lg: "16px", md: "16px", sm: "16px", xs: "16px" }}
           color="primary.contrastText"
-          textAlign="left"
+          textAlign="justify"
           fontWeight={500}
           maxWidth={{ lg: "850px", md: "750px", sm: "600px", xs: "500px" }}
         >

@@ -8,11 +8,11 @@ import { useTheme } from "./theme.ts";
 import { ltrCache, rtlCache } from "./rtlCache.ts";
 const App = () => {
   const { i18n } = useTranslation();
-  const direction = i18n.language === "she" ? "rtl" : "ltr";
+  const direction = i18n.language === "he" ? "rtl" : "ltr";
 
-  // document.documentElement.dir = direction;
+  document.documentElement.dir = direction;
   useEffect(() => {
-    i18n.changeLanguage(Languages.RO);
+    i18n.changeLanguage(Languages.HE);
   }, []);
 
   return (

@@ -1,6 +1,14 @@
-import { Box, Typography, useMediaQuery, useTheme, Stack } from "@mui/material";
+import {
+  Box,
+  Typography,
+  useMediaQuery,
+  useTheme,
+  Stack,
+  Button,
+} from "@mui/material";
 import images from "../../assets/images";
 import type { PlanType } from "../../types/general";
+import { useState } from "react";
 
 const Plan = ({
   programHeader,
@@ -25,6 +33,8 @@ const Plan = ({
     programSource.logos[programLogo as keyof typeof programSource.logos];
   console.log({ backgroundImage });
   console.log({ logo });
+
+  const [textOverflow, setTextOverflow] = useState(true);
 
   return (
     <>
@@ -160,9 +170,28 @@ const Plan = ({
             whiteSpace: "pre-line",
             direction: "rtl",
             textAlign: "justify",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
           }}
         >
-          {programDes}
+          <Typography
+            sx={{
+              maxHeight: textOverflow ? "300px" : "1000px",
+              overflow: textOverflow ? "hidden" : "visible",
+              textOverflow: "ellipsis",
+              transition: "max-height 0.3s ease",
+            }}
+          >
+            {programDes}
+          </Typography>
+          <Button
+            onClick={() => setTextOverflow((prev) => !prev)}
+            variant="contained"
+            sx={{ zIndex: 770, mt: 2, backgroundColor: "gray" }}
+          >
+            הצג יותר
+          </Button>
         </Box>
       )}
     </>

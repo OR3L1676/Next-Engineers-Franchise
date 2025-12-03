@@ -25,7 +25,17 @@ const PlansPage = () => {
   return (
     <>
       <PartContainer backgroundType="primary" padding="0">
-        <Box dir="rtl" sx={{ width: "100%", padding: "20px 270px" }}>
+        <Box
+          sx={{
+            width: "100%",
+            padding: {
+              lg: "20px 270px",
+              md: "20px 30px",
+              sm: "20px 30px",
+              xs: "20px 30px",
+            },
+          }}
+        >
           <Typography
             sx={{
               fontSize: isLargeScreen ? "50px" : "40px",

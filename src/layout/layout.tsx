@@ -10,14 +10,15 @@ const Layout = () => {
         gridTemplateAreas: `'body'`,
         gridTemplateRows: "1fr",
         height: "100vh",
+        width: "100%",
       }}
     >
       <Box
         sx={{
           position: "fixed",
           top: 0,
-          left: 0,
-          width: "100%",
+          right: { lg: 0, md: 0, sm: 0, xs: 68 },
+          // width: "100vw",
           height: "130px",
           borderBottom: "1px solid gray",
           backgroundColor: "white",

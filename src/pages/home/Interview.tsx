@@ -55,7 +55,7 @@ const Interview = () => {
         >
           <Typography
             color="primary.main"
-            fontSize={{ lg: "29px", md: "25px", sm: "20px", xs: "15px" }}
+            fontSize={{ lg: "29px", md: "25px", sm: "23px", xs: "22px" }}
             fontWeight={600}
             marginLeft={"10px"}
             maxWidth={{ lg: "460px", md: "400px", sm: "350px", xs: "400px" }}
@@ -68,7 +68,7 @@ const Interview = () => {
                 <Typography
                   key={index}
                   color="textPrimary"
-                  fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
+                  fontSize={"16px"}
                   fontWeight={300}
                   fontFamily={"Arial, Helvetica, sans-serif"}
                   maxWidth={{
@@ -78,6 +78,7 @@ const Interview = () => {
                     xs: "360px",
                   }}
                   margin={0}
+                  textAlign="justify"
                 >
                   {text}
                 </Typography>
