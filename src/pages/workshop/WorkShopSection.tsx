@@ -62,6 +62,7 @@ const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
           <Typography
             variant="body1"
             color="text.secondary"
+            paddingX="10px"
             sx={{ maxWidth: "471px", marginTop: "10px", textAlign: "justify" }}
           >
             {workshop.description}

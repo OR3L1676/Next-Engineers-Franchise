@@ -25,7 +25,6 @@ const ContactUsPage = () => {
           width: "100%",
           height: { xs: 220, md: "100%" },
           objectFit: "cover",
-          display: "block",
         }}
       />
       <Box
@@ -78,7 +77,6 @@ const ContactUsPage = () => {
         <Box
           sx={{
             minWidth: { xs: "100%", md: "50%" },
-            width: "100%",
             height: "auto",
           }}
         >

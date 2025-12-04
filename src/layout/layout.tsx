@@ -7,27 +7,40 @@ const Layout = () => {
     <Box
       sx={{
         display: "grid",
-        gridTemplateAreas: `'body'`,
-        gridTemplateRows: "1fr",
+        gridTemplateAreas: `'header' 'body'`,
+        gridTemplateRows: "auto 1fr",
         height: "100vh",
         width: "100%",
+        bgcolor: "white",
       }}
     >
       <Box
         sx={{
+          gridArea: "header",
           position: "fixed",
           top: 0,
-          right: { lg: 0, md: 0, sm: 0, xs: 68 },
-          // width: "100vw",
+          left: 0,
+          right: 0,
           height: "130px",
           borderBottom: "1px solid gray",
           backgroundColor: "white",
           zIndex: 1000,
+          paddingTop: "calc( env(safe-area-inset-top) )",
+          paddingLeft: "max(env(safe-area-inset-left), 0px)",
+          paddingRight: "max(env(safe-area-inset-right), 0px)",
+          boxSizing: "border-box",
         }}
       >
         <Header />
       </Box>
-      <Box sx={{ gridArea: "body", paddingTop: "130px" }}>
+
+      <Box
+        sx={{
+          gridArea: "body",
+          paddingTop: "calc(130px + env(safe-area-inset-top))",
+          width: "100%",
+        }}
+      >
         <Outlet />
       </Box>
     </Box>

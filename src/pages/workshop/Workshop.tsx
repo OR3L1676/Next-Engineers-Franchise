@@ -1,6 +1,4 @@
 import { Box, Typography } from "@mui/material";
-import React from "react";
-import PartContainer from "../../components/PartContainer";
 import { useTranslation } from "react-i18next";
 import type { WorkshopImages, WorkshopType } from "../../types/general";
 import WorkShopHeader from "./WorkShopHeader";

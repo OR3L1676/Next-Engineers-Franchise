@@ -12,7 +12,7 @@ const App = () => {
 
   document.documentElement.dir = direction;
   useEffect(() => {
-    i18n.changeLanguage(Languages.HE);
+    i18n.changeLanguage(Languages.RO);
   }, []);
 
   return (

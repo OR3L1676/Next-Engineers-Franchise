@@ -27,7 +27,8 @@ const WeBelive = () => {
           alignItems={"center"}
           justifyContent={"center"}
           gap={"40px"}
-          width={{ lg: "1000px", md: "800px", sm: "100%", xs: "100%" }}
+          maxWidth={{ lg: "1000px", md: "800px", sm: "100%", xs: "100%" }}
+          width="100%"
           margin={"0 auto"}
         >
           <Box
@@ -36,11 +37,11 @@ const WeBelive = () => {
             justifyContent={"space-between"}
             alignItems={"start"}
             gap={"20px"}
-            width={"50%"}
+            width="100%"
           >
             <Typography
               color="primary.main"
-              fontSize={{ lg: "36px", md: "30px", sm: "25px", xs: "20px" }}
+              fontSize={{ lg: "36px", md: "30px", sm: "25px", xs: "30px" }}
               fontWeight={600}
               textAlign={"left"}
             >
@@ -48,9 +49,9 @@ const WeBelive = () => {
             </Typography>
             <Typography
               color="text.primary"
-              fontSize={{ lg: "16px", md: "15px", sm: "13px", xs: "11px" }}
+              fontSize="16px"
               fontWeight={500}
-              textAlign={"left"}
+              textAlign={"justify"}
             >
               {body}
             </Typography>
@@ -58,7 +59,8 @@ const WeBelive = () => {
           <Box>
             <img
               style={{
-                width: "400px",
+                maxWidth: "400px",
+                width: "100%",
                 height: "auto",
                 objectFit: "cover",
               }}
@@ -70,7 +72,7 @@ const WeBelive = () => {
           sx={{
             display: "flex",
             flexDirection: "column",
-            width: "94%",
+            width: "100%",
             marginTop: "20px",
           }}
         >
@@ -85,7 +87,7 @@ const WeBelive = () => {
           />
         </Box>
         <iframe
-          width="94%"
+          width="100%"
           height="530"
           src={video}
           title="YouTube video player"

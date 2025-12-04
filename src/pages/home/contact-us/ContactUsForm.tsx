@@ -101,6 +101,7 @@ const ContactUsForm = () => {
       component="form"
       onSubmit={handleSubmit(onSubmit, onError)}
       sx={{
+        width: "100%",
         bgcolor: "#3AB9FF",
         borderRadius: 3,
         maxWidth: 600,
@@ -110,7 +111,7 @@ const ContactUsForm = () => {
         boxShadow: 4,
       }}
     >
-      <Grid container spacing={3}>
+      <Grid container spacing={3} width={"100%"}>
         {Array.isArray(formInputs) &&
           formInputs?.map((input) => (
             <Grid
@@ -130,7 +131,14 @@ const ContactUsForm = () => {
           ))}
       </Grid>
 
-      <Stack direction="row" justifyContent="center" spacing={3} mt={5} mb={5}>
+      <Stack
+        direction="row"
+        justifyContent="center"
+        spacing={0}
+        mt={5}
+        mb={5}
+        maxWidth={"100%"}
+      >
         {[
           {
             href: "https://www.facebook.com/Next.Engineers.group/",
@@ -159,7 +167,7 @@ const ContactUsForm = () => {
               color: "black",
             }}
           >
-            <Icon size={28} />
+            <Icon size={25} />
           </IconButton>
         ))}
       </Stack>

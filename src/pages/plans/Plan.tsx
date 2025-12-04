@@ -177,7 +177,7 @@ const Plan = ({
         >
           <Typography
             sx={{
-              maxHeight: textOverflow ? "300px" : "1000px",
+              maxHeight: textOverflow ? "200px" : "1000px",
               overflow: textOverflow ? "hidden" : "visible",
               textOverflow: "ellipsis",
               transition: "max-height 0.3s ease",
@@ -190,7 +190,7 @@ const Plan = ({
             variant="contained"
             sx={{ zIndex: 770, mt: 2, backgroundColor: "gray" }}
           >
-            הצג יותר
+            {textOverflow ? "הצג יותר" : "הצג פחות"}
           </Button>
         </Box>
       )}

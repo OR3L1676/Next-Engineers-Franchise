@@ -23,7 +23,7 @@ const Header = () => {
         alignItems: "center",
         height: "100%",
         width: "100%",
-        direction: "ltr",
+        direction: "rtl",
 
         gap: {
           xs: "24px",
@@ -42,7 +42,7 @@ const Header = () => {
         <img
           src={logo}
           alt="Next Engineers logo"
-          style={{ height: "auto", width: "344px" }}
+          style={{ height: "auto", maxWidth: "344px", width: "100%" }}
         />
       </Box>
 
@@ -51,7 +51,7 @@ const Header = () => {
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
-          gap: "20px",
+          gap: { lg: "20px", md: "15px", sm: "14px", xs: "14px" },
         }}
       >
         {navigateButtons.map((button) => (
@@ -61,7 +61,7 @@ const Header = () => {
               width: "fit-content",
               color: "primary.main",
               cursor: "pointer",
-              fontSize: "17px",
+              fontSize: { lg: "17px", md: "17px", sm: "14px", xs: "14px" },
               marginTop: "25px",
               transition:
                 "letter-spacing 0.2s ease-out, transform 0.2s ease-out",

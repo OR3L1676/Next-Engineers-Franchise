@@ -29,7 +29,7 @@ const WorkShopHeader = ({
           textAlign: "center",
           color: "white",
           fontSize: { lg: "58px", md: "58px", sm: "48px", xs: "40px" },
-          padding: "40px 0",
+          padding: { lg: "40px 0", md: "35px 0", sm: "30px 0", xs: "25px 0" },
           fontWeight: 700,
         }}
       >
@@ -40,8 +40,13 @@ const WorkShopHeader = ({
           maxWidth: "1000px",
           fontSize: { lg: "16px", md: "15px", sm: "14px", xs: "13px" },
           color: "white",
-          textAlign: "center",
-          padding: "0 0 20px 0",
+          textAlign: "justify",
+          padding: {
+            lg: "0 0 20px 0",
+            md: "0 0 18px 0",
+            sm: "0 15px 16px 15px",
+            xs: "0 10px 14px 10px",
+          },
           margin: "0 auto",
         }}
       >

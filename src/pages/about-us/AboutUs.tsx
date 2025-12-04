@@ -11,7 +11,12 @@ const AboutUs = () => {
     <Box
       sx={{
         display: "grid",
-        gridTemplateColumns: "1fr 1fr",
+        gridTemplateColumns: {
+          lg: "1fr 1fr",
+          md: "1fr 1fr",
+          sm: "1fr",
+          xs: "1fr",
+        },
         gridTemplateRows: "auto auto",
       }}
     >
@@ -25,7 +30,12 @@ const AboutUs = () => {
           padding: "50px 50px",
         }}
       >
-        <Typography variant="h1" fontSize={"4rem"} fontWeight={600} mb={4}>
+        <Typography
+          variant="h1"
+          fontSize={{ lg: "4rem", md: "3.8rem", sm: "3.5rem", xs: "3rem" }}
+          fontWeight={600}
+          mb={4}
+        >
           {header}
         </Typography>
         <Typography
@@ -40,10 +50,21 @@ const AboutUs = () => {
           {body}
         </Typography>
       </Box>
-      <img
+      <Box
+        component={"img"}
         src={aboutUsImage}
         alt="About Us"
-        style={{ width: "100%", height: "100%", objectFit: "cover" }}
+        sx={{
+          order: {
+            xs: -1,
+            sm: -1,
+            md: 0,
+            lg: 0,
+          },
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+        }}
       />
       <Box sx={{ gridColumn: "-1 / 1" }}>
         <ContactUsPage />
