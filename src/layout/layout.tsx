@@ -21,7 +21,7 @@ const Layout = () => {
           top: 0,
           left: 0,
           right: 0,
-          height: "130px",
+          height: "100px",
           borderBottom: "1px solid gray",
           backgroundColor: "white",
           zIndex: 1000,
@@ -37,7 +37,7 @@ const Layout = () => {
       <Box
         sx={{
           gridArea: "body",
-          paddingTop: "calc(130px + env(safe-area-inset-top))",
+          paddingTop: "calc(100px + env(safe-area-inset-top))",
           width: "100%",
         }}
       >

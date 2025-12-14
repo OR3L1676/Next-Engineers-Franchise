@@ -48,9 +48,9 @@ const OurMethodology = () => {
           color="primary.contrastText"
           fontSize={{ lg: "24px", md: "22px", sm: "20px", xs: "18px" }}
           fontWeight={600}
-          maxWidth={{ lg: "800px", md: "600px", sm: "400px", xs: "300px" }}
+          maxWidth={{ lg: "800px", md: "600px", sm: "100%", xs: "100%" }}
           whiteSpace={"pre-line"}
-          lineHeight={1}
+          lineHeight={1.2}
         >
           {/* The common ground for all our programs is the teaching methods.
           <br /> our teaching method is based on four principals: */}

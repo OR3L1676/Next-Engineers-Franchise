@@ -43,7 +43,7 @@ const ContactUsPage = () => {
         <Box>
           <Typography
             color="primary.main"
-            fontSize={{ lg: "2.5rem", md: "25px", sm: "20px", xs: "15px" }}
+            fontSize={{ lg: "2.5rem", md: "25px", sm: "30px", xs: "30px" }}
             fontWeight={600}
             variant="h2"
             marginBottom={"20px"}
@@ -54,7 +54,7 @@ const ContactUsPage = () => {
           </Typography>
           <Typography
             color="rgb(59, 196, 2)"
-            fontSize={{ lg: "2.5rem", md: "25px", sm: "20px", xs: "15px" }}
+            fontSize={{ lg: "2.5rem", md: "25px", sm: "30px", xs: "30px" }}
             fontWeight={600}
             variant="h2"
             marginBottom={"20px"}
@@ -64,7 +64,7 @@ const ContactUsPage = () => {
           </Typography>
           <Typography
             color="primary.main"
-            fontSize={{ lg: "1rem", md: "0.9rem", sm: "0.8rem", xs: "0.7rem" }}
+            fontSize={{ lg: "1rem", md: "0.9rem", sm: "1rem", xs: "1rem" }}
             fontWeight={600}
             variant="body1"
             marginBottom={"20px"}

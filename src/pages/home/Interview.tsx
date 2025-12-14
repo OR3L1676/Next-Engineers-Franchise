@@ -58,7 +58,7 @@ const Interview = () => {
             fontSize={{ lg: "29px", md: "25px", sm: "23px", xs: "22px" }}
             fontWeight={600}
             marginLeft={"10px"}
-            maxWidth={{ lg: "460px", md: "400px", sm: "350px", xs: "400px" }}
+            maxWidth={{ lg: "460px", md: "400px", sm: "90%", xs: "90%" }}
           >
             {header}
           </Typography>
@@ -74,8 +74,8 @@ const Interview = () => {
                   maxWidth={{
                     lg: "510px",
                     md: "460px",
-                    sm: "410px",
-                    xs: "360px",
+                    sm: "100%",
+                    xs: "100%",
                   }}
                   margin={0}
                   textAlign="justify"

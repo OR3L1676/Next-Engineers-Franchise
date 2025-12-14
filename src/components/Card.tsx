@@ -11,12 +11,26 @@ type Props = {
 const Card = ({ img, content, color = "#37AEEF" }: Props) => {
   const boxShadow =
     "box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;";
+  const cardSize = {
+    width: 500,
+    height: 540,
+  };
   return (
     <Box>
       <MuiCard
         sx={{
-          maxWidth: 500,
-          height: 540,
+          maxWidth: {
+            lg: cardSize.width,
+            md: cardSize.width,
+            sm: cardSize.width * 1.4,
+            xs: cardSize.width * 1.4,
+          },
+          height: {
+            lg: cardSize.height,
+            md: cardSize.height,
+            sm: cardSize.height * 1.2,
+            xs: cardSize.height * 1.1,
+          },
           backgroundColor: color,
           boxShadow,
         }}
@@ -38,15 +52,16 @@ const Card = ({ img, content, color = "#37AEEF" }: Props) => {
             color={color === "#FEDB03" ? "#4682B4" : "primary.contrastText"}
             gutterBottom
             variant="h5"
+            fontSize={{ lg: "24px", md: "24px", sm: "30px", xs: "24px" }}
             fontWeight={"bold"}
-            textAlign="left"
+            textAlign="justify"
           >
             {content.title}
           </Typography>
           <Typography
             color={color === "#FEDB03" ? "#4682B4" : "primary.contrastText"}
-            textAlign="left"
-            fontSize={{ "14px": "24px" }}
+            textAlign="justify"
+            fontSize={{ lg: "14px", md: "14px", sm: "20px", xs: "16px" }}
           >
             {content.description}
           </Typography>
