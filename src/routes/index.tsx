@@ -6,6 +6,7 @@ import PlansPage from "../pages/plans/Plans.tsx";
 import ContactUsPage from "../pages/home/contact-us/ContactUsPage.tsx";
 import AboutUs from "../pages/about-us/AboutUs.tsx";
 import Workshop from "../pages/workshop/Workshop.tsx";
+import Store from "../pages/store/Store.tsx";
 
 export const router = createBrowserRouter([
   {
@@ -29,6 +30,20 @@ export const router = createBrowserRouter([
       {
         path: "contact",
         element: <AboutUs />,
+      },
+      {
+        path: "store",
+        element: <Store />,
+        children: [
+          {
+            path: "success",
+            element: React.createElement("div", null, "Payment Success Page"),
+          },
+          {
+            path: "fail",
+            element: React.createElement("div", null, "Payment Fail Page"),
+          },
+        ],
       },
 
       // franchaisees routes
