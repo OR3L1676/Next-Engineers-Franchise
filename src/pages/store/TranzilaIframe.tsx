@@ -12,7 +12,6 @@ const TranzilaIframe = ({ product, sum, currency }: Props) => {
   if (!product) return null;
 
   console.log({ product });
-
   //   const formRef = useRef<HTMLFormElement>(null);
   const base_url = import.meta.env.VITE_BASE_URL;
   const base_backend_url = import.meta.env.VITE_BACKEND_URL;
