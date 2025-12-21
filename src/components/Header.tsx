@@ -5,19 +5,22 @@ import Button from "@mui/material/Button";
 import { useNavigate } from "react-router-dom";
 import { useMediaQuery, useTheme } from "@mui/material";
 import HeaderMenu from "./HeaderMenu";
+import TranslationMenu from "./TranslationMenu";
+import { useTranslation } from "react-i18next";
 
 const Header = () => {
   const navigate = useNavigate();
   // font-family: poppins-semibold, poppins, sans-serif;
   const theme = useTheme();
+  const { t } = useTranslation("navbar");
   const isLargeScreen = useMediaQuery(theme.breakpoints.up("md"));
   console.log({ isLargeScreen });
 
   const navigateButtons = [
-    { label: "HOME", path: "/" },
-    { label: "PROGRESS", path: "/progress" },
-    { label: "WORKSHOPS", path: "/workshops" },
-    { label: "CONTACT", path: "/contact" },
+    { label: t("home"), path: "/" },
+    { label: t("progress"), path: "/progress" },
+    { label: t("workshops"), path: "/workshops" },
+    { label: t("contact"), path: "/contact" },
   ];
 
   return (
@@ -45,6 +48,8 @@ const Header = () => {
     >
       <Box
         sx={{
+          direction: { lg: "ltr", md: "ltr", sm: "ltr", xs: "ltr" },
+
           display: { xs: "blcok", sm: "block", md: "block", cursor: "pointer" },
         }}
         onClick={() => navigate("/")}
@@ -96,6 +101,7 @@ const Header = () => {
         ) : (
           <HeaderMenu buttonsValue={navigateButtons} />
         )}
+        {isLargeScreen && <TranslationMenu />}
       </Box>
     </Box>
   );

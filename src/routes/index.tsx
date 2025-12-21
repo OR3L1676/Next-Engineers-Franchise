@@ -8,49 +8,52 @@ import AboutUs from "../pages/about-us/AboutUs.tsx";
 import Workshop from "../pages/workshop/Workshop.tsx";
 import Store from "../pages/store/Store.tsx";
 
-export const router = createBrowserRouter([
-  {
-    path: "/",
-    element: <Layout />,
-    errorElement: React.createElement(
-      "div",
-      null,
-      "error while showing the page"
-    ),
-    children: [
-      { index: true, element: <HomePage /> },
-      {
-        path: "progress",
-        element: <PlansPage />,
-      },
-      {
-        path: "workshops",
-        element: <Workshop />,
-      },
-      {
-        path: "contact",
-        element: <AboutUs />,
-      },
-      {
-        path: "store",
-        element: <Store />,
-        children: [
-          {
-            path: "success",
-            element: React.createElement("div", null, "Payment Success Page"),
-          },
-          {
-            path: "fail",
-            element: React.createElement("div", null, "Payment Fail Page"),
-          },
-        ],
-      },
+export const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      element: <Layout />,
+      errorElement: React.createElement(
+        "div",
+        null,
+        "error while showing the page"
+      ),
+      children: [
+        { index: true, element: <HomePage /> },
+        {
+          path: "progress",
+          element: <PlansPage />,
+        },
+        {
+          path: "workshops",
+          element: <Workshop />,
+        },
+        {
+          path: "contact",
+          element: <AboutUs />,
+        },
+        {
+          path: "store",
+          element: <Store />,
+          children: [
+            {
+              path: "success",
+              element: React.createElement("div", null, "Payment Success Page"),
+            },
+            {
+              path: "fail",
+              element: React.createElement("div", null, "Payment Fail Page"),
+            },
+          ],
+        },
 
-      // franchaisees routes
-      {
-        path: ":franchiseName/*",
-        element: React.createElement("div", null, "franchaisees page"),
-      },
-    ],
-  },
-]);
+        // franchaisees routes
+        {
+          path: ":franchiseName/*",
+          element: React.createElement("div", null, "franchaisees page"),
+        },
+      ],
+    },
+  ],
+  { basename: "/branch" }
+);

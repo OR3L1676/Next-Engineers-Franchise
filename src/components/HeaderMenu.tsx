@@ -4,6 +4,8 @@ import MenuIcon from "@mui/icons-material/Menu";
 import IconButton from "@mui/material/IconButton";
 import { useNavigate } from "react-router-dom";
 import { Box, Button } from "@mui/material";
+import TranslationMenu from "./TranslationMenu";
+import TranslationHeaderMenuItem from "./TranslationHeaderMenuItem";
 
 interface Props {
   buttonsValue: { label: string; path: string }[];
@@ -68,6 +70,7 @@ export default function HeaderMenu({ buttonsValue }: Props) {
               {button.label}
             </Button>
           ))}
+          <TranslationHeaderMenuItem toggleDrawer={toggleDrawer} />
         </Box>
       </Drawer>
     </>
