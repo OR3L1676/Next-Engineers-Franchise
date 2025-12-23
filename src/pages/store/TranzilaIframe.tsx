@@ -1,5 +1,4 @@
-import { Box, Button, Grid, TextField, Typography } from "@mui/material";
-import React, { useEffect, useRef, useState } from "react";
+import { Box } from "@mui/material";
 import type { Product } from "./ProductCard";
 
 type Props = {
@@ -9,13 +8,14 @@ type Props = {
 };
 
 const TranzilaIframe = ({ product, sum, currency }: Props) => {
+  sum;
   if (!product) return null;
 
   console.log({ product });
   //   const formRef = useRef<HTMLFormElement>(null);
   const base_url = import.meta.env.VITE_BASE_URL;
   const base_backend_url = import.meta.env.VITE_BACKEND_URL;
-  const tranzila_url = import.meta.env.VITE_TRANZILA_URL;
+  //   const tranzila_url = import.meta.env.VITE_TRANZILA_URL;
 
   console.log({ base_url }, { base_backend_url });
 

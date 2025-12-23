@@ -3,7 +3,6 @@ import React from "react";
 import Layout from "../layout/layout.tsx";
 import HomePage from "../pages/home/HomePage.tsx";
 import PlansPage from "../pages/plans/Plans.tsx";
-import ContactUsPage from "../pages/home/contact-us/ContactUsPage.tsx";
 import AboutUs from "../pages/about-us/AboutUs.tsx";
 import Workshop from "../pages/workshop/Workshop.tsx";
 import Store from "../pages/store/Store.tsx";
