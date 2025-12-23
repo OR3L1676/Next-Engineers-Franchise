@@ -1,5 +1,4 @@
 import Box from "@mui/material/Box";
-import React from "react";
 import logo from "../assets/header/גרסת RGB לדיגיטיל - לוגו  עגול פרוס באנגלית-01.avif";
 import Button from "@mui/material/Button";
 import { useNavigate } from "react-router-dom";
@@ -17,7 +16,7 @@ const Header = () => {
   console.log({ isLargeScreen });
 
   const navigateButtons = [
-    { label: t("home"), path: "/" },
+    { label: t("home"), path: "//" },
     { label: t("progress"), path: "/progress" },
     { label: t("workshops"), path: "/workshops" },
     { label: t("contact"), path: "/contact" },
@@ -52,7 +51,7 @@ const Header = () => {
 
           display: { xs: "blcok", sm: "block", md: "block", cursor: "pointer" },
         }}
-        onClick={() => navigate("/")}
+        onClick={() => navigate("//")}
       >
         <Box
           component="img"
