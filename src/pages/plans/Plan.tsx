@@ -7,8 +7,9 @@ import {
   Button,
 } from "@mui/material";
 import images from "../../assets/images";
-import type { PlanType } from "../../types/general";
+import { Languages, type PlanType } from "../../types/general";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
 const Plan = ({
   programHeader,
@@ -21,9 +22,12 @@ const Plan = ({
 }: PlanType) => {
   const theme = useTheme();
   const isLargeScreen = useMediaQuery(theme.breakpoints.up("md"));
+  const { t, i18n } = useTranslation("plans");
+  console.log({ t, i18n });
 
   const programSource = images.plans;
-  console.log(programImage, programLogo, programSource);
+
+  const isLTR = i18n.language !== Languages.HE; // Check if the current language is not Hebrew (LTR)
 
   const backgroundImage =
     programSource.backgrounds[
@@ -31,8 +35,6 @@ const Plan = ({
     ];
   const logo =
     programSource.logos[programLogo as keyof typeof programSource.logos];
-  console.log({ backgroundImage });
-  console.log({ logo });
 
   const [textOverflow, setTextOverflow] = useState(true);
 
@@ -63,7 +65,9 @@ const Plan = ({
           {/* White container with program name */}
           <Box
             sx={{
-              background: "rgba(255,255,255,0.8)",
+              backdropFilter: "blur(12px)",
+              WebkitBackdropFilter: "blur(12px)",
+              background: "rgba(255,255,255,0.3)",
               p: "30px 30px 30px 0px",
               borderRadius: "20px",
               boxShadow: "0px 5px 15px rgba(0, 0, 0, 0.35)",
@@ -140,19 +144,35 @@ const Plan = ({
           >
             <Box
               sx={{
-                bgcolor: colorPDes,
+                background: `${colorPDes}70`, // 👈 keeps your color but adds transparency
+                backdropFilter: "blur(12px)",
+                WebkitBackdropFilter: "blur(12px)",
+                border: "1px solid rgba(255, 255, 255, 0.25)",
+                boxShadow: "0 8px 32px rgba(0, 0, 0, 0.2)",
                 p: { md: 2, lg: 3 },
                 width: { sm: "70%", md: "60%" },
                 color: colorPDes === "#FEDB03" ? "black" : "white",
                 fontSize: "17px",
-                borderRadius: "8px 8px 0 0",
+                borderRadius: "12px 12px 0 0",
                 whiteSpace: "pre-line",
-                direction: "rtl",
                 textAlign: "justify",
                 lineHeight: 1.2,
+                direction: isLTR ? "ltr" : "rtl",
+                position: "relative",
+                overflow: "hidden",
               }}
             >
-              {programDes}
+              <Box
+                sx={{
+                  position: "absolute",
+                  inset: 0,
+                  background:
+                    "linear-gradient(135deg, rgba(255,255,255,0.25), rgba(255,255,255,0))",
+                  pointerEvents: "none",
+                }}
+              />
+
+              <Box sx={{ position: "relative" }}>{programDes}</Box>
             </Box>
           </Box>
         )}
@@ -168,7 +188,7 @@ const Plan = ({
             color: colorPDes === "#FEDB03" ? "black" : "white",
             fontSize: "12px",
             whiteSpace: "pre-line",
-            direction: "rtl",
+            direction: isLTR ? "ltr" : "rtl",
             textAlign: "justify",
             display: "flex",
             flexDirection: "column",
@@ -181,6 +201,8 @@ const Plan = ({
               overflow: textOverflow ? "hidden" : "visible",
               textOverflow: "ellipsis",
               transition: "max-height 0.3s ease",
+              direction: isLTR ? "ltr" : "rtl",
+              textAlign: isLTR ? "left" : "right",
             }}
           >
             {programDes}
@@ -190,7 +212,7 @@ const Plan = ({
             variant="contained"
             sx={{ zIndex: 770, mt: 2, backgroundColor: "gray" }}
           >
-            {textOverflow ? "הצג יותר" : "הצג פחות"}
+            {textOverflow ? t("readMore") : t("readLess")}
           </Button>
         </Box>
       )}
