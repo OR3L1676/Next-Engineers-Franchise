@@ -15,7 +15,7 @@ export const router = createBrowserRouter(
       errorElement: React.createElement(
         "div",
         null,
-        "error while showing the page"
+        "error while showing the page",
       ),
       children: [
         { index: true, element: <HomePage /> },
@@ -54,5 +54,5 @@ export const router = createBrowserRouter(
       ],
     },
   ],
-  { basename: "/branch" }
+  // { basename: "/branch" }
 );

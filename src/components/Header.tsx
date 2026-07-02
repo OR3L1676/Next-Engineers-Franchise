@@ -13,10 +13,10 @@ const Header = () => {
   const theme = useTheme();
   const { t } = useTranslation("navbar");
   const isLargeScreen = useMediaQuery(theme.breakpoints.up("md"));
-  console.log({ isLargeScreen });
 
   const navigateButtons = [
-    { label: t("home"), path: "//" },
+    // { label: t("home"), path: "//" },
+    { label: t("home"), path: "/" },
     { label: t("progress"), path: "/progress" },
     { label: t("workshops"), path: "/workshops" },
     { label: t("contact"), path: "/contact" },
@@ -51,7 +51,7 @@ const Header = () => {
 
           display: { xs: "blcok", sm: "block", md: "block", cursor: "pointer" },
         }}
-        onClick={() => navigate("//")}
+        onClick={() => navigate("/")} //navigate("//")
       >
         <Box
           component="img"
