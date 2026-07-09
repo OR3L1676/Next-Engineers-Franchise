@@ -8,7 +8,7 @@ import {
 } from "@mui/material";
 import images from "../../assets/images";
 import { Languages, type PlanType } from "../../types/general";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 const Plan = ({
@@ -23,7 +23,6 @@ const Plan = ({
   const theme = useTheme();
   const isLargeScreen = useMediaQuery(theme.breakpoints.up("md"));
   const { t, i18n } = useTranslation("plans");
-  console.log({ t, i18n });
 
   const programSource = images.plans;
 
@@ -37,6 +36,8 @@ const Plan = ({
     programSource.logos[programLogo as keyof typeof programSource.logos];
 
   const [textOverflow, setTextOverflow] = useState(true);
+  const boxSizeRef = useRef<HTMLDivElement | null>(null);
+  const boxSize = boxSizeRef.current?.getBoundingClientRect();
 
   return (
     <>
@@ -44,6 +45,7 @@ const Plan = ({
         sx={{
           backgroundImage: `url(${backgroundImage})`,
           backgroundSize: "cover",
+          backgroundRepeat: "no-repeat",
           backgroundPosition: "center",
           width: "100%",
           minHeight: { xs: "300px", sm: "400px", md: "90vh" },
@@ -52,6 +54,7 @@ const Plan = ({
           justifyContent: "center",
           alignItems: "flex-start",
           position: "relative",
+          marginBottom: `${boxSize?.height}px`,
         }}
       >
         <Box
@@ -135,7 +138,7 @@ const Plan = ({
           <Box
             sx={{
               position: "absolute",
-              bottom: 0,
+              bottom: `-${boxSize?.height}px`,
               width: "100%",
               zIndex: 1,
               display: "flex",
@@ -143,17 +146,19 @@ const Plan = ({
             }}
           >
             <Box
+              ref={boxSizeRef}
               sx={{
-                background: `${colorPDes}70`, // 👈 keeps your color but adds transparency
-                backdropFilter: "blur(12px)",
-                WebkitBackdropFilter: "blur(12px)",
+                background: `${colorPDes}`, // 👈 keeps your color but adds transparency
+                // background: `${colorPDes}70`, // 👈 keeps your color but adds transparency
+                // backdropFilter: "blur(12px)",
+                // WebkitBackdropFilter: "blur(12px)",
                 border: "1px solid rgba(255, 255, 255, 0.25)",
                 boxShadow: "0 8px 32px rgba(0, 0, 0, 0.2)",
                 p: { md: 2, lg: 3 },
-                width: { sm: "70%", md: "60%" },
+                width: { sm: "70%", md: "90%" },
                 color: colorPDes === "#FEDB03" ? "black" : "white",
                 fontSize: "17px",
-                borderRadius: "12px 12px 0 0",
+                borderRadius: "0 0 12px 12px",
                 whiteSpace: "pre-line",
                 textAlign: "justify",
                 lineHeight: 1.2,

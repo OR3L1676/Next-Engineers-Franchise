@@ -3,7 +3,6 @@ import { Box, Typography } from "@mui/material";
 import Card from "../../components/Card";
 import { useTranslation } from "react-i18next";
 import images from "../../assets/images";
-import theme from "../../theme";
 
 const OurMethodology = () => {
   // const { data: cardContent, isLoading } = useOurMethodologyQuery();
