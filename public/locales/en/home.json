@@ -84,5 +84,11 @@
         "required": false
       }
     ]
+  },
+  "openingVideo": {
+    "title": "Next Engineers",
+    "city": "Brașov",
+    "subtitle": "Learning to love to learn",
+    "contactButton": "Contact Us"
   }
 }

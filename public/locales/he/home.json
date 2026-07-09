@@ -60,5 +60,11 @@
       { "label": "כתובת", "name": "address", "required": false },
       { "label": "הודעה", "name": "message", "required": false }
     ]
+  },
+  "openingVideo": {
+    "title": "מהנדסי הדור הבא",
+    "city": "בראשוב",
+    "subtitle": "ללמוד לאהוב ללמוד",
+    "contactButton": "צרו קשר"
   }
 }

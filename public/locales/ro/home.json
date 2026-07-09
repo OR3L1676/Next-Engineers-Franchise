@@ -60,5 +60,11 @@
       { "label": "Adresă", "name": "address", "required": false },
       { "label": "Mesaj", "name": "message", "required": false }
     ]
+  },
+  "openingVideo": {
+    "title": "Viitorii Ingineri",
+    "city": "Brașov",
+    "subtitle": "Învățăm să iubim să învățăm",
+    "contactButton": "Contactați-ne"
   }
 }

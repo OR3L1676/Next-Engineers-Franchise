@@ -6,6 +6,7 @@ import { Languages } from "./types/general.ts";
 import { CacheProvider, ThemeProvider } from "@emotion/react";
 import { useTheme } from "./theme.ts";
 import { ltrCache, rtlCache } from "./rtlCache.ts";
+import { PopupProvider } from "./hooks/usePopup.tsx";
 const App = () => {
   const { i18n } = useTranslation();
   const direction = i18n.language === "he" ? "rtl" : "ltr";
@@ -19,7 +20,9 @@ const App = () => {
     <>
       <CacheProvider value={direction === "rtl" ? rtlCache : ltrCache}>
         <ThemeProvider theme={useTheme(direction)}>
-          <RouterProvider router={router} />
+          <PopupProvider>
+            <RouterProvider router={router} />
+          </PopupProvider>
         </ThemeProvider>
       </CacheProvider>
     </>
