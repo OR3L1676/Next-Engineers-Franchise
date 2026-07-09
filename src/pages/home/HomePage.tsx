@@ -4,6 +4,7 @@ import Interview from "./Interview";
 import OurMethodology from "./OurMethodology";
 import WeBelive from "./WeBelive";
 import ContactUsPage from "./contact-us/ContactUsPage";
+import OpeningVideo from "./OpeningVideo";
 // import { useHomePageQuery } from "../../api/home-page";
 // import { Languages } from "../../types/general";
 // import { HomePageProvider } from "../../context/homePageContext";
@@ -33,6 +34,7 @@ const HomePage = () => {
         width: "100%",
       }}
     >
+      <OpeningVideo />
       <Summery />
       <Interview />
       <OurMethodology />
