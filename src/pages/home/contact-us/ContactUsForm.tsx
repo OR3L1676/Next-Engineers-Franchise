@@ -1,12 +1,5 @@
 import { useForm, type SubmitHandler } from "react-hook-form";
 import { Box, Button, Grid, IconButton, Stack } from "@mui/material";
-import {
-  FaFacebook,
-  FaInstagram,
-  FaLinkedin,
-  FaYoutube,
-  FaTiktok,
-} from "react-icons/fa";
 import { toastify } from "../../../components/CustomToast";
 import TextFieldForm from "../../../components/form/TextFieldForm";
 import { useContactUsMut } from "../../../api/home-page";
