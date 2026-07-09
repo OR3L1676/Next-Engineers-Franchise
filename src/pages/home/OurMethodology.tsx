@@ -3,6 +3,7 @@ import { Box, Typography } from "@mui/material";
 import Card from "../../components/Card";
 import { useTranslation } from "react-i18next";
 import images from "../../assets/images";
+import theme from "../../theme";
 
 const OurMethodology = () => {
   // const { data: cardContent, isLoading } = useOurMethodologyQuery();
@@ -36,24 +37,40 @@ const OurMethodology = () => {
           gap: "20px",
         }}
       >
+        <Box sx={{ mb: 3 }}>
+          <Typography
+            variant="h2"
+            component="h2"
+            sx={{
+              fontSize: { lg: "64px", md: "56px", sm: "48px", xs: "40px" },
+              fontWeight: 800,
+              color: "nextColors.yellow",
+              mb: 2,
+            }}
+          >
+            {header}
+          </Typography>
+          <Box
+            sx={{
+              height: "8px",
+              width: "60%",
+              background: (theme) => ` ${theme.palette.nextColors.green}`,
+              borderRadius: "40px",
+              margin: "0 auto",
+            }}
+          />
+        </Box>
+
         <Typography
-          color="primary.contrastText"
-          fontSize={{ lg: "58px", md: "50px", sm: "40px", xs: "32px" }}
-          fontWeight={600}
-          maxWidth={{ lg: "800px", md: "600px", sm: "400px", xs: "300px" }}
+          variant="h5"
+          component="p"
+          sx={{
+            color: "primary.contrastText",
+            fontWeight: 600,
+            maxWidth: { lg: "800px", md: "700px", sm: "90%" },
+            lineHeight: 1.7,
+          }}
         >
-          {header}
-        </Typography>
-        <Typography
-          color="primary.contrastText"
-          fontSize={{ lg: "24px", md: "22px", sm: "20px", xs: "18px" }}
-          fontWeight={600}
-          maxWidth={{ lg: "800px", md: "600px", sm: "100%", xs: "100%" }}
-          whiteSpace={"pre-line"}
-          lineHeight={1.2}
-        >
-          {/* The common ground for all our programs is the teaching methods.
-          <br /> our teaching method is based on four principals: */}
           {body}
         </Typography>
 
@@ -74,12 +91,24 @@ const OurMethodology = () => {
         >
           {Array.isArray(cards) &&
             cards?.map((content, index) => (
-              <Card
+              <Box
                 key={index}
-                img={cardImages[content.img]}
-                content={content}
-                color={content.color}
-              />
+                sx={{
+                  transition:
+                    "transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out",
+                  "&:hover": {
+                    transform: "scale(1.05)",
+                    boxShadow: (theme) =>
+                      `0 10px 20px ${theme.palette.action.hover}`,
+                  },
+                }}
+              >
+                <Card
+                  img={cardImages[content.img]}
+                  content={content}
+                  color={content.color}
+                />
+              </Box>
             ))}
         </Box>
       </Box>

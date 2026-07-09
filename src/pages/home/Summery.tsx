@@ -1,4 +1,4 @@
-import { Box, Typography } from "@mui/material";
+import { Box, Button, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
 import { useTranslation } from "react-i18next";
 
@@ -18,18 +18,36 @@ const Summery = () => {
           alignItems: "center",
         }}
       >
-        <Typography
-          fontSize={{ lg: "58px", md: "50px", sm: "40px", xs: "32px" }}
-          color="primary.contrastText"
-          textAlign="left"
-          fontWeight={600}
-          marginBottom="20px"
-          maxWidth={{ lg: "800px", md: "700px", sm: "500px", xs: "450px" }}
+        <Box
+          sx={{
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+            marginBottom: "20px",
+          }}
         >
-          {header}
-        </Typography>
+          <Box
+            sx={{
+              width: "110px",
+              height: "14px",
+              backgroundColor: "nextColors.green",
+              borderRadius: "40px",
+              transform: "rotate(90deg)",
+              marginRight: "-20px",
+            }}
+          />
+          <Typography
+            fontSize={{ lg: "58px", md: "50px", sm: "40px", xs: "32px" }}
+            color="primary.contrastText"
+            textAlign="left"
+            fontWeight={600}
+            maxWidth={{ lg: "800px", md: "700px", sm: "500px", xs: "450px" }}
+          >
+            {header}
+          </Typography>
+        </Box>
         <Typography
-          fontSize={{ lg: "16px", md: "16px", sm: "16px", xs: "16px" }}
+          fontSize={{ lg: "23px", md: "20px", sm: "18px", xs: "18px" }}
           color="primary.contrastText"
           textAlign="justify"
           fontWeight={500}
@@ -37,6 +55,17 @@ const Summery = () => {
         >
           {body}
         </Typography>
+        <Button
+          variant="contained"
+          color="secondary"
+          sx={{
+            marginTop: "20px",
+            padding: "10px 20px",
+            fontSize: "20px",
+          }}
+        >
+          {t("Summery.button")}
+        </Button>
       </Box>
     </PartContainer>
   );

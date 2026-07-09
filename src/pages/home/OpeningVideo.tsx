@@ -1,6 +1,7 @@
 import { Box, Button, Typography } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import { usePopup } from "../../hooks/usePopup";
+import ContactUsForm from "./contact-us/ContactUsForm";
 
 const OpeningVideo = () => {
   const { t } = useTranslation("home");
@@ -14,14 +15,8 @@ const OpeningVideo = () => {
   const { setComponent, setIsOpen } = usePopup();
   const handleContactClick = () => {
     setComponent(
-      <Box
-        sx={{
-          height: "80vh",
-          width: "80vw",
-          bgcolor: "red",
-        }}
-      >
-        <Typography variant="h6">Contact information goes here</Typography>,
+      <Box>
+        <ContactUsForm />
       </Box>,
     );
     setIsOpen(true);

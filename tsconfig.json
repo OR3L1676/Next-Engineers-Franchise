@@ -12,6 +12,7 @@
     "strict": true, // Enables strict type checking
     "target": "esnext", // Specifies modern JavaScript output
     "baseUrl": "./", // Sets the base directory for module resolution
+    "ignoreDeprecations": "6.0",
     "paths": {
       "@/*": ["src/*"] // Adds support for module aliases
     }

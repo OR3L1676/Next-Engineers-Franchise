@@ -16,6 +16,7 @@ import {
 } from "./contact-us-form-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useTranslation } from "react-i18next";
+import { SOCIALS } from "../../../constants/socials";
 
 interface ContactFormInputs {
   firstName?: string;
@@ -139,23 +140,7 @@ const ContactUsForm = () => {
         mb={5}
         maxWidth={"100%"}
       >
-        {[
-          {
-            href: "https://www.facebook.com/Next.Engineers.group/",
-            icon: FaFacebook,
-          },
-          {
-            href: "https://www.instagram.com/next_engineers_group/",
-            icon: FaInstagram,
-          },
-          {
-            href: "https://www.linkedin.com/in/nextengineersltd/",
-            icon: FaLinkedin,
-          },
-          { href: "https://www.youtube.com/@next_engineers", icon: FaYoutube },
-
-          { href: "https://www.tiktok.com/@next_engineers", icon: FaTiktok },
-        ].map(({ href, icon: Icon }, i) => (
+        {SOCIALS.map(({ href, Icon }, i) => (
           <IconButton
             key={i}
             href={href}
@@ -187,7 +172,7 @@ const ContactUsForm = () => {
             boxShadow: 2,
           }}
         >
-          {isSubmitting ? "שולח..." : "שלח"}
+          {t("ContactUs.button")}
         </Button>
       </Box>
     </Box>

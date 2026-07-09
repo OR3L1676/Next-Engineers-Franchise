@@ -11,7 +11,7 @@ const Interview = () => {
 
   const {
     homePage: {
-      Interview: { movingModel },
+      Interview: { rima_with_kids },
     },
   } = images;
 
@@ -21,11 +21,12 @@ const Interview = () => {
         sx={{
           display: "grid",
           gridTemplateColumns: {
-            lg: "minmax(400px, 1fr) 700px",
-            md: "minmax(400px, 1fr) 400px",
+            lg: "1fr 1fr",
+            md: "1fr 1fr",
             sm: "1fr",
             xs: "1fr",
           },
+          justifyItems: "center",
         }}
       >
         <Box
@@ -41,7 +42,7 @@ const Interview = () => {
               height: "auto",
               objectFit: "cover",
             }}
-            src={movingModel}
+            src={rima_with_kids}
           />
         </Box>
         <Box
@@ -51,24 +52,37 @@ const Interview = () => {
             flexDirection: "column",
             alignItems: "center",
             gap: "40px",
+            paddingLeft: "20px",
           }}
         >
-          <Typography
-            color="primary.main"
-            fontSize={{ lg: "29px", md: "25px", sm: "23px", xs: "22px" }}
-            fontWeight={600}
-            marginLeft={"10px"}
-            maxWidth={{ lg: "460px", md: "400px", sm: "90%", xs: "90%" }}
-          >
-            {header}
-          </Typography>
+          <Box>
+            <Typography
+              color="primary.main"
+              fontSize={{ lg: "42px", md: "25px", sm: "23px", xs: "22px" }}
+              fontWeight={600}
+              marginLeft={"10px"}
+              maxWidth={{ lg: "460px", md: "400px", sm: "90%", xs: "90%" }}
+            >
+              {header}
+            </Typography>
+            <Box
+              sx={{
+                borderTop: "6px solid #FFB800",
+                borderBottom: "1px solid #FFB800",
+                margin: "auto",
+                width: "100%",
+                borderRadius: "3px",
+                maxWidth: { lg: "460px", md: "400px", sm: "90%", xs: "90%" },
+              }}
+            />
+          </Box>
           <Box>
             {Array.isArray(body) &&
               body?.map((text, index) => (
                 <Typography
                   key={index}
                   color="textPrimary"
-                  fontSize={"16px"}
+                  fontSize={"20px"}
                   fontWeight={300}
                   fontFamily={"Arial, Helvetica, sans-serif"}
                   maxWidth={{

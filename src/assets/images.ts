@@ -28,7 +28,7 @@ import inventorsSquaredLogo from "./plans-src/ממציאים_בריבוע.webp";
 import robologieLogo from "./plans-src/רובולוגי.webp";
 import firstGradesLogo from "./plans-src/תלן.webp";
 import secondGradesLogo from "./plans-src/תלן.webp";
-import movingModel from "./homepage/moving_model.gif";
+import rima_with_kids from "./homepage/rima_with_kids.webp";
 
 /* workshop logos */
 import steamWorkshopImg from "./workshop/steam_workShop.avif";
@@ -71,7 +71,7 @@ export const images = {
       weBelieveImage,
     },
     Interview: {
-      movingModel,
+      rima_with_kids,
     },
   },
   plans: {

@@ -1,19 +1,19 @@
 {
   "Summery": {
     "header": "STEAM Learning for Children",
-    "body": "In recent years, science education has received increasing attention around the world, and the STEAM approach, which integrates interdisciplinary learning across science, technology, engineering, arts, and mathematics, has become one of the most successful educational methods. STEAM-based programs help students develop the skills they need to succeed in a rapidly evolving technological world. Many parents recognize the importance of engineering, technology, and science for their children's future and actively seek programs that provide these opportunities. At Next Engineers Network, we believe these programs foster a positive attitude toward learning through play and hands-on experiences, helping children succeed both today and in the future."
+    "body": "In recent years, science education has received increasing attention around the world, and the STEAM approach, which integrates interdisciplinary learning across science, technology, engineering, arts, and mathematics, has become one of the most successful educational methods. STEAM-based programs help students develop the skills they need to succeed in a rapidly evolving technological world. Many parents recognize the importance of engineering, technology, and science for their children's future and actively seek programs that provide these opportunities. At Next Engineers Network, we believe these programs foster a positive attitude toward learning through play and hands-on experiences, helping children succeed both today and in the future.",
+    "button": "Reserve an Activity at - Engineers Next"
   },
   "Interview": {
-    "header": "Enhance Your Children's Knowledge and Skills with Next Engineers Programs",
+    "header": "Our Approach",
     "body": [
-      "Our unique teaching method enables children to learn through enjoyment while developing a wide range of valuable skills. Throughout our programs, children explore fundamental concepts in physics, engineering, mathematics, and other exciting STEAM subjects. We provide students with a unique opportunity to apply STEAM principles creatively through practical, hands-on activities.",
-      "Our students design, build, and experiment with a variety of structures and mechanisms, allowing them to solve real-world problems while developing critical thinking skills. This experiential approach not only enriches academic knowledge but also strengthens creativity, teamwork, and communication skills.",
-      "STEAM education inspires students to become curious, creative, and highly motivated learners while preparing them for a future where technology plays an increasingly important role.",
-      "We operate hundreds of educational centers across the country, including community centers, schools, and after-school programs. Our programs are designed for children ages 4–12."
+      "Method Engineers Next is an experiential learning program for children, based on learning through building, playing, exploring, and experimenting.",
+      "During the activity, children learn in a natural and fun way, and are exposed to the fundamentals of learning - in a simple, practical, and enjoyable manner.",
+      "In every lesson, they build a unique model developed by us. The model illustrates the principles and ideas being taught, allowing the children to understand them through action, experimentation, and discovery."
     ]
   },
   "OurMethodology": {
-    "header": "Our Methodology",
+    "header": "4 Golden Rules of Our Methodology",
     "body": "All of our programs are built upon a shared teaching philosophy based on four core principles:",
     "cards": [
       {
@@ -83,7 +83,8 @@
         "name": "message",
         "required": false
       }
-    ]
+    ],
+    "button": "Submit"
   },
   "openingVideo": {
     "title": "Next Engineers",

@@ -12,14 +12,17 @@ export const PopupProvider = ({ children }: { children: React.ReactNode }) => {
   const [content, setContent] = useState<React.ReactNode>(null);
 
   const setComponent = (content: React.ReactNode) => setContent(content);
-
   const setIsOpen = (isOpen: boolean) => setOpen(isOpen);
 
   return (
     <PopupContext.Provider value={{ setComponent, setIsOpen }}>
       {children}
 
-      <Modal open={open} onClose={() => setIsOpen(false)}>
+      <Modal
+        sx={{ display: "flex", alignItems: "center", justifyContent: "center" }}
+        open={open}
+        onClose={() => setIsOpen(false)}
+      >
         <>{content}</>
       </Modal>
     </PopupContext.Provider>
