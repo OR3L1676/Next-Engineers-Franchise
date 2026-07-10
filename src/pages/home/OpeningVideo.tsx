@@ -36,7 +36,7 @@ const OpeningVideo = () => {
           position: "absolute",
           bottom: "10%",
           left: "5%",
-          maxWidth: "min(max(100%, 100vw), 100%)",
+          width: { md: "auto", sm: "35%", xs: "50%" },
           height: "auto",
           display: "flex",
           flexDirection: "column",
@@ -45,30 +45,51 @@ const OpeningVideo = () => {
           textAlign: "center",
           borderRadius: "10px",
           padding: "20px",
-          gap: 2,
+          gap: { md: "20px", xs: "10px" },
           color: "white",
           // Add a subtle dark overlay for better text readability
           backgroundColor: "rgba(0, 0, 0, 0.3)",
         }}
       >
-        <Typography variant="h2" component="h1" fontWeight="bold">
+        <Typography
+          variant="h2"
+          component="h1"
+          fontWeight="bold"
+          sx={{
+            fontSize: { md: "30px", xs: "20px" },
+          }}
+        >
           {title}
         </Typography>
-        <Typography variant="h4" component="h2">
+        <Typography
+          variant="h4"
+          component="h2"
+          sx={{
+            fontSize: { md: "24px", xs: "13px" },
+          }}
+        >
           {city}
         </Typography>
-        <Typography variant="h5" sx={{ fontStyle: "italic" }}>
+        <Typography
+          variant="h5"
+          sx={{ fontStyle: "italic", fontSize: { md: "24px", xs: "13px" } }}
+        >
           {subtitle}
         </Typography>
         <Button
           onClick={handleContactClick}
           variant="contained"
           color="primary"
-          sx={{ mt: 3 }}
+          sx={{ fontSize: { md: "24px", xs: "13px" }, mt: { md: 3, xs: 0 } }}
         >
           {contactButton}
         </Button>
       </Box>
+      <p
+        style={{
+          fontSize: "",
+        }}
+      ></p>
       <video
         src={video}
         title="YouTube video player"

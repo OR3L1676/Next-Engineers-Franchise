@@ -8,7 +8,7 @@ import {
 } from "@mui/material";
 import images from "../../assets/images";
 import { Languages, type PlanType } from "../../types/general";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 const Plan = ({
@@ -37,7 +37,50 @@ const Plan = ({
 
   const [textOverflow, setTextOverflow] = useState(true);
   const boxSizeRef = useRef<HTMLDivElement | null>(null);
-  const boxSize = boxSizeRef.current?.getBoundingClientRect();
+
+  const [boxRect, setBoxRect] = useState<DOMRect | null>(null);
+  useEffect(() => {
+    const observer = new ResizeObserver(() => {
+      if (boxSizeRef.current) {
+        const newBoxSize = boxSizeRef.current.getBoundingClientRect();
+        setBoxRect(newBoxSize);
+      }
+    });
+
+    if (boxSizeRef.current) {
+      observer.observe(boxSizeRef.current);
+    }
+
+    return () => {
+      if (boxSizeRef.current) {
+        observer.unobserve(boxSizeRef.current);
+      }
+    };
+  }, []);
+
+  const planRef = useRef<HTMLDivElement | null>(null);
+  const [inView, setInView] = useState(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true);
+          observer.unobserve(entry.target);
+        }
+      },
+      { threshold: 0.1 },
+    );
+
+    const currentRef = planRef.current;
+    if (currentRef) {
+      observer.observe(currentRef);
+    }
+
+    return () => {
+      currentRef && observer.unobserve(currentRef);
+    };
+  }, []);
 
   return (
     <>
@@ -48,13 +91,18 @@ const Plan = ({
           backgroundRepeat: "no-repeat",
           backgroundPosition: "center",
           width: "100%",
+          aspectRatio: isLargeScreen ? "16/9" : "auto",
           minHeight: { xs: "300px", sm: "400px", md: "90vh" },
           maxHeight: "1000px",
           display: "flex",
           justifyContent: "center",
           alignItems: "flex-start",
           position: "relative",
-          marginBottom: `${boxSize?.height}px`,
+          marginBottom: isLargeScreen ? `${boxRect?.height}px` : 0,
+          opacity: inView ? 1 : 0,
+          transform: inView ? "translateY(0)" : "translateY(50px)",
+          transition: "opacity 0.6s ease-out, transform 0.6s ease-out",
+          willChange: "opacity, transform",
         }}
       >
         <Box
@@ -66,7 +114,9 @@ const Plan = ({
           }}
         >
           {/* White container with program name */}
+
           <Box
+            ref={planRef}
             sx={{
               backdropFilter: "blur(12px)",
               WebkitBackdropFilter: "blur(12px)",
@@ -138,7 +188,7 @@ const Plan = ({
           <Box
             sx={{
               position: "absolute",
-              bottom: `-${boxSize?.height}px`,
+              bottom: isLargeScreen ? `-${boxRect?.height}px` : 0,
               width: "100%",
               zIndex: 1,
               display: "flex",
@@ -148,14 +198,11 @@ const Plan = ({
             <Box
               ref={boxSizeRef}
               sx={{
-                background: `${colorPDes}`, // 👈 keeps your color but adds transparency
-                // background: `${colorPDes}70`, // 👈 keeps your color but adds transparency
-                // backdropFilter: "blur(12px)",
-                // WebkitBackdropFilter: "blur(12px)",
+                background: `${colorPDes}`,
                 border: "1px solid rgba(255, 255, 255, 0.25)",
                 boxShadow: "0 8px 32px rgba(0, 0, 0, 0.2)",
                 p: { md: 2, lg: 3 },
-                width: { sm: "70%", md: "90%" },
+                width: { sm: "70%", md: "60%" },
                 color: colorPDes === "#FEDB03" ? "black" : "white",
                 fontSize: "17px",
                 borderRadius: "0 0 12px 12px",

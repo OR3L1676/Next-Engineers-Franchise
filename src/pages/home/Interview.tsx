@@ -60,8 +60,6 @@ const Interview = () => {
               color="primary.main"
               fontSize={{ lg: "42px", md: "25px", sm: "23px", xs: "22px" }}
               fontWeight={600}
-              marginLeft={"10px"}
-              maxWidth={{ lg: "460px", md: "400px", sm: "90%", xs: "90%" }}
             >
               {header}
             </Typography>

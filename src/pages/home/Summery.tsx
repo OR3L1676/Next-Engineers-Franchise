@@ -28,8 +28,8 @@ const Summery = () => {
         >
           <Box
             sx={{
-              width: "110px",
-              height: "14px",
+              width: { lg: "90px", md: "70px", sm: "60px", xs: "50px" },
+              height: { lg: "14px", md: "12px", sm: "10px", xs: "8px" },
               backgroundColor: "nextColors.green",
               borderRadius: "40px",
               transform: "rotate(90deg)",
@@ -41,6 +41,7 @@ const Summery = () => {
             color="primary.contrastText"
             textAlign="left"
             fontWeight={600}
+            sx={{ marginLeft: { md: "0", xs: "10px" } }}
             maxWidth={{ lg: "800px", md: "700px", sm: "500px", xs: "450px" }}
           >
             {header}

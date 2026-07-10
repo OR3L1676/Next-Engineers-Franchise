@@ -54,6 +54,7 @@ const PlansPage = () => {
               fontSize: isLargeScreen ? "1.25rem" : "1rem",
               color: "white",
               textAlign: "justify",
+              margin: "0 auto",
             }}
           >
             {body}
