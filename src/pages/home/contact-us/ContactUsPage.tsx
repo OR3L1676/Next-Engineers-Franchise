@@ -3,6 +3,7 @@ import contactImge from "../../../assets/homepage/contact-us-imge.avif";
 import ContactUsForm from "./ContactUsForm";
 import contactusformimage from "../../../assets/homepage/contact-us-form-image.webp";
 import { useTranslation } from "react-i18next";
+import Rococar from "../../../assets/gifs/Rcocar";
 
 const ContactUsPage = () => {
   const { t } = useTranslation("home");
@@ -49,6 +50,9 @@ const ContactUsPage = () => {
             marginBottom={"20px"}
             textAlign="center"
             marginY={0}
+            sx={{
+              textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+            }}
           >
             {header}
           </Typography>
@@ -59,6 +63,9 @@ const ContactUsPage = () => {
             variant="h2"
             marginBottom={"20px"}
             textAlign="center"
+            sx={{
+              textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+            }}
           >
             {subHeader}
           </Typography>
@@ -70,6 +77,9 @@ const ContactUsPage = () => {
             marginBottom={"20px"}
             textAlign="right"
             whiteSpace={"pre-line"}
+            sx={{
+              textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+            }}
           >
             {body}
           </Typography>
@@ -78,8 +88,17 @@ const ContactUsPage = () => {
           sx={{
             minWidth: { xs: "100%", md: "50%" },
             height: "auto",
+            marginTop: "10px",
+            position: "relative",
           }}
         >
+          <Box
+            sx={{ width: "100%", position: "absolute", top: "-30px", left: 0 }}
+          >
+            <Rococar
+              sx={{ height: { md: "120px", sm: "160px", xs: "130px" } }}
+            />
+          </Box>
           <ContactUsForm />
         </Box>
       </Box>

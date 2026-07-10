@@ -45,6 +45,7 @@ const OurMethodology = () => {
               fontWeight: 800,
               color: "nextColors.yellow",
               mb: 2,
+              textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
             }}
           >
             {header}
@@ -56,6 +57,7 @@ const OurMethodology = () => {
               background: (theme) => ` ${theme.palette.nextColors.green}`,
               borderRadius: "40px",
               margin: "0 auto",
+              boxShadow: "1px 1px 3px rgba(0,0,0,0.4)",
             }}
           />
         </Box>
@@ -68,6 +70,7 @@ const OurMethodology = () => {
             fontWeight: 600,
             maxWidth: { lg: "800px", md: "700px", sm: "90%" },
             lineHeight: 1.7,
+            textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
           }}
         >
           {body}

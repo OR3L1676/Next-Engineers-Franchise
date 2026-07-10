@@ -76,8 +76,8 @@ const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
               workshop.image === "workshop_steamtheme"
                 ? "nextColors.yellow"
                 : workshop.image === "workshop_goldenageimage"
-                ? "nextColors.blue"
-                : "transparent",
+                  ? "nextColors.blue"
+                  : "transparent",
             order: {
               xs: 2,
               sm: 2,

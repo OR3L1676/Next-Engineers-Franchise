@@ -44,6 +44,9 @@ const WeBelive = () => {
               fontSize={{ lg: "36px", md: "30px", sm: "25px", xs: "30px" }}
               fontWeight={600}
               textAlign={"left"}
+              sx={{
+                textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+              }}
             >
               {header}
             </Typography>

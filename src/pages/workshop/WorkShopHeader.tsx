@@ -1,6 +1,5 @@
-import { Typography } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
-import VideoCustom from "../../components/VideoCustom";
 
 type Props = {
   workshopTitle: string;
@@ -52,7 +51,24 @@ const WorkShopHeader = ({
       >
         {workshopDescription}
       </Typography>
-      <VideoCustom videoUrl={workshopvideo} />
+      <Box
+        sx={{
+          aspectRatio: "16/9",
+          width: { md: "60%", xs: "100%" },
+          margin: "0 auto",
+        }}
+      >
+        <iframe
+          src={workshopvideo}
+          style={{
+            width: "100%",
+            height: "auto",
+            aspectRatio: "16/9",
+            border: 0,
+          }}
+        />
+      </Box>
+      {/* <VideoCustom videoUrl={workshopvideo} /> */}
     </PartContainer>
   );
 };

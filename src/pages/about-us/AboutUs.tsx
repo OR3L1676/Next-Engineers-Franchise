@@ -1,12 +1,17 @@
 import { Box, Typography } from "@mui/material";
-import aboutUsImage from "../../assets/about-us/03355b_333b5e4c885b4babba52d71e11a0e7fa~mv2-75dfa008.webp";
 import ContactUsPage from "../home/contact-us/ContactUsPage";
 import { useTranslation } from "react-i18next";
+import { useIsLTR } from "../../hooks/useIsLTR";
+import images from "../../assets/images";
 
 const AboutUs = () => {
   const { t } = useTranslation("about-us");
   const header = t("header");
   const body = t("body");
+  const aboutUsImage = images.contactUs.contactUsImage;
+
+  const { isLTR } = useIsLTR();
+
   return (
     <Box
       sx={{
@@ -41,7 +46,7 @@ const AboutUs = () => {
         <Typography
           variant="body1"
           sx={{
-            direction: "rtl",
+            direction: isLTR ? "ltr" : "rtl",
             whiteSpace: "break-spaces",
             textAlign: "justify",
             fontSize: "1.25rem",

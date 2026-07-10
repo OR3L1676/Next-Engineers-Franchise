@@ -43,6 +43,7 @@ const PlansPage = () => {
               mb: "20px",
               textAlign: "center",
               fontWeight: 700,
+              textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
             }}
           >
             {header}
@@ -55,6 +56,7 @@ const PlansPage = () => {
               color: "white",
               textAlign: "justify",
               margin: "0 auto",
+              textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
             }}
           >
             {body}

@@ -19,6 +19,7 @@ const Header = () => {
     { label: t("home"), path: "/" },
     { label: t("progress"), path: "/progress" },
     { label: t("workshops"), path: "/workshops" },
+    { label: t("about"), path: "/about" },
     { label: t("contact"), path: "/contact" },
   ];
 

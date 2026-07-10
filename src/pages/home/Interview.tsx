@@ -60,6 +60,9 @@ const Interview = () => {
               color="primary.main"
               fontSize={{ lg: "42px", md: "25px", sm: "23px", xs: "22px" }}
               fontWeight={600}
+              sx={{
+                textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+              }}
             >
               {header}
             </Typography>
@@ -71,6 +74,7 @@ const Interview = () => {
                 width: "100%",
                 borderRadius: "3px",
                 maxWidth: { lg: "460px", md: "400px", sm: "90%", xs: "90%" },
+                boxShadow: "1px 1px 3px rgba(0,0,0,0.4)",
               }}
             />
           </Box>

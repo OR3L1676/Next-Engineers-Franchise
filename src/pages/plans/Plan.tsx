@@ -7,9 +7,10 @@ import {
   Button,
 } from "@mui/material";
 import images from "../../assets/images";
-import { Languages, type PlanType } from "../../types/general";
+import { type PlanType } from "../../types/general";
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { useIsLTR } from "../../hooks/useIsLTR";
 
 const Plan = ({
   programHeader,
@@ -22,11 +23,11 @@ const Plan = ({
 }: PlanType) => {
   const theme = useTheme();
   const isLargeScreen = useMediaQuery(theme.breakpoints.up("md"));
-  const { t, i18n } = useTranslation("plans");
+  const { t } = useTranslation("plans");
 
   const programSource = images.plans;
 
-  const isLTR = i18n.language !== Languages.HE; // Check if the current language is not Hebrew (LTR)
+  const { isLTR } = useIsLTR();
 
   const backgroundImage =
     programSource.backgrounds[
@@ -91,7 +92,6 @@ const Plan = ({
           backgroundRepeat: "no-repeat",
           backgroundPosition: "center",
           width: "100%",
-          aspectRatio: isLargeScreen ? "16/9" : "auto",
           minHeight: { xs: "300px", sm: "400px", md: "90vh" },
           maxHeight: "1000px",
           display: "flex",
@@ -159,6 +159,7 @@ const Plan = ({
                     textAlign: "right",
                     width: { xs: "100%", md: "75%" },
                     direction: "rtl",
+                    textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
                   }}
                 >
                   {programHeader}
@@ -224,7 +225,14 @@ const Plan = ({
                 }}
               />
 
-              <Box sx={{ position: "relative" }}>{programDes}</Box>
+              <Box
+                sx={{
+                  position: "relative",
+                  textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+                }}
+              >
+                {programDes}
+              </Box>
             </Box>
           </Box>
         )}

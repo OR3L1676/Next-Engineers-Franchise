@@ -34,14 +34,18 @@ const Summery = () => {
               borderRadius: "40px",
               transform: "rotate(90deg)",
               marginRight: "-20px",
+              boxShadow: "1px 1px 3px rgba(0,0,0,0.4)",
             }}
           />
           <Typography
             fontSize={{ lg: "58px", md: "50px", sm: "40px", xs: "32px" }}
-            color="primary.contrastText"
+            color="nextColors.green"
             textAlign="left"
             fontWeight={600}
-            sx={{ marginLeft: { md: "0", xs: "10px" } }}
+            sx={{
+              marginLeft: { md: "0", xs: "10px" },
+              textShadow: "1px 1px 3px rgba(0, 0, 0, 0.4)",
+            }}
             maxWidth={{ lg: "800px", md: "700px", sm: "500px", xs: "450px" }}
           >
             {header}
@@ -53,6 +57,9 @@ const Summery = () => {
           textAlign="justify"
           fontWeight={500}
           maxWidth={{ lg: "850px", md: "750px", sm: "600px", xs: "500px" }}
+          sx={{
+            textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+          }}
         >
           {body}
         </Typography>
