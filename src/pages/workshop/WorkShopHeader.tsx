@@ -39,7 +39,7 @@ const WorkShopHeader = ({
           maxWidth: "1000px",
           fontSize: { lg: "16px", md: "15px", sm: "14px", xs: "13px" },
           color: "white",
-          textAlign: "justify",
+          textAlign: "center",
           padding: {
             lg: "0 0 20px 0",
             md: "0 0 18px 0",

@@ -1,6 +1,8 @@
 import { Box, Button, Typography } from "@mui/material";
 import PartContainer from "../../components/PartContainer";
 import { useTranslation } from "react-i18next";
+import { usePopup } from "../../hooks/usePopup";
+import ContactUsForm from "./contact-us/ContactUsForm";
 
 const Summery = () => {
   // const homePage = useContext(HomePageContext);
@@ -8,6 +10,16 @@ const Summery = () => {
   const { t } = useTranslation("home");
   const header = t("Summery.header");
   const body = t("Summery.body");
+
+  const { setComponent, setIsOpen } = usePopup();
+  const handleContactClick = () => {
+    setComponent(
+      <Box>
+        <ContactUsForm />
+      </Box>,
+    );
+    setIsOpen(true);
+  };
   return (
     <PartContainer backgroundType="primary">
       <Box
@@ -26,17 +38,6 @@ const Summery = () => {
             marginBottom: "20px",
           }}
         >
-          <Box
-            sx={{
-              width: { lg: "90px", md: "70px", sm: "60px", xs: "50px" },
-              height: { lg: "14px", md: "12px", sm: "10px", xs: "8px" },
-              backgroundColor: "nextColors.green",
-              borderRadius: "40px",
-              transform: "rotate(90deg)",
-              marginRight: "-20px",
-              boxShadow: "1px 1px 3px rgba(0,0,0,0.4)",
-            }}
-          />
           <Typography
             fontSize={{ lg: "58px", md: "50px", sm: "40px", xs: "32px" }}
             color="nextColors.green"
@@ -66,6 +67,7 @@ const Summery = () => {
         <Button
           variant="contained"
           color="secondary"
+          onClick={handleContactClick}
           sx={{
             marginTop: "20px",
             padding: "10px 20px",

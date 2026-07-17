@@ -32,10 +32,10 @@ export const router = createBrowserRouter(
           path: "about",
           element: <AboutUs />,
         },
-        {
-          path: "contact",
-          element: <Contact />,
-        },
+        // {
+        //   path: "contact",
+        //   element: <Contact />,
+        // },
         {
           path: "store",
           element: <Store />,

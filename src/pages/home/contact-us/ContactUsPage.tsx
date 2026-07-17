@@ -10,6 +10,7 @@ const ContactUsPage = () => {
   const header = t("ContactUs.header");
   const subHeader = t("ContactUs.subHeader");
   const body = t("ContactUs.body");
+
   return (
     <Box
       sx={{
@@ -38,7 +39,8 @@ const ContactUsPage = () => {
           justifyContent: "center",
           alignItems: "center",
           flexDirection: "column",
-          p: { xs: 2, md: 4 },
+          pt: 15,
+          pb: 5,
         }}
       >
         <Box>
@@ -75,7 +77,7 @@ const ContactUsPage = () => {
             fontWeight={600}
             variant="body1"
             marginBottom={"20px"}
-            textAlign="right"
+            textAlign={"left"}
             whiteSpace={"pre-line"}
             sx={{
               textShadow: "1px 1px 3px rgba(0,0,0,0.4)",

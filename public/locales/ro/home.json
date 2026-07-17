@@ -1,7 +1,7 @@
 {
   "Summery": {
     "header": "Bine ați venit!",
-    "body": "Academia Engineers Next este acum disponibilă în Brașov, invitând copiii să învețe, să creeze și să exploreze prin experiențe STEAM distractive și îmbogățitoare.\n\nProgramele noastre combină ingineria, știința, creativitatea, tehnologia și gândirea practică, într-un mediu suportiv, pozitiv și curios. La centrul din Brașov, copiii se bucură de învățare activă, construind, experimentând și descoperind - în grupuri mici și sub îndrumarea unor instructori profesioniști.\n\nVizitați Academia Next Generation Engineers din Brașov și cunoașteți lumea noastră a învățării.",
+    "body": "Academia Engineers Next este acum disponibilă și în Brașov, invitând copiii să învețe, să creeze și să exploreze prin experiențe STEAM distractive și îmbogățitoare.\n\nProgramele noastre combină ingineria, știința, creativitatea, tehnologia și gândirea practică, într-un mediu suportiv, pozitiv și curios. La centrul din Brașov, copiii se bucură de învățare activă, construind, experimentând și descoperind — în grupuri mici și sub îndrumarea unor instructori profesioniști.\n\nVizitați Academia Next Generation Engineers din Brașov și cunoașteți lumea noastră a învățării.",
     "button": "Rezervați o activitate de la - Engineers Next"
   },
   "Interview": {
@@ -51,7 +51,7 @@
   "ContactUs": {
     "header": "Deci, ce mai aștepți? Hai să începem!",
     "subHeader": "Alătură-te familiei noastre!",
-    "body": "Contactați-ne \n Rețeaua Inginerii Generației Viitoare \n nextengineers@gmail.com :Email",
+    "body": "Contactați-ne \n Rețeaua Inginerii Generației Viitoare \n Email: info@nextengineers.com",
     "formInputs": [
       { "label": "Prenume", "name": "firstName", "required": false },
       { "label": "Nume", "name": "lastName", "required": false },

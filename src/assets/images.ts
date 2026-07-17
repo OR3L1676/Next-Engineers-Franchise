@@ -22,13 +22,21 @@ import firstGradeBackground from "./plans-src/firstgradebackground.webp";
 import secondGradeBackground from "./plans-src/secondgradebackground.webp";
 
 /* plans logos (filenames include Hebrew) */
-import mamageniusLogo from "./plans-src/גאון_של_אמא.webp";
-import crazyInventorsLogo from "./plans-src/ממציאים_משוגעים.webp";
-import inventorsSquaredLogo from "./plans-src/ממציאים_בריבוע.webp";
-import robologieLogo from "./plans-src/רובולוגי.webp";
-import firstGradesLogo from "./plans-src/תלן.webp";
-import secondGradesLogo from "./plans-src/תלן.webp";
+import mamageniusLogoHe from "./plans-src/גאון_של_אמא.webp";
+import crazyInventorsLogoHe from "./plans-src/ממציאים_משוגעים.webp";
+import inventorsSquaredLogoHe from "./plans-src/ממציאים_בריבוע.webp";
+import robologieLogoHe from "./plans-src/רובולוגי.webp";
+import firstGradesLogoHe from "./plans-src/תלן.webp";
+import secondGradesLogoHe from "./plans-src/תלן.webp";
 import rima_with_kids from "./homepage/rima_with_kids.webp";
+
+/* plans logos (filenames include Henglish) */
+import mamageniusLogoEn from "./plans-src/en/mothers_genius-01.avif";
+import crazyInventorsLogoEn from "./plans-src/en/nutty_inventors.avif";
+import inventorsSquaredLogoEn from "./plans-src/en/inventors_square-01-01.avif";
+import robologieLogoEn from "./plans-src/en/robology.avif";
+import firstGradesLogoEn from "./plans-src/en/programs_for_school-01 (1).avif";
+import secondGradesLogoEn from "./plans-src/en/programs_for_school-01 (1).avif";
 
 /* workshop logos */
 import steamWorkshopImg from "./workshop/steam_workShop.avif";
@@ -47,7 +55,7 @@ import workshop_campsimage from "./workshop/workshop_campsimage.avif";
 import workshop_dreambuildersimage from "./workshop/workshop_dreambuildersimage.avif";
 import workshop_goldenageimage from "./workshop/workshop_goldenageimage.avif";
 import workshop_steamworkshopimage from "./workshop/workshop_steamworkshopimage.avif";
-import workshop_teamworkimage from "./workshop/workshop_teamworkimage.avif";
+import workshop_teamworkimage from "./workshop/workshop_teamworkimage.png";
 
 /* export structured by page */
 export const images = {
@@ -85,13 +93,24 @@ export const images = {
       secondGradeBackground,
     },
     logos: {
-      mamageniusLogo,
-      crazyInventorsLogo,
-      inventorsSquaredLogo,
-      robologieLogo,
-      firstGradesLogo,
-      secondGradesLogo,
-    },
+      // satisfies Record<"he" | "en", PlanLogosByLang>
+      he: {
+        mamageniusLogoHe,
+        crazyInventorsLogoHe,
+        inventorsSquaredLogoHe,
+        robologieLogoHe,
+        firstGradesLogoHe,
+        secondGradesLogoHe,
+      },
+      en: {
+        mamageniusLogoEn,
+        crazyInventorsLogoEn,
+        inventorsSquaredLogoEn,
+        robologieLogoEn,
+        firstGradesLogoEn,
+        secondGradesLogoEn,
+      },
+    } as const,
   },
   workshop: {
     images: {

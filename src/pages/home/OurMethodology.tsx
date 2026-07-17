@@ -42,7 +42,7 @@ const OurMethodology = () => {
             component="h2"
             sx={{
               fontSize: { lg: "64px", md: "56px", sm: "48px", xs: "40px" },
-              fontWeight: 800,
+              fontWeight: 700,
               color: "nextColors.yellow",
               mb: 2,
               textShadow: "1px 1px 3px rgba(0,0,0,0.4)",

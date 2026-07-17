@@ -7,7 +7,7 @@ import {
   Button,
 } from "@mui/material";
 import images from "../../assets/images";
-import { type PlanType } from "../../types/general";
+import { Languages, type PlanType } from "../../types/general";
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useIsLTR } from "../../hooks/useIsLTR";
@@ -23,7 +23,11 @@ const Plan = ({
 }: PlanType) => {
   const theme = useTheme();
   const isLargeScreen = useMediaQuery(theme.breakpoints.up("md"));
-  const { t } = useTranslation("plans");
+  const { t, i18n } = useTranslation("plans");
+
+  const lang = i18n.language as Languages;
+  const robologieMargin =
+    programLogo === "robologieLogo" || programLogo === "firstGradesLogo";
 
   const programSource = images.plans;
 
@@ -33,8 +37,19 @@ const Plan = ({
     programSource.backgrounds[
       programImage as keyof typeof programSource.backgrounds
     ];
+
+  const logoLang: keyof typeof programSource.logos =
+    lang in programSource.logos
+      ? (lang as keyof typeof programSource.logos)
+      : "en";
+
+  const LangCamelEndOfText =
+    programLogo + logoLang.charAt(0).toUpperCase() + logoLang.slice(1);
+
   const logo =
-    programSource.logos[programLogo as keyof typeof programSource.logos];
+    programSource.logos[logoLang][
+      LangCamelEndOfText as keyof (typeof programSource.logos)[typeof logoLang]
+    ];
 
   const [textOverflow, setTextOverflow] = useState(true);
   const boxSizeRef = useRef<HTMLDivElement | null>(null);
@@ -107,10 +122,17 @@ const Plan = ({
       >
         <Box
           sx={{
-            pt: "50px",
-            px: { xs: 1.5, md: 3 },
-            width: { xs: "90%", md: "750px" },
+            pt: { xs: "10px", md: "50px" },
+            px: { xs: 1.3, md: 3 },
+            width: { xs: "60%", md: robologieMargin ? "500px" : "750px" },
             maxWidth: "100%",
+            marginRight: isLTR
+              ? robologieMargin
+                ? "-200px"
+                : 0
+              : robologieMargin
+                ? "200px"
+                : 0,
           }}
         >
           {/* White container with program name */}
@@ -121,15 +143,17 @@ const Plan = ({
               backdropFilter: "blur(12px)",
               WebkitBackdropFilter: "blur(12px)",
               background: "rgba(255,255,255,0.3)",
-              p: "30px 30px 30px 0px",
+              p: "10px 20px 10px 0px",
               borderRadius: "20px",
               boxShadow: "0px 5px 15px rgba(0, 0, 0, 0.35)",
             }}
           >
-            <Stack
-              direction="row"
-              justifyContent="flex-end"
-              sx={{ pr: isLargeScreen ? 5 : 0, position: "relative" }}
+            <Box
+              sx={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+              }}
             >
               {/* Logo - absolutely positioned like in Chakra */}
               <Box
@@ -137,23 +161,25 @@ const Plan = ({
                 src={logo}
                 alt="לוגו התוכנית"
                 sx={{
-                  position: "absolute",
-                  left: isLargeScreen ? "20px" : "10px",
-                  top: isLargeScreen ? "-40px" : "-20px",
-                  height: isLargeScreen ? "250px" : "100px",
-                  width: "auto",
+                  objectFit: "fill",
+                  width: "100%",
+                  maxWidth: isLargeScreen ? "250px" : "80px",
+                  height: "auto",
                   zIndex: 770,
                 }}
               />
 
               <Stack
                 alignItems="flex-end"
-                sx={{ width: "100%", pl: isLargeScreen ? 8 : 6 }}
+                sx={{
+                  width: "100%",
+                  // pl: isLargeScreen ? 8 : 6
+                }}
               >
                 <Typography
                   variant={isLargeScreen ? "h3" : "h5"}
                   sx={{
-                    fontSize: isLargeScreen ? "41px" : "1.5rem",
+                    fontSize: isLargeScreen ? "41px" : "1rem",
                     fontWeight: 700,
                     color: "#3AB9FF",
                     textAlign: "right",
@@ -169,7 +195,7 @@ const Plan = ({
                   sx={{
                     textAlign: "right",
                     width: { xs: "100%", md: "60%" },
-                    fontSize: { xs: "0.875rem", md: "1.125rem" },
+                    fontSize: { xs: "0.775rem", md: "1.125rem" },
                     direction: "rtl",
                     mt: 1,
                   }}
@@ -179,7 +205,7 @@ const Plan = ({
                   {progrmHeaderDes2}
                 </Typography>
               </Stack>
-            </Stack>
+            </Box>
           </Box>
           {/* End white container */}
         </Box>
@@ -210,7 +236,6 @@ const Plan = ({
                 whiteSpace: "pre-line",
                 textAlign: "justify",
                 lineHeight: 1.2,
-                direction: isLTR ? "ltr" : "rtl",
                 position: "relative",
                 overflow: "hidden",
               }}
@@ -246,7 +271,6 @@ const Plan = ({
             bgcolor: colorPDes,
             p: 3,
             color: colorPDes === "#FEDB03" ? "black" : "white",
-            fontSize: "12px",
             whiteSpace: "pre-line",
             direction: isLTR ? "ltr" : "rtl",
             textAlign: "justify",
@@ -261,8 +285,9 @@ const Plan = ({
               overflow: textOverflow ? "hidden" : "visible",
               textOverflow: "ellipsis",
               transition: "max-height 0.3s ease",
-              direction: isLTR ? "ltr" : "rtl",
-              textAlign: isLTR ? "left" : "right",
+              // direction: isLTR ? "ltr" : "rtl",
+              textAlign: "left",
+              fontSize: { xs: "13px", md: "16px" },
             }}
           >
             {programDes}
