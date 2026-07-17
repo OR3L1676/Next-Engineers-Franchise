@@ -6,7 +6,6 @@ import PlansPage from "../pages/plans/Plans.tsx";
 import AboutUs from "../pages/about-us/AboutUs.tsx";
 import Workshop from "../pages/workshop/Workshop.tsx";
 import Store from "../pages/store/Store.tsx";
-import Contact from "../pages/contact/Contact.tsx";
 
 export const router = createBrowserRouter(
   [
