@@ -23,6 +23,10 @@ const Header = () => {
     // { label: t("contact"), path: "/contact" },
   ];
 
+  const handleNavigate = (path: string) => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+    navigate(path);
+  };
   return (
     <Box
       sx={{
@@ -92,7 +96,7 @@ const Header = () => {
                   letterSpacing: "2px",
                 },
               }}
-              onClick={() => navigate(button.path)}
+              onClick={() => handleNavigate(button.path)}
               key={button.label}
             >
               {button.label}
