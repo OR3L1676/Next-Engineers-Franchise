@@ -28,8 +28,8 @@ const Card = ({ img, content, color = "#37AEEF" }: Props) => {
           height: {
             lg: cardSize.height,
             md: cardSize.height,
-            sm: cardSize.height * 1.2,
-            xs: cardSize.height * 1.1,
+            sm: "auto",
+            xs: "auto",
           },
           backgroundColor: color,
           boxShadow,
@@ -41,7 +41,7 @@ const Card = ({ img, content, color = "#37AEEF" }: Props) => {
           alt="Paella dish"
           sx={{
             width: "100%",
-            height: 330,
+            height: { xs: 250, md: 330 },
             objectFit: "cover",
             display: "block",
             margin: "0 auto",

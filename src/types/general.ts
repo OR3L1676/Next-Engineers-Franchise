@@ -1,5 +1,3 @@
-import images from "../assets/images";
-
 export type BackgroundType = {
   backgroundType?: "primary" | "secondary";
 };

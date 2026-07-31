@@ -39,6 +39,7 @@ const Interview = () => {
             aspectRatio: "16/11",
             display: "flex",
             justifyContent: "center",
+            marginBottom: { xs: "20px", md: 0 },
           }}
         >
           <img
@@ -57,7 +58,7 @@ const Interview = () => {
             flexDirection: "column",
             alignItems: "center",
             gap: "40px",
-            paddingLeft: "20px",
+            paddingLeft: { sm: "20px", md: 0 },
           }}
         >
           <Box>

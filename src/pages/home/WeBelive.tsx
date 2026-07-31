@@ -89,16 +89,25 @@ const WeBelive = () => {
             }}
           />
         </Box>
-        <iframe
-          width="100%"
-          height="530"
-          src={video}
-          title="YouTube video player"
-          frameBorder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowFullScreen
-          style={{ marginTop: "70px" }}
-        />
+        <Box
+          sx={{
+            width: "100%",
+            height: "100%",
+            aspectRatio: "16/9",
+            marginBottom: "50px",
+          }}
+        >
+          <iframe
+            width="100%"
+            height="100%"
+            src={video}
+            title="YouTube video player"
+            frameBorder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            style={{ marginTop: "70px" }}
+          />
+        </Box>
       </Box>
     </PartContainer>
   );
