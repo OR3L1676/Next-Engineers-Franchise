@@ -39,17 +39,17 @@ import firstGradesLogoEn from "./plans-src/en/programs_for_school-01 (1).avif";
 import secondGradesLogoEn from "./plans-src/en/programs_for_school-01 (1).avif";
 
 /* workshop logos */
-import steamWorkshopImg from "./workshop/steam_workShop.avif";
+import steamWorkshopImg from "./workshop/steamworkshoplogo.png";
 import goldenAgeWorkshopImg from "./workshop/GOLDEN AGE EN-19-19.avif";
 import birthdayWorkshopImg from "./workshop/ENGימי_הולדת-01.avif";
 import summerCampWorkshopImg from "./workshop/ENG-קייטנות-01-01.avif";
-import teamworkWorkshopImg from "./workshop/-engעבודת_צוות-01.avif";
-import dreamBuildersWorkshopImg from "./workshop/-ENGבוני_החלומות-01.avif";
+import teamworkWorkshopImg from "./workshop/-engעבודת_צוות-01.png";
+import dreamBuildersWorkshopImg from "./workshop/-ENGבוני_החלומות-01.png";
 
 /* workshop images */
 import steamWorkshop from "./workshop/steam_workShop.avif";
 // import workshop_steamtheme from "./workshop/workshop_steamtheme.avif";
-import workshop_steamtheme from "./workshop/workshop_steamtheme2.avif";
+import workshop_steamtheme from "./workshop/workshop_steamtheme3.avif";
 import workshop_birthdayimage from "./workshop/workshop_birthdayimage.avif";
 import workshop_campsimage from "./workshop/workshop_campsimage.avif";
 import workshop_dreambuildersimage from "./workshop/workshop_dreambuildersimage.avif";

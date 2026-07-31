@@ -24,7 +24,7 @@ const PlansPage = () => {
 
   return (
     <>
-      <PartContainer backgroundType="primary" padding="0">
+      <PartContainer backgroundType="primary" padding="0" height={"100%"}>
         <Box
           sx={{
             width: "100%",

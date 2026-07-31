@@ -27,11 +27,16 @@ const Interview = () => {
             xs: "1fr",
           },
           justifyItems: "center",
+          alignItems: "center",
         }}
       >
         <Box
           sx={{
-            width: { lg: "650px", md: "500px", sm: "100%", xs: "100%" },
+            maxHeight: { lg: "450px", md: "350px", sm: "100%", xs: "100%" },
+            minHeight: "0",
+            width: "auto",
+            flexShrink: 0,
+            aspectRatio: "16/11",
             display: "flex",
             justifyContent: "center",
           }}

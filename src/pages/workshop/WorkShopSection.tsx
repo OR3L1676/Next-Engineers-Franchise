@@ -62,6 +62,8 @@ const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
           <Typography
             variant="body1"
             color="text.secondary"
+            fontSize="18px"
+            fontWeight={600}
             paddingX="10px"
             sx={{ maxWidth: "471px", marginTop: "10px", textAlign: "justify" }}
           >
@@ -89,8 +91,8 @@ const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
           <img
             style={{
               width: "100%",
-              height: "100%",
-              objectFit: "cover",
+              height: "90%",
+              objectFit: "contain",
             }}
             src={workshopImages.images[workshop.image]}
           />

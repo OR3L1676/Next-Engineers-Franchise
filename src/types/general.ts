@@ -1,3 +1,5 @@
+import images from "../assets/images";
+
 export type BackgroundType = {
   backgroundType?: "primary" | "secondary";
 };
@@ -19,13 +21,18 @@ export type WorkshopImages = {
   images: { [key: string]: string };
   logos: { [key: string]: string };
 };
-
 export type PlanType = {
   programHeader: string;
   progrmHeaderDes1: string;
   progrmHeaderDes2: string;
   programImage: string;
-  programLogo: string;
+  programLogo:
+    | "mamageniusLogo"
+    | "inventorsSquaredLogo"
+    | "robologieLogo"
+    | "firstGradesLogo"
+    | "secondGradesLogo"
+    | "crazyInventorsLogo";
   colorPDes: string;
   programDes: string;
 };
