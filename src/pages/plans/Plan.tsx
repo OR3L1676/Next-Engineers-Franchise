@@ -27,7 +27,11 @@ const Plan = ({
   const { t, i18n } = useTranslation("plans");
 
   const lang = i18n.language as Languages;
-  const robologieMargin = programLogo === "robologieLogo";
+  const logoContainerMargin =
+    programLogo === "robologieLogo" || programLogo === "firstGradesLogo";
+
+  const isPhoneModeLogoCenter =
+    programLogo === "secondGradesLogo" || programLogo === "firstGradesLogo";
 
   const programSource = images.plans;
 
@@ -136,14 +140,15 @@ const Plan = ({
           },
           backgroundRepeat: "no-repeat",
           width: "100%",
-          minHeight: { xs: "300px", sm: "400px", md: "107vh" },
+          minHeight: { xs: "250px", sm: "400px", md: "107vh" },
           display: "flex",
           justifyContent: "center",
           alignItems: "flex-start",
           position: "relative",
           marginBottom: isLargeScreen ? `${boxRect?.height}px` : 0,
-          opacity: inView ? 1 : 0,
-          transform: inView ? "translateY(0)" : "translateY(50px)",
+          opacity: inView && isLargeScreen ? 1 : 0,
+          transform:
+            inView && isLargeScreen ? "translateY(0)" : "translateY(50px)",
           transition: "opacity 0.6s ease-out, transform 0.6s ease-out",
           willChange: "opacity, transform",
         }}
@@ -152,102 +157,121 @@ const Plan = ({
           sx={{
             pt: { xs: "10px", md: "50px" },
             px: { xs: 1.3, md: 3 },
-            width: { xs: "60%", md: robologieMargin ? "600px" : "750px" },
+            width: { xs: "54%", md: logoContainerMargin ? "600px" : "750px" },
             maxWidth: "100%",
             marginRight: {
               md: isLTR
-                ? robologieMargin
-                  ? "-400px"
+                ? logoContainerMargin
+                  ? "-500px"
                   : 0
-                : robologieMargin
-                  ? "400px"
+                : logoContainerMargin
+                  ? "500px"
                   : 0,
               xs: isLTR
-                ? robologieMargin
+                ? logoContainerMargin
                   ? "-200px"
                   : 0
-                : robologieMargin
+                : logoContainerMargin
                   ? "200px"
                   : 0,
             },
           }}
         >
           {/* White container with program name */}
-
-          <Box
-            ref={planRef}
-            sx={{
-              backdropFilter: "blur(12px)",
-              WebkitBackdropFilter: "blur(12px)",
-              background: "rgba(255,255,255,0.3)",
-              p: isLTR
-                ? { md: "10px 20px 10px 0px", xs: "10px 0px 10px 20px" }
-                : { md: "10px 0px 10px 20px", xs: "10px 0px 10px 0px" },
-              borderRadius: "20px",
-              boxShadow: "0px 5px 15px rgba(0, 0, 0, 0.35)",
-              position: "relative",
-            }}
-          >
+          {isLargeScreen && (
             <Box
+              ref={planRef}
               sx={{
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "center",
+                backdropFilter: "blur(12px)",
+                WebkitBackdropFilter: "blur(12px)",
+                background: "rgba(255,255,255,0.3)",
+                p: isLTR
+                  ? { md: "10px 20px 10px 0px", xs: "10px 0px 10px 20px" }
+                  : { md: "10px 0px 10px 20px", xs: "10px 0px 10px 0px" },
+                borderRadius: "20px",
+                boxShadow: "0px 5px 15px rgba(0, 0, 0, 0.35)",
+                position: "relative",
               }}
             >
               <Box
-                component="img"
-                src={logo}
-                alt="לוגו התוכנית"
                 sx={{
-                  position: "absolute",
-                  left: isLTR ? { md: -60, sm: -10, xs: -10 } : "auto",
-                  right: isLTR ? "auto" : { md: -60, sm: -10, xs: -10 },
-                  objectFit: "fill",
-                  width: "100%",
-                  maxWidth: isLargeScreen ? "250px" : "80px",
-                  height: "auto",
-                  zIndex: 770,
-                }}
-              />
-
-              <Stack
-                alignItems={isLTR ? "flex-end" : "flex-start"}
-                sx={{
-                  width: "100%",
-                  pl: !isLTR ? (isLargeScreen ? 2 : 2) : 0,
-                  pr: isLTR ? (isLargeScreen ? 2 : 2) : 0,
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
                 }}
               >
-                <Typography
-                  variant={isLargeScreen ? "h3" : "h5"}
+                <Box
+                  component="img"
+                  src={logo}
+                  alt="לוגו התוכנית"
                   sx={{
-                    fontSize: isLargeScreen ? "41px" : "1rem",
-                    fontWeight: "bold",
-                    color: "#3AB9FF",
-                    textAlign: isLTR ? "right" : "left",
+                    position: "absolute",
+                    left: isLTR ? { md: -60, sm: -10, xs: -10 } : "auto",
+                    right: isLTR ? "auto" : { md: -60, sm: -10, xs: -10 },
+                    objectFit: "fill",
                     width: "100%",
-                    textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+                    maxWidth: isLargeScreen ? "250px" : "80px",
+                    height: "auto",
+                    zIndex: 770,
                   }}
-                >
-                  {programHeader}
-                </Typography>
+                />
+                {/* Stack for large screens */}
+                {isLargeScreen && (
+                  <Stack
+                    alignItems={isLTR ? "flex-end" : "flex-start"}
+                    sx={{
+                      width: "100%",
+                      pl: !isLTR ? (isLargeScreen ? 2 : 2) : 0,
+                      pr: isLTR ? (isLargeScreen ? 2 : 2) : 0,
+                    }}
+                  >
+                    <Typography
+                      variant="h4"
+                      sx={{
+                        color: "#3AB9FF",
+                        textAlign: isLTR ? "right" : "left",
+                        width: "100%",
+                        textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+                      }}
+                    >
+                      {programHeader}
+                    </Typography>
 
-                <Typography
-                  sx={{
-                    textAlign: isLTR ? "right" : "left",
-                    width: "100%",
-                    fontSize: { xs: "0.775rem", md: "1.125rem" },
-                    mt: 1,
-                  }}
-                >
-                  {progrmHeaderDes1}
-                  <br />
-                  {progrmHeaderDes2}
-                </Typography>
-              </Stack>
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        textAlign: isLTR ? "right" : "left",
+                        width: "100%",
+                        mt: 1,
+                      }}
+                    >
+                      {progrmHeaderDes1}
+                      <br />
+                      {progrmHeaderDes2}
+                    </Typography>
+                  </Stack>
+                )}
+              </Box>
             </Box>
-          </Box>
+          )}
+          {!isLargeScreen && (
+            <Box
+              component="img"
+              src={logo}
+              alt="לוגו התוכנית"
+              sx={{
+                position: "absolute",
+                left: isPhoneModeLogoCenter ? "30%" : 0,
+                top: isPhoneModeLogoCenter ? -10 : undefined,
+                objectFit: "fill",
+                width: "100%",
+                maxWidth: "150px",
+                height: "auto",
+                zIndex: 770,
+              }}
+            />
+          )}
+
           {/* End white container */}
         </Box>
 
@@ -305,41 +329,83 @@ const Plan = ({
 
       {/* Mobile-only description box */}
       {!isLargeScreen && (
-        <Box
-          sx={{
-            width: "100%",
-            bgcolor: colorPDes,
-            p: 3,
-            color: colorPDes === "#FEDB03" ? "black" : "white",
-            whiteSpace: "pre-line",
-            direction: isLTR ? "ltr" : "rtl",
-            textAlign: "justify",
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-          }}
-        >
-          <Typography
+        <>
+          {/* Moved Stack for mobile */}
+          <Stack
+            alignItems={isLTR ? "flex-end" : "flex-start"}
             sx={{
-              maxHeight: textOverflow ? "200px" : "1000px",
-              overflow: textOverflow ? "hidden" : "visible",
-              textOverflow: "ellipsis",
-              transition: "max-height 0.3s ease",
-              // direction: isLTR ? "ltr" : "rtl",
-              textAlign: "left",
-              fontSize: { xs: "13px", md: "16px" },
+              bgcolor: "white",
+              width: "100%",
+              px: 3, // Align with mobile description box padding
+              pt: 2, // Add some top padding
+              pb: 1, // Add some bottom padding
             }}
           >
-            {programDes}
-          </Typography>
-          <Button
-            onClick={() => setTextOverflow((prev) => !prev)}
-            variant="contained"
-            sx={{ zIndex: 770, mt: 2, backgroundColor: "gray" }}
+            <Typography
+              variant="h5" // Use h5 for small screen
+              sx={{
+                fontSize: "1rem", // Specific override for mobile
+                fontWeight: 700, // Override h5's 600 to 700 (bold)
+                color: "#3AB9FF", // Specific color
+                textAlign: isLTR ? "right" : "left",
+                width: "100%",
+                textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
+              }}
+            >
+              {programHeader}
+            </Typography>
+
+            <Typography
+              variant="body2" // Use body2
+              sx={{
+                textAlign: isLTR ? "right" : "left",
+                width: "100%",
+                fontSize: "0.775rem", // Specific override for mobile
+                mt: 1,
+              }}
+            >
+              {progrmHeaderDes1}
+              <br />
+              {progrmHeaderDes2}
+            </Typography>
+          </Stack>
+
+          <Box
+            sx={{
+              width: "100%",
+              bgcolor: colorPDes,
+              p: 3,
+              color: colorPDes === "#FEDB03" ? "black" : "white",
+              whiteSpace: "pre-line",
+              direction: isLTR ? "ltr" : "rtl",
+              textAlign: "justify",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center",
+            }}
           >
-            {textOverflow ? t("readMore") : t("readLess")}
-          </Button>
-        </Box>
+            <Typography
+              sx={{
+                maxHeight: textOverflow ? "200px" : "1000px",
+                overflow: textOverflow ? "hidden" : "visible",
+                textOverflow: "ellipsis",
+                transition: "max-height 0.3s ease",
+                // direction: isLTR ? "ltr" : "rtl",
+                textAlign: "left",
+                fontSize: { xs: "13px", md: "16px" },
+              }}
+            >
+              {programDes}
+            </Typography>
+            <Button
+              onClick={() => setTextOverflow((prev) => !prev)}
+              variant="contained"
+              sx={{ zIndex: 770, mt: 2, backgroundColor: "gray" }}
+            >
+              {textOverflow ? t("readMore") : t("readLess")}
+            </Button>
+          </Box>
+        </>
       )}
     </Box>
   );
