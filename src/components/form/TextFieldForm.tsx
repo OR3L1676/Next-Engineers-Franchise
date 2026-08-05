@@ -7,7 +7,7 @@ type Props = {
   control: Control<any>;
 } & TextFieldProps;
 
-const TextFieldForm = ({ label, name, control }: Props) => {
+const TextFieldForm = ({ label, name, control, ...rest }: Props) => {
   return (
     <Controller
       name={name}
@@ -21,10 +21,12 @@ const TextFieldForm = ({ label, name, control }: Props) => {
             error={!!fieldState.error}
             helperText={fieldState.error?.message}
             variant="filled"
-            InputProps={{
-              disableUnderline: true,
+            slotProps={{
+              input: {
+                disableUnderline: true,
+              },
             }}
-            sx={{ bgcolor: "rgba(255,255,255,0.5)" }}
+            {...rest}
           />
         );
       }}

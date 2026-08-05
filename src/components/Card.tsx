@@ -59,6 +59,7 @@ const Card = ({ img, content, color = "#37AEEF" }: Props) => {
             {content.title}
           </Typography>
           <Typography
+            // variant="subtitle2"
             color={color === "#FEDB03" ? "#4682B4" : "primary.contrastText"}
             textAlign="justify"
             fontSize={{ lg: "14px", md: "14px", sm: "20px", xs: "16px" }}

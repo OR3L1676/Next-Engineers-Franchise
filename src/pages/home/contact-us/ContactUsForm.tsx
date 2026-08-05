@@ -113,9 +113,15 @@ const ContactUsForm = () => {
                 input.name === "message" || input.name === "address" ? 12 : 6
               }
               key={input.name}
-              marginBottom={6}
+              marginBottom={3}
             >
               <TextFieldForm
+                sx={{
+                  "& .MuiInputLabel-root": {
+                    fontSize: "body2.fontSize",
+                  },
+                  bgcolor: "rgba(255,255,255,0.5)",
+                }}
                 label={input.label}
                 name={input.name}
                 control={control}

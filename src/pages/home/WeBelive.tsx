@@ -40,21 +40,23 @@ const WeBelive = () => {
             width="100%"
           >
             <Typography
+              variant="h4"
               color="primary.main"
-              fontSize={{ lg: "36px", md: "30px", sm: "25px", xs: "30px" }}
               fontWeight={600}
               textAlign={"left"}
               sx={{
+                fontSize: { lg: "36px", md: "30px", sm: "25px", xs: "30px" },
                 textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
               }}
             >
               {header}
             </Typography>
             <Typography
+              variant="body1"
               color="text.primary"
-              fontSize="16px"
               fontWeight={500}
               textAlign={"justify"}
+              sx={{ fontSize: "16px" }}
             >
               {body}
             </Typography>

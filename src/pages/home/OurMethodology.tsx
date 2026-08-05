@@ -39,9 +39,13 @@ const OurMethodology = () => {
         <Box sx={{ mb: 3 }}>
           <Typography
             variant="h2"
-            component="h2"
             sx={{
-              fontSize: { lg: "64px", md: "56px", sm: "48px", xs: "40px" },
+              fontSize: {
+                lg: "h2.fontSize",
+                md: "h3.fontSize",
+                sm: "h4.fontSize",
+                xs: "h4.fontSize",
+              },
               fontWeight: 700,
               color: "nextColors.yellow",
               mb: 2,
@@ -64,8 +68,8 @@ const OurMethodology = () => {
 
         <Typography
           variant="h5"
-          component="p"
           sx={{
+            fontSize: { md: "h5.fontSize", xs: "h6.fontSize" },
             color: "primary.contrastText",
             fontWeight: 600,
             maxWidth: { lg: "800px", md: "700px", sm: "90%" },

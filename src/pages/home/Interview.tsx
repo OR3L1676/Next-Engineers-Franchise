@@ -63,8 +63,8 @@ const Interview = () => {
         >
           <Box>
             <Typography
+              variant="h4"
               color="primary.main"
-              fontSize={{ lg: "42px", md: "25px", sm: "23px", xs: "22px" }}
               fontWeight={600}
               sx={{
                 textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
@@ -88,11 +88,11 @@ const Interview = () => {
             {Array.isArray(body) &&
               body?.map((text, index) => (
                 <Typography
+                  variant="body2"
                   key={index}
                   color="textPrimary"
-                  fontSize={"20px"}
                   fontWeight={300}
-                  fontFamily={"Arial, Helvetica, sans-serif"}
+                  // sx={{ fontSize: "20px" }}
                   maxWidth={{
                     lg: "510px",
                     md: "460px",

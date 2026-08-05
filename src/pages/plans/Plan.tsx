@@ -154,13 +154,22 @@ const Plan = ({
             px: { xs: 1.3, md: 3 },
             width: { xs: "60%", md: robologieMargin ? "600px" : "750px" },
             maxWidth: "100%",
-            marginRight: isLTR
-              ? robologieMargin
-                ? "-400px"
-                : 0
-              : robologieMargin
-                ? "400px"
-                : 0,
+            marginRight: {
+              md: isLTR
+                ? robologieMargin
+                  ? "-400px"
+                  : 0
+                : robologieMargin
+                  ? "400px"
+                  : 0,
+              xs: isLTR
+                ? robologieMargin
+                  ? "-200px"
+                  : 0
+                : robologieMargin
+                  ? "200px"
+                  : 0,
+            },
           }}
         >
           {/* White container with program name */}
@@ -171,7 +180,9 @@ const Plan = ({
               backdropFilter: "blur(12px)",
               WebkitBackdropFilter: "blur(12px)",
               background: "rgba(255,255,255,0.3)",
-              p: isLTR ? "10px 20px 10px 0px" : "10px 0px 10px 20px",
+              p: isLTR
+                ? { md: "10px 20px 10px 0px", xs: "10px 0px 10px 20px" }
+                : { md: "10px 0px 10px 20px", xs: "10px 0px 10px 0px" },
               borderRadius: "20px",
               boxShadow: "0px 5px 15px rgba(0, 0, 0, 0.35)",
               position: "relative",
@@ -190,8 +201,8 @@ const Plan = ({
                 alt="לוגו התוכנית"
                 sx={{
                   position: "absolute",
-                  left: isLTR ? { md: -60, sm: -10 } : "auto",
-                  right: isLTR ? "auto" : { md: -60, sm: -10 },
+                  left: isLTR ? { md: -60, sm: -10, xs: -10 } : "auto",
+                  right: isLTR ? "auto" : { md: -60, sm: -10, xs: -10 },
                   objectFit: "fill",
                   width: "100%",
                   maxWidth: isLargeScreen ? "250px" : "80px",
