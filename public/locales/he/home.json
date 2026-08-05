@@ -51,7 +51,7 @@
   "ContactUs": {
     "header": "אז מה אתכם? בואו נתחיל!",
     "subHeader": "הצטרפו למשפחתנו!",
-    "body": "צרו קשר\n רשת מהנדסי הדור הבא\n Email: info@nextengineers.com",
+    "body": "צרו קשר\n רשת מהנדסי הדור הבא\n Email: Brasov@nextengineers.com",
     "formInputs": [
       { "label": "שם פרטי", "name": "firstName", "required": false },
       { "label": "שם משפחה", "name": "lastName", "required": false },

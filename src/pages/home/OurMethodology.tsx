@@ -41,8 +41,8 @@ const OurMethodology = () => {
             variant="h2"
             sx={{
               fontSize: {
-                lg: "h2.fontSize",
-                md: "h3.fontSize",
+                lg: "h1.fontSize",
+                md: "h2.fontSize",
                 sm: "h4.fontSize",
                 xs: "h4.fontSize",
               },

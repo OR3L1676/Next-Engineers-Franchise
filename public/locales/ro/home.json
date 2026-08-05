@@ -30,7 +30,7 @@
       },
       {
         "title": "Învățare experiențială – prin joc și distracție:",
-        "description": "Credem că există o legătură directă între plăcerea resimțită în timpul învățării și calitatea experienței educaționale. Programele noastre încurajează copiii să își folosească instinctul natural de a se juca și a se distra. Astfel, învățarea devine mai puternică și mai semnificativă, dezvoltând dragostea pentru cunoaștere atât în prezent, cât și în viitor.",
+        "description": "Credem că plăcerea de a învăța îmbunătățește calitatea educației. De aceea, programele noastre folosesc instinctul natural de joacă al copiilor. Astfel, învățarea devine mai profundă și le cultivă dragostea pentru cunoaștere pe viață.",
         "img": "faces",
         "color": "#3BC402"
       },
@@ -51,7 +51,7 @@
   "ContactUs": {
     "header": "Deci, ce mai aștepți? Hai să începem!",
     "subHeader": "Alătură-te familiei noastre!",
-    "body": "Contactați-ne \n Rețeaua Inginerii Generației Viitoare \n Email: info@nextengineers.com",
+    "body": "Contactați-ne \n Rețeaua Inginerii Generației Viitoare \n Email: Brasov@nextengineers.com",
     "formInputs": [
       { "label": "Prenume", "name": "firstName", "required": false },
       { "label": "Nume", "name": "lastName", "required": false },

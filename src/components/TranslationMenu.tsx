@@ -7,7 +7,7 @@ import { Languages } from "../types/general";
 import { Box, useTheme } from "@mui/material";
 
 export const LANGS = [
-  { value: Languages.HE, label: "עברית" },
+  // { value: Languages.HE, label: "עברית" },
   { value: Languages.EN, label: "English" },
   {
     value: Languages.RO,

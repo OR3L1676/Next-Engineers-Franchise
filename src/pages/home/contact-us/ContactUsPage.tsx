@@ -45,25 +45,33 @@ const ContactUsPage = () => {
       >
         <Box>
           <Typography
-            variant="h2"
+            variant="h3"
             color="primary.main"
             marginBottom={"20px"}
             textAlign="center"
             marginY={0}
             sx={{
-              fontSize: { lg: "2.5rem", md: "1.56rem", sm: "1.875rem" }, // md: 25px, sm: 30px
+              fontSize: {
+                lg: "h3.fontSize",
+                md: "h4.fontSize",
+                sm: "1.875rem",
+              }, // md: 25px, sm: 30px
               textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
             }}
           >
             {header}
           </Typography>
           <Typography
-            variant="h2"
+            variant="h3"
             color="nextColors.green"
             marginBottom={"20px"}
             textAlign="center"
             sx={{
-              fontSize: { lg: "2.5rem", md: "1.56rem", sm: "1.875rem" }, // md: 25px, sm: 30px
+              fontSize: {
+                lg: "h3.fontSize",
+                md: "h4.fontSize",
+                sm: "1.875rem",
+              }, // md: 25px, sm: 30px
               textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
             }}
           >
