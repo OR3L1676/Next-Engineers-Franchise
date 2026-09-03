@@ -146,9 +146,9 @@ const Plan = ({
           alignItems: "flex-start",
           position: "relative",
           marginBottom: isLargeScreen ? `${boxRect?.height}px` : 0,
-          opacity: inView && isLargeScreen ? 1 : 0,
+          opacity: inView || !isLargeScreen ? 1 : 0,
           transform:
-            inView && isLargeScreen ? "translateY(0)" : "translateY(50px)",
+            inView || !isLargeScreen ? "translateY(0)" : "translateY(50px)",
           transition: "opacity 0.6s ease-out, transform 0.6s ease-out",
           willChange: "opacity, transform",
         }}
@@ -206,8 +206,8 @@ const Plan = ({
                   alt="לוגו התוכנית"
                   sx={{
                     position: "absolute",
-                    left: isLTR ? { md: -60, sm: -10, xs: -10 } : "auto",
-                    right: isLTR ? "auto" : { md: -60, sm: -10, xs: -10 },
+                    right: isLTR ? { md: -60, sm: -10, xs: -10 } : "auto",
+                    left: isLTR ? "auto" : { md: -60, sm: -10, xs: -10 },
                     objectFit: "fill",
                     width: "100%",
                     maxWidth: isLargeScreen ? "250px" : "80px",
@@ -221,8 +221,8 @@ const Plan = ({
                     alignItems={isLTR ? "flex-end" : "flex-start"}
                     sx={{
                       width: "100%",
-                      pl: !isLTR ? (isLargeScreen ? 2 : 2) : 0,
-                      pr: isLTR ? (isLargeScreen ? 2 : 2) : 0,
+                      pl: !isLTR ? (isLargeScreen ? 20 : 20) : 0,
+                      pr: isLTR ? (isLargeScreen ? 20 : 20) : 0,
                     }}
                   >
                     <Typography

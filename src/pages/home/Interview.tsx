@@ -92,7 +92,6 @@ const Interview = () => {
                   key={index}
                   color="textPrimary"
                   fontWeight={300}
-                  // sx={{ fontSize: "20px" }}
                   maxWidth={{
                     lg: "510px",
                     md: "460px",

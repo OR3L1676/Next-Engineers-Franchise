@@ -11,11 +11,11 @@ type ContactUsFormData = {
 };
 
 export const useContactUsMut = () => {
-  const BASE_URL = import.meta.env.VITE_BACKEND_URL;
+  const BASE_URL = import.meta.env.VITE_BACKEND_BASE_URL;
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: async ({ ...args }: ContactUsFormData) => {
-      await createItem(`${BASE_URL}/mail`, {
+      await createItem(`${BASE_URL}/forms`, {
         ...args,
       });
     },

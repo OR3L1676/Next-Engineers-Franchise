@@ -50,6 +50,7 @@ const ContactUsPage = () => {
             marginBottom={"20px"}
             textAlign="center"
             marginY={0}
+            marginTop={{ lg: 15, md: 0 }}
             sx={{
               fontSize: {
                 lg: "h3.fontSize",
@@ -77,6 +78,15 @@ const ContactUsPage = () => {
           >
             {subHeader}
           </Typography>
+        </Box>
+        <Box
+          sx={{
+            minWidth: "50%",
+            height: "auto",
+            marginTop: "10px",
+            position: "relative",
+          }}
+        >
           <Typography
             variant="body1"
             color="primary.main"
@@ -90,23 +100,21 @@ const ContactUsPage = () => {
           >
             {body}
           </Typography>
-        </Box>
-        <Box
-          sx={{
-            minWidth: { xs: "100%", md: "50%" },
-            height: "auto",
-            marginTop: "10px",
-            position: "relative",
-          }}
-        >
-          <Box
-            sx={{ width: "100%", position: "absolute", top: "-30px", left: 0 }}
-          >
+          <Box sx={{ width: "100%", position: "relative" }}>
             <Rococar
-              sx={{ height: { md: "120px", sm: "160px", xs: "130px" } }}
+              sx={{
+                height: {
+                  md: "120px",
+                  sm: "160px",
+                  xs: "130px",
+                  position: "absolute",
+                  top: "-30px",
+                  left: 0,
+                },
+              }}
             />
+            <ContactUsForm />
           </Box>
-          <ContactUsForm />
         </Box>
       </Box>
     </Box>

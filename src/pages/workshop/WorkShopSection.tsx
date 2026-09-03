@@ -41,9 +41,10 @@ const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
             },
           }}
         >
-          <img
-            style={{
-              maxWidth: "257px",
+          <Box
+            component="img"
+            sx={{
+              maxWidth: { lg: "257px", md: "150px", sm: "257px", xs: "207px" },
               height: "auto",
               margin: "0 auto",
             }}
@@ -62,10 +63,17 @@ const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
           <Typography
             variant="body1"
             color="text.secondary"
-            fontSize="18px"
             fontWeight={600}
             paddingX="10px"
-            sx={{ maxWidth: "471px", marginTop: "10px", textAlign: "justify" }}
+            sx={{
+              maxWidth: { lg: "601px", md: "501px", sm: "471px", xs: "100%" },
+              fontSize: {
+                lg: "18px",
+                md: "15px",
+              },
+              marginTop: "10px",
+              textAlign: "justify",
+            }}
           >
             {workshop.description}
           </Typography>

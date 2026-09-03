@@ -67,17 +67,26 @@ const ContactUsForm = () => {
         phoneNumber: data.phoneNumber.replace(/-/g, ""),
       };
 
-      submitForm({
-        firstName: cleaned.firstName || "",
-        lastName: cleaned.lastName || "",
-        phone: cleaned.phoneNumber,
-        email: cleaned.email,
-        address: cleaned.address || "",
-        message: cleaned.message || "",
-      });
-
-      toastify("success", "הטופס נשלח בהצלחה!");
-      reset();
+      submitForm(
+        {
+          firstName: cleaned.firstName || "",
+          lastName: cleaned.lastName || "",
+          phone: cleaned.phoneNumber,
+          email: cleaned.email,
+          address: cleaned.address || "",
+          message: cleaned.message || "",
+        },
+        {
+          onSuccess: () => {
+            toastify("success", "הטופס נשלח בהצלחה!");
+            reset();
+          },
+          onError: (error) => {
+            console.error("Error submitting form:", error);
+            toastify("error", "אירעה שגיאה בשליחת הטופס");
+          },
+        },
+      );
     } catch (error) {
       console.error("Error submitting form:", error);
       toastify("error", "אירעה שגיאה בשליחת הטופס");
