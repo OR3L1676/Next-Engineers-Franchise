@@ -261,11 +261,11 @@ const Plan = ({
               alt="לוגו התוכנית"
               sx={{
                 position: "absolute",
-                left: isPhoneModeLogoCenter ? "30%" : 0,
-                top: isPhoneModeLogoCenter ? -10 : undefined,
+                left: 0,
+                top: 0,
                 objectFit: "fill",
                 width: "100%",
-                maxWidth: "150px",
+                maxWidth: "70px",
                 height: "auto",
                 zIndex: 770,
               }}
@@ -344,7 +344,7 @@ const Plan = ({
             <Typography
               variant="h5" // Use h5 for small screen
               sx={{
-                fontSize: "1rem", // Specific override for mobile
+                fontSize: "1.25rem", // Specific override for mobile
                 fontWeight: 700, // Override h5's 600 to 700 (bold)
                 color: "#3AB9FF", // Specific color
                 textAlign: isLTR ? "right" : "left",
@@ -360,7 +360,7 @@ const Plan = ({
               sx={{
                 textAlign: isLTR ? "right" : "left",
                 width: "100%",
-                fontSize: "0.775rem", // Specific override for mobile
+                fontSize: "1rem", // Specific override for mobile
                 mt: 1,
               }}
             >
@@ -392,7 +392,7 @@ const Plan = ({
                 transition: "max-height 0.3s ease",
                 // direction: isLTR ? "ltr" : "rtl",
                 textAlign: "left",
-                fontSize: { xs: "13px", md: "16px" },
+                fontSize: "1rem",
               }}
             >
               {programDes}

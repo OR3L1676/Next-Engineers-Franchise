@@ -40,14 +40,14 @@ import secondGradesLogoEn from "./plans-src/en/programs_for_school-01 (1).avif";
 
 /* workshop logos */
 import steamWorkshopImg from "./workshop/steamworkshoplogo.png";
-import goldenAgeWorkshopImg from "./workshop/GOLDEN AGE EN-19-19.avif";
+import goldenAgeWorkshopImg from "./workshop/ENG-גיל הזהב-01.png";
 import birthdayWorkshopImg from "./workshop/ENGימי_הולדת-01.avif";
 import summerCampWorkshopImg from "./workshop/ENG-קייטנות-01-01.avif";
 import teamworkWorkshopImg from "./workshop/-engעבודת_צוות-01.png";
 import dreamBuildersWorkshopImg from "./workshop/-ENGבוני_החלומות-01.png";
 
 /* workshop images */
-import steamWorkshop from "./workshop/steam_workShop.avif";
+import steamWorkshop from "./workshop/steam_workshop-new.png";
 // import workshop_steamtheme from "./workshop/workshop_steamtheme.avif";
 import workshop_steamtheme from "./workshop/workshop_steamtheme3.avif";
 import workshop_birthdayimage from "./workshop/workshop_birthdayimage.avif";
