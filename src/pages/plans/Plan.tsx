@@ -30,9 +30,6 @@ const Plan = ({
   const logoContainerMargin =
     programLogo === "robologieLogo" || programLogo === "firstGradesLogo";
 
-  const isPhoneModeLogoCenter =
-    programLogo === "secondGradesLogo" || programLogo === "firstGradesLogo";
-
   const programSource = images.plans;
 
   const { isLTR } = useIsLTR();
