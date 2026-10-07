@@ -77,6 +77,36 @@ const Plan = ({
     }
   };
 
+  const plansLogoPosition = (): CSSProperties => {
+    switch (programLogo) {
+      case "mamageniusLogo":
+        return { top: "15%", left: "4%", maxWidth: "200px" };
+
+      case "crazyInventorsLogo":
+        return {
+          top: "1%",
+          left: "50%",
+          maxWidth: "100px",
+          transform: "translateX(-50%)",
+        };
+
+      case "inventorsSquaredLogo":
+        return { top: 0, left: 0, maxWidth: "70px" };
+
+      case "robologieLogo":
+        return { top: 0, left: 0, maxWidth: "70px" };
+
+      case "firstGradesLogo":
+        return { top: 0, left: 0, maxWidth: "70px" };
+
+      case "secondGradesLogo":
+        return { top: 0, left: 0, maxWidth: "70px" };
+
+      default:
+        return { backgroundPosition: "0" };
+    }
+  };
+
   const [textOverflow, setTextOverflow] = useState(true);
   const boxSizeRef = useRef<HTMLDivElement | null>(null);
 
@@ -258,11 +288,9 @@ const Plan = ({
               alt="לוגו התוכנית"
               sx={{
                 position: "absolute",
-                left: 0,
-                top: 0,
+                ...plansLogoPosition(),
                 objectFit: "fill",
                 width: "100%",
-                maxWidth: "70px",
                 height: "auto",
                 zIndex: 770,
               }}
