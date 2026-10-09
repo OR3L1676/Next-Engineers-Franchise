@@ -1,5 +1,5 @@
 import { Box, Typography, useTheme, useMediaQuery } from "@mui/material";
-import Plan from "./Plan";
+import Plan from "./plan/Plan";
 import PartContainer from "../../components/PartContainer";
 import { type PlanType } from "../../types/general";
 import ContactUsPage from "../home/contact-us/ContactUsPage";
@@ -63,19 +63,8 @@ const PlansPage = () => {
           </Typography>
         </Box>
 
-        {plans &&
-          plans.map((plan, index) => (
-            <Plan
-              key={index}
-              programHeader={plan.programHeader}
-              progrmHeaderDes1={plan.progrmHeaderDes1}
-              progrmHeaderDes2={plan.progrmHeaderDes2}
-              programImage={plan.programImage}
-              programLogo={plan.programLogo}
-              programDes={plan.programDes}
-              colorPDes={plan.colorPDes}
-            />
-          ))}
+        {Array.isArray(plans) &&
+          plans.map((plan) => <Plan key={plan.programLogo} {...plan} />)}
 
         <ContactUsPage />
       </PartContainer>

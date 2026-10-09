@@ -34,6 +34,8 @@ export type PlanType = {
   colorPDes: string;
   programDes: string;
 };
+export type PlanLogo = PlanType["programLogo"];
+
 export type PlansPage = {
   plans: PlanType[];
   header: string;

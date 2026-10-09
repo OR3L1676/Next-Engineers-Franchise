@@ -38,6 +38,10 @@ import robologieLogoEn from "./plans-src/en/robology.avif";
 import firstGradesLogoEn from "./plans-src/en/programs_for_school-01 (1).avif";
 import secondGradesLogoEn from "./plans-src/en/programs_for_school-01 (1).avif";
 
+/* plans models */
+import carouselModel from "./plans-src/carouselModel.avif";
+import helicopterModel from "./plans-src/helicopterModel.avif";
+
 /* workshop logos */
 import steamWorkshopImg from "./workshop/steamworkshoplogo.png";
 import goldenAgeWorkshopImg from "./workshop/ENG-גיל הזהב-01.png";
@@ -110,6 +114,10 @@ export const images = {
         firstGradesLogoEn,
         secondGradesLogoEn,
       },
+    } as const,
+    models: {
+      carouselModel,
+      helicopterModel,
     } as const,
   },
   workshop: {
