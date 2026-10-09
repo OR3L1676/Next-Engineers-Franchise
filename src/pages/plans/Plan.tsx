@@ -5,6 +5,7 @@ import {
   useTheme,
   Stack,
   Button,
+  type Breakpoint,
   type CSSProperties,
 } from "@mui/material";
 import images from "../../assets/images";
@@ -12,6 +13,19 @@ import { Languages, type PlanType } from "../../types/general";
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useIsLTR } from "../../hooks/useIsLTR";
+
+// A value, or a per-breakpoint map of values (MUI sx responsive syntax)
+type Responsive<T> = T | Partial<Record<Breakpoint, T>>;
+
+// Every MUI CSS property, each one accepting a responsive value
+type ResponsiveCSS = {
+  [K in keyof CSSProperties]?: Responsive<CSSProperties[K]>;
+};
+
+type PlanStyles = {
+  background: ResponsiveCSS;
+  logo: ResponsiveCSS;
+};
 
 const Plan = ({
   programHeader,
@@ -52,59 +66,88 @@ const Plan = ({
       LangCamelEndOfText as keyof (typeof programSource.logos)[typeof logoLang]
     ];
 
-  const plansBackgroundCss = (): CSSProperties => {
-    switch (programLogo) {
-      case "mamageniusLogo":
-        return { backgroundPosition: "-900px" };
-
-      case "crazyInventorsLogo":
-        return { backgroundPosition: "-400px" };
-
-      case "inventorsSquaredLogo":
-        return { backgroundPosition: "-400px" };
-
-      case "robologieLogo":
-        return { backgroundPosition: "-500px" };
-
-      case "firstGradesLogo":
-        return { backgroundPosition: "-300px" };
-
-      case "secondGradesLogo":
-        return { backgroundPosition: "-400px" };
-
-      default:
-        return { backgroundPosition: "0" };
-    }
-  };
-
-  const plansLogoPosition = (): CSSProperties => {
-    switch (programLogo) {
-      case "mamageniusLogo":
-        return { top: "15%", left: "4%", maxWidth: "200px" };
-
-      case "crazyInventorsLogo":
-        return {
+  const getPlanStyles = (): PlanStyles => {
+    const baseStyles: Record<PlanType["programLogo"], PlanStyles> = {
+      mamageniusLogo: {
+        background: {
+          backgroundPosition: { lg: "center", md: "-900px", xs: "-120px" },
+          minHeight: { xs: "250px", sm: "400px", md: "80vh" },
+          backgroundSize: { lg: "cover", md: "cover", xs: "cover" },
+        },
+        logo: { top: "15%", left: "4%", maxWidth: "200px" },
+      },
+      crazyInventorsLogo: {
+        background: {
+          backgroundPosition: { lg: "center", md: "-400px", xs: "center" },
+          backgroundSize: { lg: "cover", md: "bottom", xs: "600px" },
+          backgroundPositionY: { lg: "bottom", md: "center", xs: "bottom" },
+          minHeight: { xs: "250px", sm: "400px", md: "95vh" },
+        },
+        logo: {
           top: "1%",
           left: "50%",
           maxWidth: "100px",
           transform: "translateX(-50%)",
-        };
+        },
+      },
+      inventorsSquaredLogo: {
+        background: {
+          backgroundSize: { lg: "cover", md: "cover", xs: "cover" },
+          backgroundPosition: { lg: "center", md: "-400px", xs: "right" },
+          minHeight: { xs: "250px", sm: "400px", md: "107vh" },
+        },
+        logo: {
+          top: "15%",
+          left: "35%",
+          maxWidth: "200px",
+          transform: "translateX(-50%)",
+        },
+      },
+      robologieLogo: {
+        background: {
+          backgroundPosition: { lg: "center", md: "-500px", xs: "-50px" },
+          backgroundPositionY: { lg: "top", md: "top", xs: "center" },
+          backgroundSize: { lg: "cover", md: "cover", xs: "cover" },
+          minHeight: { xs: "250px", sm: "400px", md: "95vh" },
+        },
+        logo: {
+          top: "2%",
+          left: "30%",
+          maxWidth: "200px",
+          transform: "translateX(-50%)",
+        },
+      },
+      firstGradesLogo: {
+        background: {
+          backgroundPosition: { lg: "center", md: "-300px", xs: "right" },
+          backgroundPositionY: { lg: "bottom", md: "bottom", xs: "center" },
+          backgroundSize: { lg: "cover", md: "cover", xs: "130%" },
+          minHeight: { xs: "220px", sm: "400px", md: "90vh" },
+        },
+        logo: {
+          top: "15%",
+          left: "15%",
+          maxWidth: "120px",
+          transform: "translateX(-50%)",
+        },
+      },
+      secondGradesLogo: {
+        background: {
+          backgroundPosition: { lg: "center", md: "-400px", xs: "center" },
+          backgroundSize: { lg: "cover", md: "cover", xs: "cover" },
+          minHeight: { xs: "350px", sm: "400px", md: "107vh" },
+          backgroundPositionY: { lg: "center", md: "center", xs: "bottom" },
+        },
+        logo: {
+          top: "1%",
+          left: "46%",
+          maxWidth: "150px",
+          transform: "translateX(-50%)",
+        },
+      },
+    };
 
-      case "inventorsSquaredLogo":
-        return { top: 0, left: 0, maxWidth: "70px" };
-
-      case "robologieLogo":
-        return { top: 0, left: 0, maxWidth: "70px" };
-
-      case "firstGradesLogo":
-        return { top: 0, left: 0, maxWidth: "70px" };
-
-      case "secondGradesLogo":
-        return { top: 0, left: 0, maxWidth: "70px" };
-
-      default:
-        return { backgroundPosition: "0" };
-    }
+    return baseStyles[programLogo];
   };
 
   const [textOverflow, setTextOverflow] = useState(true);
@@ -160,11 +203,6 @@ const Plan = ({
         sx={{
           backgroundImage: `url(${backgroundImage})`,
           backgroundSize: "cover",
-          backgroundPosition: {
-            lg: "center",
-            md: plansBackgroundCss().backgroundPosition,
-            xs: "center",
-          },
           backgroundRepeat: "no-repeat",
           width: "100%",
           minHeight: { xs: "250px", sm: "400px", md: "107vh" },
@@ -178,6 +216,7 @@ const Plan = ({
             inView || !isLargeScreen ? "translateY(0)" : "translateY(50px)",
           transition: "opacity 0.6s ease-out, transform 0.6s ease-out",
           willChange: "opacity, transform",
+          ...getPlanStyles().background,
         }}
       >
         <Box
@@ -189,10 +228,10 @@ const Plan = ({
             marginRight: {
               md: isLTR
                 ? logoContainerMargin
-                  ? "-500px"
+                  ? "-700px"
                   : 0
                 : logoContainerMargin
-                  ? "500px"
+                  ? "700px"
                   : 0,
               xs: isLTR
                 ? logoContainerMargin
@@ -288,7 +327,7 @@ const Plan = ({
               alt="לוגו התוכנית"
               sx={{
                 position: "absolute",
-                ...plansLogoPosition(),
+                ...getPlanStyles().logo,
                 objectFit: "fill",
                 width: "100%",
                 height: "auto",
