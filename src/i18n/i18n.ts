@@ -13,7 +13,9 @@ i18n
       escapeValue: false,
     },
     backend: {
-      loadPath: "locales/{{lng}}/{{ns}}.json",
+      // Absolute from the app's base ("/" by default), so nested routes
+      // like /store/success don't request /store/locales/...
+      loadPath: `${import.meta.env.BASE_URL}locales/{{lng}}/{{ns}}.json`,
     },
   });
 

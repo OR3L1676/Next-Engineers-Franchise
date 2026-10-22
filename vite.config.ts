@@ -8,5 +8,10 @@ export default defineConfig({
     host: "0.0.0.0", // Exposes the server on all network interfaces
     port: 7700,
   },
-  // base: "/branch/",
+  // Site is served under /brasov/ (also used as the router basename and i18n path)
+  base: "/brasov/",
+  build: {
+    // Files on disk mirror their URLs, so `serve dist` finds /brasov/assets/...
+    outDir: "dist/brasov",
+  },
 });

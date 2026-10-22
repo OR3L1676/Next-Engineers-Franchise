@@ -1,0 +1,4 @@
+{
+  "redirects": [{ "source": "/", "destination": "/brasov/", "type": 301 }],
+  "rewrites": [{ "source": "/brasov/**", "destination": "/brasov/index.html" }]
+}

@@ -58,5 +58,7 @@ export const router = createBrowserRouter(
       ],
     },
   ],
-  // { basename: "/branch" }
+  // The URL prefix comes from `base` in vite.config.ts. The trailing slash is
+  // dropped so both /brasov and /brasov/ match.
+  { basename: import.meta.env.BASE_URL.replace(/\/$/, "") },
 );
