@@ -1,6 +1,12 @@
 import { Box, Typography } from "@mui/material";
 import type { WorkshopImages, WorkshopType } from "../../types/general";
 import PartContainer from "../../components/PartContainer";
+import CroppedImage from "../../components/CroppedImage";
+import {
+  WORKSHOP_LOGOS,
+  logoMaxWidth,
+  type WorkshopLogo,
+} from "./workshopLogos";
 
 type Props = {
   workshopImages: WorkshopImages;
@@ -10,82 +16,7 @@ type Props = {
 
 const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
   const isEven = index % 2 === 0;
-  const logoSizer = (workshop: WorkshopType) => {
-    switch (workshop.logo) {
-      case "steamWorkshopLogo":
-        return {
-          maxWidth: {
-            lg: "257px",
-            md: "calc(257px * 0.8)",
-            sm: "calc(257px * 0.8)",
-            xs: "calc(257px * 0.8)",
-          },
-          height: "auto",
-        };
-      case "summerCampWorkshopImg":
-        return {
-          maxWidth: {
-            lg: "257px",
-            md: "calc(257px * 0.8)",
-            sm: "calc(257px * 0.8)",
-            xs: "calc(257px * 0.8)",
-          },
-          height: "auto",
-        };
-      case "birthdayWorkshopImg":
-        return {
-          maxWidth: {
-            lg: "307px",
-            md: "calc(307px * 0.8)",
-            sm: "calc(307px * 0.8)",
-            xs: "calc(307px * 0.8)",
-          },
-          height: "auto",
-        };
-      case "goldenAgeWorkshopImg":
-        return {
-          maxWidth: {
-            lg: "317px",
-            md: "calc(317px * 0.8)",
-            sm: "calc(317px * 0.8)",
-            xs: "calc(317px * 0.8)",
-          },
-          height: "auto",
-        };
-      case "dreamBuildersWorkshopImg":
-        return {
-          maxWidth: {
-            lg: "257px",
-            md: "calc(257px * 0.8)",
-            sm: "calc(257px * 0.8)",
-            xs: "calc(257px * 0.8 )",
-          },
-          height: "auto",
-        };
-      case "teamworkWorkshopImg":
-        return {
-          maxWidth: {
-            lg: "317px",
-            md: "calc(317px * 0.8)",
-            sm: "calc(317px * 0.8)",
-            xs: "calc(317px * 0.8)",
-          },
-          height: "auto",
-        };
-      default:
-        return {
-          maxWidth: {
-            lg: "257px",
-            md: "calc(257px * 0.8)",
-            sm: "calc(257px * 0.8)",
-            xs: "calc(257px * 0.8)",
-          },
-          height: "auto",
-        };
-    }
-  };
-
-  const logoStyles = logoSizer(workshop);
+  const logo = WORKSHOP_LOGOS[workshop.logo as WorkshopLogo];
 
   return (
     <PartContainer backgroundType="secondary" padding="0">
@@ -117,14 +48,16 @@ const WorkShopSection = ({ workshop, workshopImages, index }: Props) => {
             },
           }}
         >
-          <Box
-            component="img"
-            sx={{
-              ...logoStyles,
-              margin: "0 auto",
-            }}
+          <CroppedImage
             src={workshopImages.logos[workshop.logo]}
-            alt="next engineers workshop logo"
+            alt={workshop.title}
+            crop={logo?.crop}
+            sx={{
+              marginY: 2,
+              width: "100%",
+              maxWidth: logoMaxWidth(logo?.width ?? 257),
+              mx: "auto",
+            }}
           />
           <Typography
             variant="h1"
