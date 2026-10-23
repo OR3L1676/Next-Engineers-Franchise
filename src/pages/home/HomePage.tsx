@@ -5,29 +5,17 @@ import OurMethodology from "./OurMethodology";
 import WeBelive from "./WeBelive";
 import ContactUsPage from "./contact-us/ContactUsPage";
 import OpeningVideo from "./OpeningVideo";
-// import { useHomePageQuery } from "../../api/home-page";
-// import { Languages } from "../../types/general";
-// import { HomePageProvider } from "../../context/homePageContext";
+import SitesDirectory from "./SitesDirectory";
+import { useSite } from "../../sites/useSite";
 
+// Same sections on every level, plus:
+// - global:  "where we are" (countries → cities); no city-specific summary
+// - country: the summary ("… in România") and that country's cities
+// - franchise: the local site, as before
 const HomePage = () => {
-  // const {
-  //   data: homePageData,
-  //   isLoading,
-  //   error,
-  // } = useHomePageQuery({
-  //   lang: Languages.RO,
-  // });
-
-  // if (error) {
-  //   return <div>Error loading home page data</div>;
-  // }
-
-  // if (isLoading || !homePageData) {
-  //   return <div>Loading...</div>;
-  // }
+  const { level } = useSite();
 
   return (
-    // <HomePageProvider data={homePageData}>
     <Box
       sx={{
         height: "100%",
@@ -35,13 +23,13 @@ const HomePage = () => {
       }}
     >
       <OpeningVideo />
-      <Summery />
+      {level !== "global" && <Summery />}
+      {level !== "franchise" && <SitesDirectory />}
       <Interview />
       <OurMethodology />
       <WeBelive />
       <ContactUsPage />
     </Box>
-    // </HomePageProvider>
   );
 };
 

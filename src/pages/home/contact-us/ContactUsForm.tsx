@@ -9,7 +9,7 @@ import {
 } from "./contact-us-form-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useTranslation } from "react-i18next";
-import { SOCIALS } from "../../../constants/socials";
+import { useSiteSocials } from "../../../sites/useSite";
 
 interface ContactFormInputs {
   firstName?: string;
@@ -55,6 +55,8 @@ const ContactUsForm = () => {
   // ];
   // const formInputs = ContactUsFormInputs?.formInputs;
   const { t } = useTranslation("home");
+  // The franchise's own pages, else its country's, else Next Engineers' global ones
+  const socials = useSiteSocials();
   const formInputs = t("ContactUs.formInputs", {
     returnObjects: true,
   }) as FormInput[];
@@ -148,7 +150,7 @@ const ContactUsForm = () => {
         mb={5}
         maxWidth={"100%"}
       >
-        {SOCIALS.map(({ href, Icon }, i) => (
+        {socials.map(({ href, Icon }, i) => (
           <IconButton
             key={i}
             href={href}

@@ -1,6 +1,6 @@
 {
   "title": "Contact Us",
-  "header": "We'd love to get to know you and answer any questions you may have.\n\nWhether you're looking for a unique educational program for your child, interested in an introductory session, or simply want to learn more about Brasov Next Engineers activities, we're here to help.\n\nLeave us your details or get in touch, and we'll respond as soon as possible.",
+  "header": "We'd love to get to know you and answer any questions you may have.\n\nWhether you're looking for a unique educational program for your child, interested in an introductory session, or simply want to learn more about {{franchiseName}} activities, we're here to help.\n\nLeave us your details or get in touch, and we'll respond as soon as possible.",
   "bookingTitle": "Schedule a Meeting",
   "bookingDescription": "Choose a convenient day and time for a short introductory call.",
   "iframeTitle": "Calendly Booking"

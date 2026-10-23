@@ -2,15 +2,20 @@ import { Box, Button, Typography } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import { usePopup } from "../../hooks/usePopup";
 import ContactUsForm from "./contact-us/ContactUsForm";
+import { useSite } from "../../sites/useSite";
+
+const DEFAULT_VIDEO =
+  "https://video.wixstatic.com/video/03355b_f6bcd12ab7f341878bb0d21b0e0bfbec/1080p/mp4/file.mp4";
 
 const OpeningVideo = () => {
   const { t } = useTranslation("home");
+  const { franchise } = useSite();
   const title = t("openingVideo.title");
+  // {{city}}: the franchise city, the country name, or empty on the global site
   const city = t("openingVideo.city");
   const subtitle = t("openingVideo.subtitle");
   const contactButton = t("openingVideo.contactButton");
-  const video =
-    "https://video.wixstatic.com/video/03355b_f6bcd12ab7f341878bb0d21b0e0bfbec/1080p/mp4/file.mp4";
+  const video = franchise?.heroVideoUrl ?? DEFAULT_VIDEO;
 
   const { setComponent, setIsOpen } = usePopup();
   const handleContactClick = () => {
@@ -61,15 +66,17 @@ const OpeningVideo = () => {
         >
           {title}
         </Typography>
-        <Typography
-          variant="h4"
-          component="h2"
-          sx={{
-            fontSize: { md: "24px", xs: "13px" },
-          }}
-        >
-          {city}
-        </Typography>
+        {city && (
+          <Typography
+            variant="h4"
+            component="h2"
+            sx={{
+              fontSize: { md: "24px", xs: "13px" },
+            }}
+          >
+            {city}
+          </Typography>
+        )}
         <Typography
           variant="h5"
           sx={{ fontStyle: "italic", fontSize: { md: "24px", xs: "13px" } }}

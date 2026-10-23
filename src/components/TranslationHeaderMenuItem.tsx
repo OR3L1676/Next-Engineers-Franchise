@@ -8,12 +8,15 @@ import {
 } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import { FaCircle } from "react-icons/fa";
-import { LANGS } from "./TranslationMenu";
+import { LANGUAGE_LABELS } from "../sites/language";
+import { useSiteLanguage } from "../sites/useSite";
 interface Props {
   toggleDrawer: () => void;
 }
 const TranslationHeaderMenuItem = ({ toggleDrawer }: Props) => {
-  const { i18n, t } = useTranslation("navbar");
+  const { t } = useTranslation("navbar");
+  // Only the languages this site (global / country / franchise) offers
+  const { languages, setLanguage } = useSiteLanguage();
 
   return (
     <>
@@ -49,8 +52,9 @@ const TranslationHeaderMenuItem = ({ toggleDrawer }: Props) => {
             flexDirection: "column",
           }}
         >
-          {LANGS.map((lang) => (
+          {languages.map((lang) => (
             <Box
+              key={lang}
               sx={{
                 display: "flex",
                 justifyContent: "space-between",
@@ -59,7 +63,6 @@ const TranslationHeaderMenuItem = ({ toggleDrawer }: Props) => {
               }}
             >
               <Button
-                key={lang.value}
                 variant="text"
                 sx={{
                   fontSize: "1.2rem",
@@ -68,11 +71,11 @@ const TranslationHeaderMenuItem = ({ toggleDrawer }: Props) => {
                   justifyContent: "flex-start",
                 }}
                 onClick={() => {
-                  i18n.changeLanguage(lang.value);
+                  setLanguage(lang);
                   toggleDrawer();
                 }}
               >
-                {lang.label}
+                {LANGUAGE_LABELS[lang] ?? lang}
               </Button>
               <FaCircle size={10} />
             </Box>

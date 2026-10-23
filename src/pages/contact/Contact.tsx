@@ -1,9 +1,18 @@
 import { Box, Container, Divider, Paper, Typography } from "@mui/material";
 import { useTranslation } from "react-i18next";
 import PartContainer from "../../components/PartContainer";
+import { useSite } from "../../sites/useSite";
+
+const DEFAULT_CALENDLY =
+  "https://calendly.com/nextengineersglobal/15-minute-intro-call?embed_domain=www-nextengineers-com.filesusr.com&embed_type=Inline";
 
 const Contact = () => {
   const { t } = useTranslation("contact");
+  const { franchise } = useSite();
+  // The franchise's own booking page when it has one
+  const calendlyUrl = franchise?.calendlyUrl
+    ? `${franchise.calendlyUrl}?embed_type=Inline`
+    : DEFAULT_CALENDLY;
 
   return (
     <PartContainer backgroundType="secondary">
@@ -96,7 +105,7 @@ const Contact = () => {
           >
             <iframe
               title={t("iframeTitle")}
-              src="https://calendly.com/nextengineersglobal/15-minute-intro-call?embed_domain=www-nextengineers-com.filesusr.com&embed_type=Inline"
+              src={calendlyUrl}
               style={{
                 width: "100%",
                 height: "100%",

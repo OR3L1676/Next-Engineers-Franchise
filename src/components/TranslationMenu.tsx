@@ -3,31 +3,24 @@ import Button from "@mui/material/Button";
 import Menu from "@mui/material/Menu";
 import MenuItem from "@mui/material/MenuItem";
 import { useTranslation } from "react-i18next";
-import { Languages } from "../types/general";
 import { Box, useTheme } from "@mui/material";
-
-export const LANGS = [
-  // { value: Languages.HE, label: "עברית" },
-  { value: Languages.EN, label: "English" },
-  {
-    value: Languages.RO,
-    label: "Română",
-  },
-];
+import { LANGUAGE_LABELS } from "../sites/language";
+import { useSiteLanguage } from "../sites/useSite";
 
 export default function TranslationMenu() {
   const [anchorEl, setAnchorEl] = React.useState<null | HTMLElement>(null);
   const open = Boolean(anchorEl);
-  const { i18n } = useTranslation();
   const { t } = useTranslation("navbar");
   const nextGreen = useTheme().palette.nextColors.green;
+  // Only the languages this site (global / country / franchise) offers
+  const { languages, setLanguage } = useSiteLanguage();
 
   const handleClick = (event: React.MouseEvent<HTMLElement>) => {
     setAnchorEl(event.currentTarget);
   };
 
-  const handleMenuItemClick = (lang: Languages) => {
-    i18n.changeLanguage(lang);
+  const handleMenuItemClick = (lang: string) => {
+    setLanguage(lang);
     setAnchorEl(null);
   };
 
@@ -59,12 +52,9 @@ export default function TranslationMenu() {
         open={open}
         onClose={handleClose}
       >
-        {LANGS.map((lang) => (
-          <MenuItem
-            key={lang.value}
-            onClick={() => handleMenuItemClick(lang.value)}
-          >
-            {lang.label}
+        {languages.map((lang) => (
+          <MenuItem key={lang} onClick={() => handleMenuItemClick(lang)}>
+            {LANGUAGE_LABELS[lang] ?? lang}
           </MenuItem>
         ))}
       </Menu>

@@ -1,7 +1,7 @@
 {
   "Summery": {
-    "header": "Next Engineers Academy - Brașov",
-    "body": "Next Engineers Academy is now available in Brașov, inviting children to learn, create, and explore through fun and enriching STEAM experiences.\n\nOur programs combine engineering, science, creativity, technology, and practical thinking within a supportive, positive, and curious environment. At our Brașov center, children enjoy active learning by building, experimenting, and discovering—all in small groups and under the guidance of professional instructors.\n\nVisit the Next Generation Engineers Academy in Brașov and discover our world of learning.",
+    "header": "Next Engineers Academy - {{city}}",
+    "body": "Next Engineers Academy is now available in {{city}}, inviting children to learn, create, and explore through fun and enriching STEAM experiences.\n\nOur programs combine engineering, science, creativity, technology, and practical thinking within a supportive, positive, and curious environment. At our Brașov center, children enjoy active learning by building, experimenting, and discovering—all in small groups and under the guidance of professional instructors.\n\nVisit the Next Generation Engineers Academy in Brașov and discover our world of learning.",
     "button": "Reserve an Activity at - Next Engineers"
   },
   "Interview": {
@@ -51,7 +51,7 @@
   "ContactUs": {
     "header": "Ready to Get Started?",
     "subHeader": "Join Our Family!",
-    "body": "Contact Us\nNext Engineers Network\nEmail: info@nextengineers.com",
+    "body": "Contact Us\nNext Engineers Network",
     "formInputs": [
       {
         "label": "First Name",
@@ -84,12 +84,19 @@
         "required": false
       }
     ],
-    "button": "Submit"
+    "button": "Submit",
+    "email": "Email: {{email}}"
   },
   "openingVideo": {
     "title": "Next Engineers",
-    "city": "Brașov",
+    "city": "{{city}}",
     "subtitle": "Learning to love to learn",
     "contactButton": "Contact Us"
+  },
+  "Directory": {
+    "globalTitle": "Where we are",
+    "globalSubtitle": "Choose your country and city",
+    "countryTitle": "Our cities in {{country}}",
+    "countrySubtitle": "Choose your city"
   }
 }

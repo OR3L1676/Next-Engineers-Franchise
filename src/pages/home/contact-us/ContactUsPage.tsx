@@ -4,12 +4,17 @@ import ContactUsForm from "./ContactUsForm";
 import contactusformimage from "../../../assets/homepage/contact-us-form-image.webp";
 import { useTranslation } from "react-i18next";
 import Rococar from "../../../assets/gifs/Rcocar";
+import { useSiteVariables } from "../../../sites/useSite";
 
 const ContactUsPage = () => {
   const { t } = useTranslation("home");
+  const { email } = useSiteVariables();
   const header = t("ContactUs.header");
   const subHeader = t("ContactUs.subHeader");
-  const body = t("ContactUs.body");
+  // "Email: {{email}}" line only when the site has a public email
+  const body = email
+    ? `${t("ContactUs.body")}\n${t("ContactUs.email")}`
+    : t("ContactUs.body");
 
   return (
     <Box
