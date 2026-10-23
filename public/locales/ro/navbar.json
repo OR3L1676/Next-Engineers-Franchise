@@ -4,5 +4,11 @@
   "workshops": "Workshop-uri",
   "contact": "Contact",
   "about": "Despre",
-  "changeLang": "Schimbați limba"
+  "changeLang": "Schimbați limba",
+  "otherCities": "Alte orașe din {{country}}",
+  "worldwide": "Next Engineers în lume",
+  "notFoundTitle": "Pagina nu a fost găsită",
+  "notFoundBody": "Nu am găsit această pagină.",
+  "errorTitle": "A apărut o eroare",
+  "backHome": "Înapoi la pagina principală"
 }

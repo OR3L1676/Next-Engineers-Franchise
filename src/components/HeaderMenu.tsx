@@ -2,19 +2,30 @@ import * as React from "react";
 import Drawer from "@mui/material/Drawer";
 import MenuIcon from "@mui/icons-material/Menu";
 import IconButton from "@mui/material/IconButton";
-import { useNavigate } from "react-router-dom";
-import { Box, Button } from "@mui/material";
+import { useNavigate } from "react-router";
+import { Box, Button, Chip } from "@mui/material";
 import TranslationHeaderMenuItem from "./TranslationHeaderMenuItem";
+import type { SiteLink } from "../sites/useSiteUpLinks";
 
 interface Props {
-  buttonsValue: { label: string; path: string }[];
+  buttonsValue: SiteLink[];
+  // City or country shown at the top of the drawer (not on the global site)
+  siteName?: string;
+  // Links to the other cities / the global site
+  upLinks: SiteLink[];
 }
 
-export default function HeaderMenu({ buttonsValue }: Props) {
+export default function HeaderMenu({ buttonsValue, siteName, upLinks }: Props) {
   const [open, setOpen] = React.useState(false);
   const navigate = useNavigate();
 
   const toggleDrawer = () => setOpen((prev) => !prev);
+
+  const goTo = (path: string) => {
+    window.scroll({ top: 0 });
+    navigate(path);
+    toggleDrawer();
+  };
 
   return (
     <>
@@ -50,6 +61,18 @@ export default function HeaderMenu({ buttonsValue }: Props) {
             width: "100%",
           }}
         >
+          {siteName && (
+            <Chip
+              label={siteName}
+              sx={{
+                alignSelf: "flex-start",
+                fontWeight: 700,
+                fontSize: "1rem",
+                color: "white",
+                bgcolor: "nextColors.green",
+              }}
+            />
+          )}
           {buttonsValue.map((button) => (
             <Button
               key={button.label}
@@ -60,16 +83,26 @@ export default function HeaderMenu({ buttonsValue }: Props) {
                 paddingBottom: "12px",
                 justifyContent: "flex-start",
               }}
-              onClick={() => {
-                window.scroll({ top: 0 });
-                navigate(button.path);
-                toggleDrawer();
-              }}
+              onClick={() => goTo(button.path)}
             >
               {button.label}
             </Button>
           ))}
           <TranslationHeaderMenuItem toggleDrawer={toggleDrawer} />
+          {upLinks.map((link) => (
+            <Button
+              key={link.path}
+              variant="text"
+              sx={{
+                fontSize: "1rem",
+                color: "text.secondary",
+                justifyContent: "flex-start",
+              }}
+              onClick={() => goTo(link.path)}
+            >
+              {link.label}
+            </Button>
+          ))}
         </Box>
       </Drawer>
     </>

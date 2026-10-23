@@ -6,7 +6,7 @@ import tseslint from "typescript-eslint";
 import { globalIgnores } from "eslint/config";
 
 export default tseslint.config([
-  globalIgnores(["dist"]),
+  globalIgnores(["dist", ".react-router"]),
   {
     files: ["**/*.{ts,tsx}"],
     extends: [
@@ -18,6 +18,27 @@ export default tseslint.config([
     languageOptions: {
       ecmaVersion: 2020,
       globals: globals.browser,
+    },
+  },
+  {
+    // React Router route modules export these next to the component
+    files: ["src/root.tsx", "src/routes/**/*.tsx"],
+    rules: {
+      "react-refresh/only-export-components": [
+        "warn",
+        {
+          allowConstantExport: true,
+          allowExportNames: [
+            "clientLoader",
+            "HydrateFallback",
+            "ErrorBoundary",
+            "shouldRevalidate",
+            "meta",
+            "links",
+            "Layout",
+          ],
+        },
+      ],
     },
   },
 ]);

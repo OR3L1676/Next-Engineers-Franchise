@@ -4,5 +4,11 @@
   "workshops": "Workshops",
   "contact": "Contact",
   "about": "About",
-  "changeLang": "Change Language"
+  "changeLang": "Change Language",
+  "otherCities": "Other cities in {{country}}",
+  "worldwide": "Next Engineers worldwide",
+  "notFoundTitle": "Page not found",
+  "notFoundBody": "We couldn't find this page.",
+  "errorTitle": "Something went wrong",
+  "backHome": "Back to the home page"
 }

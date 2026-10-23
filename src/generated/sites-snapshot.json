@@ -1,0 +1,331 @@
+{
+  "generatedAt": "2026-10-23T13:21:20.677Z",
+  "global": {
+    "level": "global",
+    "countries": [
+      {
+        "code": "ro",
+        "name": {
+          "en": "Romania",
+          "ro": "România"
+        },
+        "defaultLanguage": "ro",
+        "languages": [
+          "ro",
+          "en"
+        ],
+        "franchises": [
+          {
+            "slug": "brasov",
+            "city": {
+              "en": "Brasov",
+              "ro": "Brașov"
+            },
+            "areas": {
+              "en": [
+                "Brasov",
+                "Sacele",
+                "Ghimbav"
+              ],
+              "ro": [
+                "Brașov",
+                "Săcele",
+                "Ghimbav"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "countries": {
+    "ro": {
+      "level": "country",
+      "country": {
+        "code": "ro",
+        "name": {
+          "en": "Romania",
+          "ro": "România"
+        },
+        "defaultLanguage": "ro",
+        "languages": [
+          "ro",
+          "en"
+        ],
+        "contactEmail": null,
+        "phone": null,
+        "socials": {}
+      },
+      "franchises": [
+        {
+          "slug": "brasov",
+          "city": {
+            "en": "Brasov",
+            "ro": "Brașov"
+          },
+          "areas": {
+            "en": [
+              "Brasov",
+              "Sacele",
+              "Ghimbav"
+            ],
+            "ro": [
+              "Brașov",
+              "Săcele",
+              "Ghimbav"
+            ]
+          }
+        }
+      ],
+      "variables": {
+        "ro": {
+          "city": "România",
+          "areas": "România",
+          "franchiseName": "Next Engineers România",
+          "country": "România",
+          "email": "",
+          "phone": ""
+        },
+        "en": {
+          "city": "Romania",
+          "areas": "Romania",
+          "franchiseName": "Next Engineers Romania",
+          "country": "Romania",
+          "email": "",
+          "phone": ""
+        }
+      }
+    }
+  },
+  "franchises": {
+    "ro/brasov": {
+      "level": "franchise",
+      "country": {
+        "code": "ro",
+        "name": {
+          "en": "Romania",
+          "ro": "România"
+        },
+        "defaultLanguage": "ro",
+        "languages": [
+          "ro",
+          "en"
+        ],
+        "contactEmail": null,
+        "phone": null,
+        "socials": {}
+      },
+      "franchise": {
+        "slug": "brasov",
+        "city": {
+          "en": "Brasov",
+          "ro": "Brașov"
+        },
+        "areas": {
+          "en": [
+            "Brasov",
+            "Sacele",
+            "Ghimbav"
+          ],
+          "ro": [
+            "Brașov",
+            "Săcele",
+            "Ghimbav"
+          ]
+        },
+        "defaultLanguage": "ro",
+        "languages": [
+          "ro",
+          "en"
+        ],
+        "publicEmail": "Brasov@nextengineers.com",
+        "phone": "+40 700 000 000",
+        "whatsapp": "+40700000000",
+        "calendlyUrl": "https://calendly.com/nextengineersglobal/15-minute-intro-call",
+        "address": "Strada Exemplu 1, Brașov (test)",
+        "latitude": 45.6427,
+        "longitude": 25.5887,
+        "socials": {
+          "tiktok": "https://www.tiktok.com/@next_engineers",
+          "youtube": "https://www.youtube.com/@next_engineers",
+          "facebook": "https://www.facebook.com/Next.Engineers.group/",
+          "linkedin": "https://www.linkedin.com/in/nextengineersltd/",
+          "instagram": "https://www.instagram.com/next_engineers_group/"
+        },
+        "heroVideoUrl": "https://video.wixstatic.com/video/03355b_f6bcd12ab7f341878bb0d21b0e0bfbec/1080p/mp4/file.mp4",
+        "heroImageUrl": null,
+        "stats": {
+          "schools": 2,
+          "kidsTaught": 100,
+          "yearsActive": 1
+        }
+      },
+      "locations": [
+        {
+          "id": 3,
+          "name": {
+            "en": "Next Engineers Brasov Center (test)",
+            "ro": "Centrul Next Engineers Brașov (test)"
+          },
+          "kind": "own_center",
+          "address": "Strada Exemplu 1, Brașov (test)",
+          "latitude": 45.6427,
+          "longitude": 25.5887
+        },
+        {
+          "id": 4,
+          "name": {
+            "en": "Partner school (test)",
+            "ro": "Școala parteneră (test)"
+          },
+          "kind": "school",
+          "address": "Strada Exemplu 2, Brașov (test)",
+          "latitude": 45.6556,
+          "longitude": 25.6108
+        }
+      ],
+      "programs": [
+        {
+          "itemKey": "mamageniusLogo",
+          "ageRange": "4-6",
+          "schedule": {
+            "en": "Monday, 17:00–18:00",
+            "ro": "Luni, 17:00–18:00"
+          },
+          "locationId": 3,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "crazyInventorsLogo",
+          "ageRange": "6-8",
+          "schedule": {
+            "en": "Tuesday, 17:00–18:15",
+            "ro": "Marți, 17:00–18:15"
+          },
+          "locationId": 3,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "inventorsSquaredLogo",
+          "ageRange": "8-11",
+          "schedule": {
+            "en": "Wednesday, 17:00–18:15",
+            "ro": "Miercuri, 17:00–18:15"
+          },
+          "locationId": 3,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "robologieLogo",
+          "ageRange": "8-11",
+          "schedule": {
+            "en": "Thursday, 14:00–15:00",
+            "ro": "Joi, 14:00–15:00"
+          },
+          "locationId": 4,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "firstGradesLogo",
+          "ageRange": "6-8",
+          "schedule": {
+            "en": "Monday, 13:00–13:45",
+            "ro": "Luni, 13:00–13:45"
+          },
+          "locationId": 4,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "secondGradesLogo",
+          "ageRange": "8-11",
+          "schedule": {
+            "en": "Wednesday, 13:00–13:45",
+            "ro": "Miercuri, 13:00–13:45"
+          },
+          "locationId": 4,
+          "registrationOpen": true
+        }
+      ],
+      "workshops": [
+        {
+          "itemKey": "steamWorkshopImg",
+          "ageRange": "5-12",
+          "schedule": {
+            "en": "On request",
+            "ro": "La cerere"
+          },
+          "locationId": null,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "summerCampWorkshopImg",
+          "ageRange": "6-12",
+          "schedule": {
+            "en": "July–August",
+            "ro": "Iulie–August"
+          },
+          "locationId": 3,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "birthdayWorkshopImg",
+          "ageRange": "5-10",
+          "schedule": {
+            "en": "Saturdays and Sundays",
+            "ro": "Sâmbătă și duminică"
+          },
+          "locationId": 3,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "goldenAgeWorkshopImg",
+          "ageRange": "60+",
+          "schedule": {
+            "en": "On request",
+            "ro": "La cerere"
+          },
+          "locationId": null,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "dreamBuildersWorkshopImg",
+          "ageRange": null,
+          "schedule": {
+            "en": "On request",
+            "ro": "La cerere"
+          },
+          "locationId": null,
+          "registrationOpen": true
+        },
+        {
+          "itemKey": "teamworkWorkshopImg",
+          "ageRange": null,
+          "schedule": {
+            "en": "On request",
+            "ro": "La cerere"
+          },
+          "locationId": null,
+          "registrationOpen": true
+        }
+      ],
+      "variables": {
+        "ro": {
+          "city": "Brașov",
+          "areas": "Brașov, Săcele, Ghimbav",
+          "franchiseName": "Next Engineers Brașov",
+          "country": "România",
+          "email": "Brasov@nextengineers.com",
+          "phone": "+40 700 000 000"
+        },
+        "en": {
+          "city": "Brasov",
+          "areas": "Brasov, Sacele, Ghimbav",
+          "franchiseName": "Next Engineers Brasov",
+          "country": "Romania",
+          "email": "Brasov@nextengineers.com",
+          "phone": "+40 700 000 000"
+        }
+      }
+    }
+  }
+}

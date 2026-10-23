@@ -1,7 +1,7 @@
 {
   "Summery": {
-    "header": "אקדמיית מהנדסי הדור הבא - ברסוב",
-    "body": "אקדמיית Next Engineers זמינה כעת גם בברשוב, ומזמינה ילדים ללמוד, ליצור ולחקור דרך חוויות STEAM מהנות ומעשירות.\n\nהתוכניות שלנו משלבות הנדסה, מדע, יצירתיות, טכנולוגיה וחשיבה מעשית, בסביבה תומכת, חיובית ומעוררת סקרנות. במרכז ברשוב הילדים נהנים מלמידה פעילה, בנייה, ניסוי וגילוי - בקבוצות קטנות ובליווי מדריכים מקצועיים.\n\nבקרו באקדמיית מהנדסי הדור הבא בברשוב והכירו את עולם הלמידה שלנו.",
+    "header": "אקדמיית מהנדסי הדור הבא - {{city}}",
+    "body": "אקדמיית Next Engineers זמינה כעת גם ב{{city}}, ומזמינה ילדים ללמוד, ליצור ולחקור דרך חוויות STEAM מהנות ומעשירות.\n\nהתוכניות שלנו משלבות הנדסה, מדע, יצירתיות, טכנולוגיה וחשיבה מעשית, בסביבה תומכת, חיובית ומעוררת סקרנות. במרכז ברשוב הילדים נהנים מלמידה פעילה, בנייה, ניסוי וגילוי - בקבוצות קטנות ובליווי מדריכים מקצועיים.\n\nבקרו באקדמיית מהנדסי הדור הבא בברשוב והכירו את עולם הלמידה שלנו.",
     "button": "הזמינו פעילות של - מהנדסי הדור הבא"
   },
   "Interview": {
@@ -51,21 +51,52 @@
   "ContactUs": {
     "header": "אז מה אתכם? בואו נתחיל!",
     "subHeader": "הצטרפו למשפחתנו!",
-    "body": "צרו קשר\n רשת מהנדסי הדור הבא\n Email: Brasov@nextengineers.com",
+    "body": "צרו קשר\n רשת מהנדסי הדור הבא",
     "formInputs": [
-      { "label": "שם פרטי", "name": "firstName", "required": false },
-      { "label": "שם משפחה", "name": "lastName", "required": false },
-      { "label": "אימייל", "name": "email", "required": true },
-      { "label": "טלפון", "name": "phoneNumber", "required": true },
-      { "label": "כתובת", "name": "address", "required": false },
-      { "label": "הודעה", "name": "message", "required": false }
+      {
+        "label": "שם פרטי",
+        "name": "firstName",
+        "required": false
+      },
+      {
+        "label": "שם משפחה",
+        "name": "lastName",
+        "required": false
+      },
+      {
+        "label": "אימייל",
+        "name": "email",
+        "required": true
+      },
+      {
+        "label": "טלפון",
+        "name": "phoneNumber",
+        "required": true
+      },
+      {
+        "label": "כתובת",
+        "name": "address",
+        "required": false
+      },
+      {
+        "label": "הודעה",
+        "name": "message",
+        "required": false
+      }
     ],
-    "button": "שלח"
+    "button": "שלח",
+    "email": "Email: {{email}}"
   },
   "openingVideo": {
     "title": "מהנדסי הדור הבא",
-    "city": "בראשוב",
+    "city": "{{city}}",
     "subtitle": "ללמוד לאהוב ללמוד",
     "contactButton": "צרו קשר"
+  },
+  "Directory": {
+    "globalTitle": "איפה אנחנו",
+    "globalSubtitle": "בחרו מדינה ועיר",
+    "countryTitle": "הערים שלנו ב{{country}}",
+    "countrySubtitle": "בחרו עיר"
   }
 }
