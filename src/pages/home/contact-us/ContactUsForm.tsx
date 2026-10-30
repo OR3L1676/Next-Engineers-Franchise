@@ -9,7 +9,8 @@ import {
 } from "./contact-us-form-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useTranslation } from "react-i18next";
-import { useSiteSocials } from "../../../sites/useSite";
+import { useSite, useSiteSocials } from "../../../sites/useSite";
+import { usePopup } from "../../../hooks/usePopup";
 
 interface ContactFormInputs {
   firstName?: string;
@@ -44,6 +45,8 @@ const ContactUsForm = () => {
     resolver: zodResolver(contactUsFormSchema),
   });
 
+  const { setIsOpen } = usePopup();
+
   const { mutate: submitForm } = useContactUsMut();
   // const inputsArray = [
   //   { label: "שם פרטי", name: "firstName", required: false },
@@ -57,6 +60,8 @@ const ContactUsForm = () => {
   const { t } = useTranslation("home");
   // The franchise's own pages, else its country's, else Next Engineers' global ones
   const socials = useSiteSocials();
+  // Sent with the form so the backend emails this site's contacts (plus HQ)
+  const { country, franchise } = useSite();
   const formInputs = t("ContactUs.formInputs", {
     returnObjects: true,
   }) as FormInput[];
@@ -77,11 +82,14 @@ const ContactUsForm = () => {
           email: cleaned.email,
           address: cleaned.address || "",
           message: cleaned.message || "",
+          country: country?.code,
+          franchise: franchise?.slug,
         },
         {
           onSuccess: () => {
             toastify("success", "הטופס נשלח בהצלחה!");
             reset();
+            setIsOpen(false);
           },
           onError: (error) => {
             console.error("Error submitting form:", error);

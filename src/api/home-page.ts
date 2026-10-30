@@ -8,6 +8,9 @@ type ContactUsFormData = {
   email: string;
   address: string;
   message: string;
+  // The site the form is sent from; decides who receives it (both empty = global)
+  country?: string;
+  franchise?: string;
 };
 
 export const useContactUsMut = () => {
