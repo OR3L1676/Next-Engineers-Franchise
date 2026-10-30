@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-23T13:21:20.677Z",
+  "generatedAt": "2026-10-30T09:17:07.709Z",
   "global": {
     "level": "global",
     "countries": [
@@ -138,7 +138,7 @@
           "ro",
           "en"
         ],
-        "publicEmail": "Brasov@nextengineers.com",
+        "contactEmail": "Brasov@nextengineers.com",
         "phone": "+40 700 000 000",
         "whatsapp": "+40700000000",
         "calendlyUrl": "https://calendly.com/nextengineersglobal/15-minute-intro-call",

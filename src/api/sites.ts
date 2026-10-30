@@ -30,7 +30,7 @@ export type FranchiseSummaryDto = {
 export type FranchiseDto = FranchiseSummaryDto & {
   defaultLanguage: string;
   languages: string[];
-  publicEmail: string | null;
+  contactEmail: string | null;
   phone: string | null;
   whatsapp: string | null;
   calendlyUrl: string | null;
