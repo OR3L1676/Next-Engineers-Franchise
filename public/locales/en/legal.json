@@ -1,0 +1,33 @@
+{
+  "privacy": {
+    "title": "Privacy policy",
+    "placeholderNotice": "PLACEHOLDER – this text is an example. Next Engineers must replace it with the legally reviewed privacy policy before launch.",
+    "updated": "Last updated: 2026",
+    "sections": [
+      {
+        "heading": "Who we are",
+        "body": "This website is operated by Next Engineers and its local franchisees. The franchise named on the page you are visiting handles requests sent from that page, together with Next Engineers headquarters."
+      },
+      {
+        "heading": "What data we collect",
+        "body": "When you send a form we collect what you enter: your name, email, phone number and message, and – for registrations – your child's first name and age and the program or workshop you chose."
+      },
+      {
+        "heading": "Why we use it",
+        "body": "Only to answer your request: to contact you, confirm a registration or booking, or reply to a franchise or institution inquiry. We do not sell your data or use it for unrelated advertising."
+      },
+      {
+        "heading": "Who receives it",
+        "body": "The franchise or country team of the site you used, and Next Engineers headquarters. Our email and hosting providers process it on our behalf."
+      },
+      {
+        "heading": "How long we keep it",
+        "body": "Form submissions are deleted automatically 24 months after they are sent."
+      },
+      {
+        "heading": "Your rights",
+        "body": "You can ask to see, correct or delete your data at any time by contacting us at the email address shown on this website."
+      }
+    ]
+  }
+}

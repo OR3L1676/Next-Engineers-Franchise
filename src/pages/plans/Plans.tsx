@@ -4,6 +4,8 @@ import PartContainer from "../../components/PartContainer";
 import { type PlanType } from "../../types/general";
 import ContactUsPage from "../home/contact-us/ContactUsPage";
 import { useTranslation } from "react-i18next";
+import LocalOfferingBar from "../../components/sections/LocalOfferingBar";
+import { useSite } from "../../sites/useSite";
 
 const PlansPage = () => {
   const theme = useTheme();
@@ -21,6 +23,15 @@ const PlansPage = () => {
   const header = t("header");
   const body = t("body");
   const plans = (t("plans", { returnObjects: true }) as PlanType[]) || [];
+
+  // A franchise shows only the programs it offers; country/global show all
+  const site = useSite();
+  const offered = new Set(site.programs.map((offering) => offering.itemKey));
+  const visiblePlans = Array.isArray(plans)
+    ? plans.filter(
+        (plan) => site.level !== "franchise" || offered.has(plan.programLogo),
+      )
+    : [];
 
   return (
     <>
@@ -63,8 +74,12 @@ const PlansPage = () => {
           </Typography>
         </Box>
 
-        {Array.isArray(plans) &&
-          plans.map((plan) => <Plan key={plan.programLogo} {...plan} />)}
+        {visiblePlans.map((plan) => (
+          <Box key={plan.programLogo}>
+            <Plan {...plan} />
+            <LocalOfferingBar type="program" itemKey={plan.programLogo} />
+          </Box>
+        ))}
 
         <ContactUsPage />
       </PartContainer>

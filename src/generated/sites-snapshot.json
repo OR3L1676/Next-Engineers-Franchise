@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-30T09:17:07.709Z",
+  "generatedAt": "2026-10-30T12:41:42.165Z",
   "global": {
     "level": "global",
     "countries": [
@@ -14,6 +14,8 @@
           "ro",
           "en"
         ],
+        "latitude": 45.9432,
+        "longitude": 24.9668,
         "franchises": [
           {
             "slug": "brasov",
@@ -23,16 +25,31 @@
             },
             "areas": {
               "en": [
-                "Brasov",
-                "Sacele",
-                "Ghimbav"
+                "Brasov"
               ],
               "ro": [
-                "Brașov",
-                "Săcele",
-                "Ghimbav"
+                "Brașov"
               ]
-            }
+            },
+            "latitude": 45.6427,
+            "longitude": 25.5887,
+            "programs": [
+              "mamageniusLogo",
+              "crazyInventorsLogo",
+              "inventorsSquaredLogo",
+              "robologieLogo",
+              "firstGradesLogo",
+              "secondGradesLogo"
+            ],
+            "workshops": [
+              "steamWorkshopImg",
+              "summerCampWorkshopImg",
+              "birthdayWorkshopImg",
+              "goldenAgeWorkshopImg",
+              "dreamBuildersWorkshopImg",
+              "teamworkWorkshopImg"
+            ],
+            "isExample": false
           }
         ]
       }
@@ -52,9 +69,13 @@
           "ro",
           "en"
         ],
+        "latitude": 45.9432,
+        "longitude": 24.9668,
         "contactEmail": null,
         "phone": null,
-        "socials": {}
+        "socials": {},
+        "heroVideoUrl": null,
+        "heroImageUrl": null
       },
       "franchises": [
         {
@@ -65,18 +86,42 @@
           },
           "areas": {
             "en": [
-              "Brasov",
-              "Sacele",
-              "Ghimbav"
+              "Brasov"
             ],
             "ro": [
-              "Brașov",
-              "Săcele",
-              "Ghimbav"
+              "Brașov"
             ]
-          }
+          },
+          "latitude": 45.6427,
+          "longitude": 25.5887,
+          "programs": [
+            "mamageniusLogo",
+            "crazyInventorsLogo",
+            "inventorsSquaredLogo",
+            "robologieLogo",
+            "firstGradesLogo",
+            "secondGradesLogo"
+          ],
+          "workshops": [
+            "steamWorkshopImg",
+            "summerCampWorkshopImg",
+            "birthdayWorkshopImg",
+            "goldenAgeWorkshopImg",
+            "dreamBuildersWorkshopImg",
+            "teamworkWorkshopImg"
+          ],
+          "isExample": false
         }
       ],
+      "sections": {
+        "texts": {},
+        "stats": [],
+        "team": [],
+        "events": [],
+        "testimonials": [],
+        "gallery": [],
+        "partners": []
+      },
       "variables": {
         "ro": {
           "city": "România",
@@ -111,9 +156,13 @@
           "ro",
           "en"
         ],
+        "latitude": 45.9432,
+        "longitude": 24.9668,
         "contactEmail": null,
         "phone": null,
-        "socials": {}
+        "socials": {},
+        "heroVideoUrl": null,
+        "heroImageUrl": null
       },
       "franchise": {
         "slug": "brasov",
@@ -123,207 +172,135 @@
         },
         "areas": {
           "en": [
-            "Brasov",
-            "Sacele",
-            "Ghimbav"
+            "Brasov"
           ],
           "ro": [
-            "Brașov",
-            "Săcele",
-            "Ghimbav"
+            "Brașov"
           ]
         },
+        "latitude": 45.6427,
+        "longitude": 25.5887,
+        "programs": [
+          "mamageniusLogo",
+          "crazyInventorsLogo",
+          "inventorsSquaredLogo",
+          "robologieLogo",
+          "firstGradesLogo",
+          "secondGradesLogo"
+        ],
+        "workshops": [
+          "steamWorkshopImg",
+          "summerCampWorkshopImg",
+          "birthdayWorkshopImg",
+          "goldenAgeWorkshopImg",
+          "dreamBuildersWorkshopImg",
+          "teamworkWorkshopImg"
+        ],
+        "isExample": false,
         "defaultLanguage": "ro",
         "languages": [
           "ro",
           "en"
         ],
         "contactEmail": "Brasov@nextengineers.com",
-        "phone": "+40 700 000 000",
-        "whatsapp": "+40700000000",
-        "calendlyUrl": "https://calendly.com/nextengineersglobal/15-minute-intro-call",
-        "address": "Strada Exemplu 1, Brașov (test)",
-        "latitude": 45.6427,
-        "longitude": 25.5887,
-        "socials": {
-          "tiktok": "https://www.tiktok.com/@next_engineers",
-          "youtube": "https://www.youtube.com/@next_engineers",
-          "facebook": "https://www.facebook.com/Next.Engineers.group/",
-          "linkedin": "https://www.linkedin.com/in/nextengineersltd/",
-          "instagram": "https://www.instagram.com/next_engineers_group/"
-        },
-        "heroVideoUrl": "https://video.wixstatic.com/video/03355b_f6bcd12ab7f341878bb0d21b0e0bfbec/1080p/mp4/file.mp4",
-        "heroImageUrl": null,
-        "stats": {
-          "schools": 2,
-          "kidsTaught": 100,
-          "yearsActive": 1
-        }
+        "phone": null,
+        "whatsapp": null,
+        "calendlyUrl": null,
+        "address": null,
+        "socials": {},
+        "heroVideoUrl": null,
+        "heroImageUrl": null
       },
-      "locations": [
-        {
-          "id": 3,
-          "name": {
-            "en": "Next Engineers Brasov Center (test)",
-            "ro": "Centrul Next Engineers Brașov (test)"
-          },
-          "kind": "own_center",
-          "address": "Strada Exemplu 1, Brașov (test)",
-          "latitude": 45.6427,
-          "longitude": 25.5887
-        },
-        {
-          "id": 4,
-          "name": {
-            "en": "Partner school (test)",
-            "ro": "Școala parteneră (test)"
-          },
-          "kind": "school",
-          "address": "Strada Exemplu 2, Brașov (test)",
-          "latitude": 45.6556,
-          "longitude": 25.6108
-        }
-      ],
+      "locations": [],
       "programs": [
         {
           "itemKey": "mamageniusLogo",
-          "ageRange": "4-6",
-          "schedule": {
-            "en": "Monday, 17:00–18:00",
-            "ro": "Luni, 17:00–18:00"
-          },
-          "locationId": 3,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "crazyInventorsLogo",
-          "ageRange": "6-8",
-          "schedule": {
-            "en": "Tuesday, 17:00–18:15",
-            "ro": "Marți, 17:00–18:15"
-          },
-          "locationId": 3,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "inventorsSquaredLogo",
-          "ageRange": "8-11",
-          "schedule": {
-            "en": "Wednesday, 17:00–18:15",
-            "ro": "Miercuri, 17:00–18:15"
-          },
-          "locationId": 3,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "robologieLogo",
-          "ageRange": "8-11",
-          "schedule": {
-            "en": "Thursday, 14:00–15:00",
-            "ro": "Joi, 14:00–15:00"
-          },
-          "locationId": 4,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "firstGradesLogo",
-          "ageRange": "6-8",
-          "schedule": {
-            "en": "Monday, 13:00–13:45",
-            "ro": "Luni, 13:00–13:45"
-          },
-          "locationId": 4,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "secondGradesLogo",
-          "ageRange": "8-11",
-          "schedule": {
-            "en": "Wednesday, 13:00–13:45",
-            "ro": "Miercuri, 13:00–13:45"
-          },
-          "locationId": 4,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         }
       ],
       "workshops": [
         {
           "itemKey": "steamWorkshopImg",
-          "ageRange": "5-12",
-          "schedule": {
-            "en": "On request",
-            "ro": "La cerere"
-          },
-          "locationId": null,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "summerCampWorkshopImg",
-          "ageRange": "6-12",
-          "schedule": {
-            "en": "July–August",
-            "ro": "Iulie–August"
-          },
-          "locationId": 3,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "birthdayWorkshopImg",
-          "ageRange": "5-10",
-          "schedule": {
-            "en": "Saturdays and Sundays",
-            "ro": "Sâmbătă și duminică"
-          },
-          "locationId": 3,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "goldenAgeWorkshopImg",
-          "ageRange": "60+",
-          "schedule": {
-            "en": "On request",
-            "ro": "La cerere"
-          },
-          "locationId": null,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "dreamBuildersWorkshopImg",
-          "ageRange": null,
-          "schedule": {
-            "en": "On request",
-            "ro": "La cerere"
-          },
-          "locationId": null,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         },
         {
           "itemKey": "teamworkWorkshopImg",
-          "ageRange": null,
-          "schedule": {
-            "en": "On request",
-            "ro": "La cerere"
-          },
-          "locationId": null,
-          "registrationOpen": true
+          "registrationOpen": true,
+          "groups": []
         }
       ],
+      "sections": {
+        "texts": {},
+        "stats": [],
+        "team": [],
+        "events": [],
+        "testimonials": [],
+        "gallery": [],
+        "partners": []
+      },
       "variables": {
         "ro": {
           "city": "Brașov",
-          "areas": "Brașov, Săcele, Ghimbav",
+          "areas": "Brașov",
           "franchiseName": "Next Engineers Brașov",
           "country": "România",
           "email": "Brasov@nextengineers.com",
-          "phone": "+40 700 000 000"
+          "phone": ""
         },
         "en": {
           "city": "Brasov",
-          "areas": "Brasov, Sacele, Ghimbav",
+          "areas": "Brasov",
           "franchiseName": "Next Engineers Brasov",
           "country": "Romania",
           "email": "Brasov@nextengineers.com",
-          "phone": "+40 700 000 000"
+          "phone": ""
         }
       }
     }

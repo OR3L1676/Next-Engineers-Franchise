@@ -56,7 +56,7 @@
       {
         "label": "First Name",
         "name": "firstName",
-        "required": false
+        "required": true
       },
       {
         "label": "Last Name",

@@ -28,6 +28,10 @@ const Header = () => {
     { label: t("progress"), path: sitePath("progress") },
     { label: t("workshops"), path: sitePath("workshops") },
     { label: t("about"), path: sitePath("about") },
+    // Franchise recruitment exists on the global and country sites only
+    ...(level !== "franchise"
+      ? [{ label: t("franchise"), path: sitePath("become-a-franchisee") }]
+      : []),
     // { label: t("contact"), path: sitePath("contact") },
   ];
 

@@ -1,25 +1,18 @@
+import { useMemo } from "react";
 import { useForm, type SubmitHandler } from "react-hook-form";
 import { Box, Button, Grid, IconButton, Stack } from "@mui/material";
 import { toastify } from "../../../components/CustomToast";
 import TextFieldForm from "../../../components/form/TextFieldForm";
-import { useContactUsMut } from "../../../api/home-page";
-import {
-  contactUsFormSchema,
-  type ContactUsFormData,
-} from "./contact-us-form-schema";
+import { useInquiry } from "../../../api/inquiries";
+import { contactUsFormSchema } from "./contact-us-form-schema";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useTranslation } from "react-i18next";
-import { useSite, useSiteSocials } from "../../../sites/useSite";
+import { useSiteSocials } from "../../../sites/useSite";
 import { usePopup } from "../../../hooks/usePopup";
+import { emptyToUndefined } from "../../../forms/fields";
+import type { z } from "zod";
 
-interface ContactFormInputs {
-  firstName?: string;
-  lastName?: string;
-  email: string;
-  phoneNumber: string;
-  address?: string;
-  message?: string;
-}
+type ContactFormInputs = z.infer<ReturnType<typeof contactUsFormSchema>>;
 
 type FormInput = {
   label: string;
@@ -28,12 +21,16 @@ type FormInput = {
 };
 
 const ContactUsForm = () => {
+  const { t } = useTranslation("home");
+  // Messages are translated, so the schema follows the language
+  const schema = useMemo(() => contactUsFormSchema(t), [t]);
+
   const {
     handleSubmit,
     control,
     reset,
     formState: { isSubmitting },
-  } = useForm<ContactUsFormData>({
+  } = useForm<ContactFormInputs>({
     defaultValues: {
       firstName: "",
       lastName: "",
@@ -42,77 +39,43 @@ const ContactUsForm = () => {
       address: "",
       message: "",
     },
-    resolver: zodResolver(contactUsFormSchema),
+    resolver: zodResolver(schema),
   });
 
   const { setIsOpen } = usePopup();
 
-  const { mutate: submitForm } = useContactUsMut();
-  // const inputsArray = [
-  //   { label: "שם פרטי", name: "firstName", required: false },
-  //   { label: "שם משפחה", name: "lastName", required: false },
-  //   { label: "כתובת מייל", name: "email", required: true },
-  //   { label: "טלפון", name: "phoneNumber", required: true },
-  //   { label: "כתובת", name: "address", required: false },
-  //   { label: "הודעה", name: "message", required: false },
-  // ];
-  // const formInputs = ContactUsFormInputs?.formInputs;
-  const { t } = useTranslation("home");
+  // Sent with the site (country/franchise), so the backend emails this site's contacts (plus HQ)
+  const { mutateAsync: submitForm } = useInquiry("contact");
   // The franchise's own pages, else its country's, else Next Engineers' global ones
   const socials = useSiteSocials();
-  // Sent with the form so the backend emails this site's contacts (plus HQ)
-  const { country, franchise } = useSite();
   const formInputs = t("ContactUs.formInputs", {
     returnObjects: true,
   }) as FormInput[];
 
   const onSubmit: SubmitHandler<ContactFormInputs> = async (data) => {
     try {
-      const cleaned = {
-        ...data,
+      await submitForm({
+        firstName: data.firstName,
+        lastName: emptyToUndefined(data.lastName),
         email: data.email.toLowerCase(),
-        phoneNumber: data.phoneNumber.replace(/-/g, ""),
-      };
-
-      submitForm(
-        {
-          firstName: cleaned.firstName || "",
-          lastName: cleaned.lastName || "",
-          phone: cleaned.phoneNumber,
-          email: cleaned.email,
-          address: cleaned.address || "",
-          message: cleaned.message || "",
-          country: country?.code,
-          franchise: franchise?.slug,
-        },
-        {
-          onSuccess: () => {
-            toastify("success", "הטופס נשלח בהצלחה!");
-            reset();
-            setIsOpen(false);
-          },
-          onError: (error) => {
-            console.error("Error submitting form:", error);
-            toastify("error", "אירעה שגיאה בשליחת הטופס");
-          },
-        },
-      );
+        phone: data.phoneNumber,
+        address: emptyToUndefined(data.address),
+        message: emptyToUndefined(data.message),
+      });
+      toastify("success", t("sections:forms.contactSuccess"));
+      reset();
+      setIsOpen(false);
     } catch (error) {
       console.error("Error submitting form:", error);
-      toastify("error", "אירעה שגיאה בשליחת הטופס");
-    }
-  };
-
-  const onError = (errors: any) => {
-    if (errors.email) {
-      toastify("error", "אנא הזן כתובת אימייל תקינה");
+      toastify("error", t("sections:forms.error"));
     }
   };
 
   return (
     <Box
       component="form"
-      onSubmit={handleSubmit(onSubmit, onError)}
+      noValidate
+      onSubmit={handleSubmit(onSubmit)}
       sx={{
         width: "100%",
         bgcolor: "#3AB9FF",
@@ -120,7 +83,7 @@ const ContactUsForm = () => {
         maxWidth: 600,
         mx: "auto",
         p: 5,
-        direction: "rtl",
+        // Direction follows the language (<html dir>, set per language)
         boxShadow: 4,
       }}
     >
@@ -145,6 +108,13 @@ const ContactUsForm = () => {
                 name={input.name}
                 control={control}
                 required={input.required}
+                type={
+                  input.name === "email"
+                    ? "email"
+                    : input.name === "phoneNumber"
+                      ? "tel"
+                      : "text"
+                }
               />
             </Grid>
           ))}

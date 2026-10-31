@@ -12,6 +12,7 @@ import {
   type GlobalSiteDto,
   type LocationDto,
   type OfferingDto,
+  type SiteSectionsDto,
   type SiteVariables,
 } from "../api/sites";
 import snapshotJson from "../generated/sites-snapshot.json";
@@ -36,6 +37,8 @@ export type Site = {
   locations: LocationDto[];
   programs: OfferingDto[];
   workshops: OfferingDto[];
+  // Country/franchise content (team, events…); empty on the global site
+  sections: SiteSectionsDto;
 };
 
 // The global site isn't stored in the DB; its settings live here
@@ -53,6 +56,37 @@ const GLOBAL_VARIABLES: SiteVariables = {
   phone: "",
 };
 
+export const EMPTY_SECTIONS: SiteSectionsDto = {
+  texts: {},
+  stats: [],
+  team: [],
+  events: [],
+  testimonials: [],
+  gallery: [],
+  partners: [],
+};
+
+// Older snapshots/responses (from a backend deployed before a field existed)
+// may lack newer fields; fill them in so components can trust the types
+const withGroups = (offerings: OfferingDto[]) =>
+  offerings.map((offering) => ({ ...offering, groups: offering.groups ?? [] }));
+
+const withSummaryFields = <T extends FranchiseSummaryDto>(franchise: T): T => ({
+  ...franchise,
+  latitude: franchise.latitude ?? null,
+  longitude: franchise.longitude ?? null,
+  programs: franchise.programs ?? [],
+  workshops: franchise.workshops ?? [],
+});
+
+const withCountryFields = (country: CountryDto): CountryDto => ({
+  ...country,
+  latitude: country.latitude ?? null,
+  longitude: country.longitude ?? null,
+  heroVideoUrl: country.heroVideoUrl ?? null,
+  heroImageUrl: country.heroImageUrl ?? null,
+});
+
 const emptySite = {
   country: null,
   franchise: null,
@@ -61,6 +95,7 @@ const emptySite = {
   locations: [],
   programs: [],
   workshops: [],
+  sections: EMPTY_SECTIONS,
 };
 
 const fromGlobal = (dto: GlobalSiteDto): Site => ({
@@ -71,7 +106,12 @@ const fromGlobal = (dto: GlobalSiteDto): Site => ({
   variables: Object.fromEntries(
     GLOBAL_SITE_SETTINGS.languages.map((lang) => [lang, GLOBAL_VARIABLES]),
   ),
-  countries: dto.countries,
+  countries: dto.countries.map((country) => ({
+    ...country,
+    latitude: country.latitude ?? null,
+    longitude: country.longitude ?? null,
+    franchises: country.franchises.map(withSummaryFields),
+  })),
 });
 
 const fromCountry = (dto: CountrySiteDto): Site => ({
@@ -81,8 +121,9 @@ const fromCountry = (dto: CountrySiteDto): Site => ({
   defaultLanguage: dto.country.defaultLanguage,
   languages: dto.country.languages,
   variables: dto.variables,
-  country: dto.country,
-  franchises: dto.franchises,
+  country: withCountryFields(dto.country),
+  franchises: dto.franchises.map(withSummaryFields),
+  sections: dto.sections ?? EMPTY_SECTIONS,
 });
 
 const fromFranchise = (dto: FranchiseSiteDto): Site => ({
@@ -92,11 +133,12 @@ const fromFranchise = (dto: FranchiseSiteDto): Site => ({
   defaultLanguage: dto.franchise.defaultLanguage,
   languages: dto.franchise.languages,
   variables: dto.variables,
-  country: dto.country,
-  franchise: dto.franchise,
+  country: withCountryFields(dto.country),
+  franchise: withSummaryFields(dto.franchise),
   locations: dto.locations,
-  programs: dto.programs,
-  workshops: dto.workshops,
+  programs: withGroups(dto.programs),
+  workshops: withGroups(dto.workshops),
+  sections: dto.sections ?? EMPTY_SECTIONS,
 });
 
 const normalizeParams = ({ country, franchise }: SiteParams) => ({
