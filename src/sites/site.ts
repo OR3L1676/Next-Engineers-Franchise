@@ -15,7 +15,6 @@ import {
   type SiteSectionsDto,
   type SiteVariables,
 } from "../api/sites";
-import snapshotJson from "../generated/sites-snapshot.json";
 
 export type SiteLevel = "global" | "country" | "franchise";
 
@@ -66,8 +65,8 @@ export const EMPTY_SECTIONS: SiteSectionsDto = {
   partners: [],
 };
 
-// Older snapshots/responses (from a backend deployed before a field existed)
-// may lack newer fields; fill them in so components can trust the types
+// Responses from an older backend (deployed before a field existed) may lack
+// newer fields; fill them in so components can trust the types
 const withGroups = (offerings: OfferingDto[]) =>
   offerings.map((offering) => ({ ...offering, groups: offering.groups ?? [] }));
 
@@ -164,31 +163,7 @@ export const siteQueryOptions = (params: SiteParams) => {
   });
 };
 
-// Build-time copy of the API (scripts/snapshot-sites.mjs). The backend sleeps on
-// Render's free plan, so pages render from this instantly while fresh data loads.
-type SitesSnapshot = {
-  generatedAt: string | null;
-  global: GlobalSiteDto | null;
-  countries: Record<string, CountrySiteDto>;
-  franchises: Record<string, FranchiseSiteDto>;
-};
-
-const snapshot = snapshotJson as unknown as SitesSnapshot;
-
-const snapshotSite = (params: SiteParams): Site | undefined => {
-  const { country, franchise } = normalizeParams(params);
-  if (country && franchise) {
-    const dto = snapshot.franchises[`${country}/${franchise}`];
-    return dto && fromFranchise(dto);
-  }
-  if (country) {
-    const dto = snapshot.countries[country];
-    return dto && fromCountry(dto);
-  }
-  return snapshot.global ? fromGlobal(snapshot.global) : undefined;
-};
-
-// Cached data → snapshot (both refreshed in the background) → wait for the API
+// Cached data (refreshed in the background), else wait for the API
 export const loadSite = async (params: SiteParams): Promise<Site> => {
   const options = siteQueryOptions(params);
 
@@ -196,14 +171,6 @@ export const loadSite = async (params: SiteParams): Promise<Site> => {
   if (cached) {
     void queryClient.prefetchQuery(options);
     return cached;
-  }
-
-  const fromSnapshot = snapshotSite(params);
-  if (fromSnapshot) {
-    // updatedAt 0 marks it stale, so the prefetch below fetches fresh data
-    queryClient.setQueryData(options.queryKey, fromSnapshot, { updatedAt: 0 });
-    void queryClient.prefetchQuery(options);
-    return fromSnapshot;
   }
 
   return queryClient.fetchQuery(options);

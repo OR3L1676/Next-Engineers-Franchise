@@ -6,8 +6,7 @@
   "scripts": {
     "dev": "react-router dev",
     "typecheck": "react-router typegen && tsc -b",
-    "snapshot:sites": "node scripts/snapshot-sites.mjs",
-    "build": "npm run snapshot:sites && react-router typegen && tsc -b && react-router build",
+    "build": "react-router typegen && tsc -b && react-router build",
     "lint": "eslint .",
     "start": "serve dist/client -s -c ../../serve.json -l ${PORT:-7700}"
   },

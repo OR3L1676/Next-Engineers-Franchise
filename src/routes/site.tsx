@@ -64,8 +64,8 @@ export function shouldRevalidate({
 export default function SiteRoute() {
   const loaderData = useLoaderData<typeof clientLoader>();
   const params = useParams();
-  // Starts from the loader's data (often the build snapshot) and picks up fresh
-  // API data when it arrives
+  // Starts from the loader's data (fresh, or cached from an earlier visit) and
+  // picks up newer API data when it arrives
   const { data: site } = useQuery({
     ...siteQueryOptions(params),
     initialData: loaderData,
