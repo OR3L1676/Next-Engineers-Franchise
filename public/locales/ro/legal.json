@@ -1,0 +1,33 @@
+{
+  "privacy": {
+    "title": "Politica de confidențialitate",
+    "placeholderNotice": "TEXT PROVIZORIU – acesta este un exemplu. Next Engineers trebuie să îl înlocuiască cu politica de confidențialitate verificată juridic înainte de lansare.",
+    "updated": "Ultima actualizare: 2026",
+    "sections": [
+      {
+        "heading": "Cine suntem",
+        "body": "Acest site este administrat de Next Engineers și de francizații săi locali. Franciza menționată pe pagina pe care o vizitați gestionează cererile trimise de pe acea pagină, împreună cu sediul central Next Engineers."
+      },
+      {
+        "heading": "Ce date colectăm",
+        "body": "Când trimiteți un formular, colectăm ce introduceți: numele, emailul, numărul de telefon și mesajul dvs., iar pentru înscrieri – prenumele și vârsta copilului și programul sau atelierul ales."
+      },
+      {
+        "heading": "De ce le folosim",
+        "body": "Doar pentru a vă răspunde la cerere: pentru a vă contacta, a confirma o înscriere sau o rezervare ori a răspunde unei cereri de franciză sau a unei instituții. Nu vindem datele și nu le folosim pentru publicitate fără legătură."
+      },
+      {
+        "heading": "Cine le primește",
+        "body": "Echipa francizei sau a țării site-ului folosit și sediul central Next Engineers. Furnizorii noștri de email și găzduire le prelucrează în numele nostru."
+      },
+      {
+        "heading": "Cât timp le păstrăm",
+        "body": "Formularele trimise sunt șterse automat la 24 de luni de la trimitere."
+      },
+      {
+        "heading": "Drepturile dvs.",
+        "body": "Puteți cere oricând accesul, corectarea sau ștergerea datelor, contactându-ne la adresa de email afișată pe acest site."
+      }
+    ]
+  }
+}

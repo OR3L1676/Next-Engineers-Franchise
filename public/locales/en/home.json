@@ -1,0 +1,102 @@
+{
+  "Summery": {
+    "header": "Next Engineers Academy - {{city}}",
+    "body": "Next Engineers Academy is now available in {{city}}, inviting children to learn, create, and explore through fun and enriching STEAM experiences.\n\nOur programs combine engineering, science, creativity, technology, and practical thinking within a supportive, positive, and curious environment. At our Brașov center, children enjoy active learning by building, experimenting, and discovering—all in small groups and under the guidance of professional instructors.\n\nVisit the Next Generation Engineers Academy in Brașov and discover our world of learning.",
+    "button": "Reserve an Activity at - Next Engineers"
+  },
+  "Interview": {
+    "header": "Our Approach",
+    "body": [
+      "Method Next Engineers is an experiential learning program for children, based on learning through building, playing, exploring, and experimenting.",
+      "During the activity, children learn in a natural and fun way, and are exposed to the fundamentals of learning - in a simple, practical, and enjoyable manner.",
+      "In every lesson, they build a unique model developed by us. The model illustrates the principles and ideas being taught, allowing the children to understand them through action, experimentation, and discovery."
+    ]
+  },
+  "OurMethodology": {
+    "header": "4 Golden Rules of Our Methodology",
+    "body": "All of our programs are built upon a shared teaching philosophy based on four core principles:",
+    "cards": [
+      {
+        "title": "Independent Learning:",
+        "description": "Independent learning encourages hands-on exploration while engaging children's senses and intuition, helping them connect more deeply with the learning process. For example, everyone learns about gravity in school, but only when you actually see an apple fall from a tree do you intuitively understand that a force is pulling it toward the ground.",
+        "img": "DSC_6388",
+        "color": "#FEDB03"
+      },
+      {
+        "title": "Positive Reinforcement:",
+        "description": "We believe learning becomes enjoyable when children feel confident about themselves. Positive reinforcement—whether through encouragement, recognition, or rewards—builds self-confidence, encourages active participation, and gives children the confidence to ask questions without fear of criticism or failure.",
+        "img": "kidSmile",
+        "color": "#37AEEF"
+      },
+      {
+        "title": "Experiential Learning Through Play and Fun:",
+        "description": "We believe there is a direct connection between enjoyment and effective learning. Our programs encourage children to embrace their natural curiosity to play, explore, and experiment. This approach makes learning more meaningful while nurturing a lifelong love of knowledge.",
+        "img": "faces",
+        "color": "#3BC402"
+      },
+      {
+        "title": "Learning Through the Senses:",
+        "description": "The more senses involved in the learning process, the more engaging and effective the experience becomes. Children learn through observation and interaction with physical models. Our lessons incorporate visual and auditory elements to maximize understanding and retention.",
+        "img": "shavuaz",
+        "color": "#FF0004"
+      }
+    ]
+  },
+  "WeBelive": {
+    "header": "We Believe in Meaningful, Engaging, and Challenging Learning",
+    "body": "We believe in learning through hands-on experience—a process that nurtures a love of learning, enriches the educational journey, and encourages creativity, critical thinking, and independent learning skills. The greatest strength of our programs is their ability to connect with every child, channeling their natural desire to play, build, and create into a powerful tool for meaningful learning.",
+    "image": "weBelieveImage",
+    "video": "https://www.youtube.com/embed/Z-CiJWCAUP8"
+  },
+  "ContactUs": {
+    "header": "Ready to Get Started?",
+    "subHeader": "Join Our Family!",
+    "body": "Contact Us\nNext Engineers Network",
+    "formInputs": [
+      {
+        "label": "First Name",
+        "name": "firstName",
+        "required": true
+      },
+      {
+        "label": "Last Name",
+        "name": "lastName",
+        "required": false
+      },
+      {
+        "label": "Email",
+        "name": "email",
+        "required": true
+      },
+      {
+        "label": "Phone Number",
+        "name": "phoneNumber",
+        "required": true
+      },
+      {
+        "label": "Address",
+        "name": "address",
+        "required": false
+      },
+      {
+        "label": "Message",
+        "name": "message",
+        "required": false
+      }
+    ],
+    "button": "Submit",
+    "email": "Email: {{email}}"
+  },
+  "openingVideo": {
+    "title": "Next Engineers",
+    "city": "{{city}}",
+    "subtitle": "Learning to love to learn",
+    "contactButton": "Contact Us"
+  },
+  "Directory": {
+    "globalTitle": "Where we are",
+    "globalSubtitle": "Choose your country and city",
+    "countryTitle": "Our cities in {{country}}",
+    "countrySubtitle": "Choose your city"
+  }
+}

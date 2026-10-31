@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "Open Next Engineers in your city",
+    "subtitle": "Bring hands-on engineering and STEAM education to the children of your community – with a proven method and a team behind you."
+  },
+  "why": {
+    "title": "Why Next Engineers",
+    "items": [
+      "A proven, experiential method developed by engineers and educators",
+      "Programs for ages 4–11, plus workshops, camps and birthday parties",
+      "A growing international brand that parents and schools trust",
+      "Meaningful work: children who love to learn, build and ask questions"
+    ]
+  },
+  "support": {
+    "title": "What you get",
+    "items": [
+      "Full curriculum, lesson plans and the models kids build",
+      "Initial training and certification for you and your instructors",
+      "Marketing materials and your own local page on this website",
+      "Ongoing pedagogical, business and technical support"
+    ]
+  },
+  "steps": {
+    "title": "How it works",
+    "items": [
+      { "title": "Introductory call", "text": "Tell us about yourself and your city; we explain the model." },
+      { "title": "Meeting & evaluation", "text": "We meet, answer your questions and check the fit together." },
+      { "title": "Agreement & training", "text": "Sign the agreement and complete our training program." },
+      { "title": "Launch", "text": "Open your first groups with our support every step of the way." }
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      { "q": "Do I need an engineering background?", "a": "No. A love of education and working with children matters most; we train you in the method." },
+      { "q": "Do I need my own center?", "a": "Not at the start. Many franchisees begin in partner schools and kindergartens." },
+      { "q": "How much does it cost?", "a": "It depends on the country and city. We discuss the details personally in the introductory call." },
+      { "q": "How long until I can start?", "a": "Usually a few months from the first call to the first groups." }
+    ]
+  },
+  "form": {
+    "title": "Interested? Let's talk",
+    "subtitle": "Leave your details and our franchise team will contact you."
+  }
+}

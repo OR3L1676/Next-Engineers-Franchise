@@ -9,7 +9,7 @@ export const fetchAll = async <T>(endpoint: string): Promise<T[]> => {
 // 🔹 Fetch by ID
 export const fetchById = async <T>(
   endpoint: string,
-  id: number | string
+  id: number | string,
 ): Promise<T> => {
   const res = await apiClient.get(`${endpoint}/${id}`);
   return res.data;
@@ -18,7 +18,7 @@ export const fetchById = async <T>(
 // 🔹 Create
 export const createItem = async <T>(
   endpoint: string,
-  data: Partial<T>
+  data: Partial<T>,
 ): Promise<T> => {
   const res = await apiClient.post(endpoint, data);
   return res.data;
@@ -28,7 +28,7 @@ export const createItem = async <T>(
 export const updateItem = async <T>(
   endpoint: string,
   id: number | string,
-  data: Partial<T>
+  data: Partial<T>,
 ): Promise<T> => {
   const res = await apiClient.put(`${endpoint}/${id}`, data);
   return res.data;
@@ -38,7 +38,7 @@ export const updateItem = async <T>(
 export const patchItem = async <T>(
   endpoint: string,
   id: number | string,
-  data: Partial<T>
+  data: Partial<T>,
 ): Promise<T> => {
   const res = await apiClient.patch(`${endpoint}/${id}`, data);
   return res.data;
@@ -47,7 +47,7 @@ export const patchItem = async <T>(
 // 🔹 Delete
 export const deleteItem = async (
   endpoint: string,
-  id: number | string
+  id: number | string,
 ): Promise<void> => {
   await apiClient.delete(`${endpoint}/${id}`);
 };

@@ -1,0 +1,187 @@
+{
+  "hero": {
+    "franchiseTitle": "Next Engineers {{city}}",
+    "franchiseSubtitle": "Hands-on engineering and STEAM programs for children in {{areas}}",
+    "register": "Register",
+    "contact": "Contact us",
+    "countryTitle": "Next Engineers {{country}}",
+    "countrySubtitle": "Experiential STEAM learning for children across {{country}}",
+    "findCity": "Find your city",
+    "forInstitutions": "For schools & municipalities",
+    "globalTitle": "Find Next Engineers near you",
+    "globalSubtitle": "Hands-on engineering and STEAM programs for children, in cities around the world",
+    "becomeFranchisee": "Open Next Engineers in your city"
+  },
+  "finder": {
+    "country": "Country",
+    "city": "City",
+    "go": "Go"
+  },
+  "programs": {
+    "title": "Our programs in {{city}}",
+    "subtitle": "Choose a program and register your child for a group near you",
+    "ages": "Ages {{range}}",
+    "register": "Register",
+    "book": "Book",
+    "registrationClosed": "Registration closed",
+    "scheduleSoon": "Schedule coming soon – contact us",
+    "availableIn": "Available in:",
+    "comingSoon": "Coming soon",
+    "upcomingDates": "Upcoming dates",
+    "seeAll": "See all programs"
+  },
+  "team": {
+    "title": "Meet the team",
+    "countryTitle": "Our team in {{country}}"
+  },
+  "story": {
+    "franchiseTitle": "About Next Engineers {{city}}",
+    "countryTitle": "Next Engineers in {{country}}"
+  },
+  "locations": {
+    "title": "Where we teach in {{city}}",
+    "directions": "Directions",
+    "kinds": {
+      "own_center": "Our center",
+      "school": "School",
+      "kindergarten": "Kindergarten",
+      "community_center": "Community center",
+      "other": "Location"
+    }
+  },
+  "events": {
+    "title": "Upcoming in {{city}}",
+    "signUp": "Sign up",
+    "kinds": {
+      "camp": "Camp",
+      "open_day": "Open day",
+      "workshop": "Workshop",
+      "other": "Event"
+    }
+  },
+  "testimonials": {
+    "title": "What parents say"
+  },
+  "gallery": {
+    "title": "From our classes"
+  },
+  "partners": {
+    "title": "Our partners"
+  },
+  "stats": {
+    "title": "{{franchiseName}} in numbers"
+  },
+  "contact": {
+    "title": "Contact {{franchiseName}}",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "address": "Address",
+    "floating": "Message us on WhatsApp",
+    "call": "Call us"
+  },
+  "cities": {
+    "title": "Our cities in {{country}}",
+    "subtitle": "Choose your city to see local programs, schedules and contacts",
+    "visit": "Visit {{city}}",
+    "programs": "Programs: {{count}}"
+  },
+  "worldMap": {
+    "title": "Where we are",
+    "subtitle": "Next Engineers runs in these countries and cities"
+  },
+  "offer": {
+    "title": "What we offer",
+    "subtitle": "Programs for every age, from kindergarten to primary school, plus workshops, camps and birthday parties",
+    "programs": "See all programs",
+    "workshops": "See workshops"
+  },
+  "institutions": {
+    "title": "For schools, kindergartens & municipalities",
+    "cta": "Bring Next Engineers to your institution"
+  },
+  "method": {
+    "title": "Our method",
+    "text": "Learning by building, playing, exploring and experimenting – developed by engineers and educators.",
+    "link": "Discover the method"
+  },
+  "franchiseTeaser": {
+    "title": "Open Next Engineers in your city",
+    "countryTitle": "Open Next Engineers in another city in {{country}}",
+    "text": "Join a growing international network of STEAM education centers. We give you the method, the materials, training and ongoing support.",
+    "cta": "Become a franchisee"
+  },
+  "about": {
+    "brandTitle": "About Next Engineers",
+    "brandLink": "Read more about Next Engineers"
+  },
+  "forms": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email",
+    "phone": "Phone",
+    "send": "Send",
+    "sending": "Sending…",
+    "close": "Close",
+    "consent": "I agree that my data will be used to handle this request, as described in the",
+    "privacyLink": "privacy policy",
+    "contactSuccess": "Your message was sent. We'll get back to you soon!",
+    "error": "Something went wrong. Please try again, or contact us by phone.",
+    "registration": {
+      "title": "Register for {{program}}",
+      "bookTitle": "Book {{program}}",
+      "chooseTitle": "Registration request",
+      "program": "Program",
+      "workshop": "Workshop",
+      "group": "Group",
+      "preferredDate": "Preferred date",
+      "parent": "Parent / guardian",
+      "participant": "Child",
+      "participantName": "Child's first name",
+      "participantAge": "Age",
+      "heardFrom": "How did you hear about us?",
+      "notes": "Notes",
+      "success": "Thank you! We received your request and will call you soon to confirm."
+    },
+    "franchise": {
+      "title": "Become a franchisee",
+      "countryOfInterest": "Country",
+      "cityOfInterest": "City you'd like to open in",
+      "background": "Your background (education, experience)",
+      "message": "Message",
+      "success": "Thank you! Our franchise team will contact you soon."
+    },
+    "institution": {
+      "title": "Bring Next Engineers to your institution",
+      "institutionName": "Institution name",
+      "institutionType": "Type",
+      "types": {
+        "school": "School",
+        "kindergarten": "Kindergarten",
+        "municipality": "Municipality",
+        "other": "Other"
+      },
+      "contactRole": "Your role",
+      "city": "City",
+      "childrenCount": "Approx. number of children",
+      "message": "Message",
+      "success": "Thank you! We'll contact you soon."
+    },
+    "errors": {
+      "required": "Required",
+      "name": "Please enter a valid name",
+      "email": "Please enter a valid email",
+      "phone": "Please enter a valid phone number",
+      "text": "Please don't use < or >",
+      "consent": "Please agree to continue",
+      "age": "Please enter a valid age",
+      "group": "Please choose a group",
+      "date": "Please choose a date",
+      "number": "Please enter a number"
+    }
+  },
+  "footer": {
+    "privacy": "Privacy policy",
+    "rights": "© {{year}} Next Engineers. All rights reserved."
+  }
+}

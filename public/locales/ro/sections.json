@@ -1,0 +1,187 @@
+{
+  "hero": {
+    "franchiseTitle": "Next Engineers {{city}}",
+    "franchiseSubtitle": "Programe practice de inginerie și STEAM pentru copii în {{areas}}",
+    "register": "Înscriere",
+    "contact": "Contactați-ne",
+    "countryTitle": "Next Engineers {{country}}",
+    "countrySubtitle": "Învățare STEAM experiențială pentru copii din toată {{country}}",
+    "findCity": "Găsiți orașul dvs.",
+    "forInstitutions": "Pentru școli și primării",
+    "globalTitle": "Găsiți Next Engineers lângă dvs.",
+    "globalSubtitle": "Programe practice de inginerie și STEAM pentru copii, în orașe din întreaga lume",
+    "becomeFranchisee": "Deschideți Next Engineers în orașul dvs."
+  },
+  "finder": {
+    "country": "Țară",
+    "city": "Oraș",
+    "go": "Mergi"
+  },
+  "programs": {
+    "title": "Programele noastre din {{city}}",
+    "subtitle": "Alegeți un program și înscrieți copilul într-o grupă aproape de dvs.",
+    "ages": "Vârste {{range}}",
+    "register": "Înscriere",
+    "book": "Rezervare",
+    "registrationClosed": "Înscrieri închise",
+    "scheduleSoon": "Programul va fi anunțat în curând – contactați-ne",
+    "availableIn": "Disponibil în:",
+    "comingSoon": "În curând",
+    "upcomingDates": "Date apropiate",
+    "seeAll": "Vedeți toate programele"
+  },
+  "team": {
+    "title": "Cunoașteți echipa",
+    "countryTitle": "Echipa noastră din {{country}}"
+  },
+  "story": {
+    "franchiseTitle": "Despre Next Engineers {{city}}",
+    "countryTitle": "Next Engineers în {{country}}"
+  },
+  "locations": {
+    "title": "Unde predăm în {{city}}",
+    "directions": "Indicații",
+    "kinds": {
+      "own_center": "Centrul nostru",
+      "school": "Școală",
+      "kindergarten": "Grădiniță",
+      "community_center": "Centru comunitar",
+      "other": "Locație"
+    }
+  },
+  "events": {
+    "title": "În curând în {{city}}",
+    "signUp": "Înscriere",
+    "kinds": {
+      "camp": "Tabără",
+      "open_day": "Ziua porților deschise",
+      "workshop": "Atelier",
+      "other": "Eveniment"
+    }
+  },
+  "testimonials": {
+    "title": "Ce spun părinții"
+  },
+  "gallery": {
+    "title": "De la cursurile noastre"
+  },
+  "partners": {
+    "title": "Partenerii noștri"
+  },
+  "stats": {
+    "title": "{{franchiseName}} în cifre"
+  },
+  "contact": {
+    "title": "Contactați {{franchiseName}}",
+    "phone": "Telefon",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "address": "Adresă",
+    "floating": "Scrieți-ne pe WhatsApp",
+    "call": "Sunați-ne"
+  },
+  "cities": {
+    "title": "Orașele noastre din {{country}}",
+    "subtitle": "Alegeți orașul pentru a vedea programele, orarul și contactele locale",
+    "visit": "Vizitați {{city}}",
+    "programs": "Programe: {{count}}"
+  },
+  "worldMap": {
+    "title": "Unde suntem",
+    "subtitle": "Next Engineers funcționează în aceste țări și orașe"
+  },
+  "offer": {
+    "title": "Ce oferim",
+    "subtitle": "Programe pentru fiecare vârstă, de la grădiniță la școala primară, plus ateliere, tabere și petreceri aniversare",
+    "programs": "Vedeți toate programele",
+    "workshops": "Vedeți atelierele"
+  },
+  "institutions": {
+    "title": "Pentru școli, grădinițe și primării",
+    "cta": "Aduceți Next Engineers în instituția dvs."
+  },
+  "method": {
+    "title": "Metoda noastră",
+    "text": "Învățare prin construcție, joacă, explorare și experimentare – dezvoltată de ingineri și educatori.",
+    "link": "Descoperiți metoda"
+  },
+  "franchiseTeaser": {
+    "title": "Deschideți Next Engineers în orașul dvs.",
+    "countryTitle": "Deschideți Next Engineers într-un alt oraș din {{country}}",
+    "text": "Alăturați-vă unei rețele internaționale de centre educaționale STEAM aflate în creștere. Vă oferim metoda, materialele, instruirea și sprijin continuu.",
+    "cta": "Deveniți francizat"
+  },
+  "about": {
+    "brandTitle": "Despre Next Engineers",
+    "brandLink": "Aflați mai multe despre Next Engineers"
+  },
+  "forms": {
+    "firstName": "Prenume",
+    "lastName": "Nume",
+    "email": "Email",
+    "phone": "Telefon",
+    "send": "Trimite",
+    "sending": "Se trimite…",
+    "close": "Închide",
+    "consent": "Sunt de acord ca datele mele să fie folosite pentru a răspunde acestei cereri, conform",
+    "privacyLink": "politicii de confidențialitate",
+    "contactSuccess": "Mesajul a fost trimis. Vă vom răspunde în curând!",
+    "error": "A apărut o eroare. Vă rugăm să încercați din nou sau să ne sunați.",
+    "registration": {
+      "title": "Înscriere la {{program}}",
+      "bookTitle": "Rezervare {{program}}",
+      "chooseTitle": "Cerere de înscriere",
+      "program": "Program",
+      "workshop": "Atelier",
+      "group": "Grupă",
+      "preferredDate": "Data preferată",
+      "parent": "Părinte / tutore",
+      "participant": "Copil",
+      "participantName": "Prenumele copilului",
+      "participantAge": "Vârstă",
+      "heardFrom": "Cum ați aflat de noi?",
+      "notes": "Observații",
+      "success": "Vă mulțumim! Am primit cererea și vă vom suna în curând pentru confirmare."
+    },
+    "franchise": {
+      "title": "Deveniți francizat",
+      "countryOfInterest": "Țară",
+      "cityOfInterest": "Orașul în care doriți să deschideți",
+      "background": "Experiența dvs. (studii, profesie)",
+      "message": "Mesaj",
+      "success": "Vă mulțumim! Echipa noastră de francize vă va contacta în curând."
+    },
+    "institution": {
+      "title": "Aduceți Next Engineers în instituția dvs.",
+      "institutionName": "Numele instituției",
+      "institutionType": "Tip",
+      "types": {
+        "school": "Școală",
+        "kindergarten": "Grădiniță",
+        "municipality": "Primărie",
+        "other": "Altele"
+      },
+      "contactRole": "Funcția dvs.",
+      "city": "Oraș",
+      "childrenCount": "Număr aproximativ de copii",
+      "message": "Mesaj",
+      "success": "Vă mulțumim! Vă vom contacta în curând."
+    },
+    "errors": {
+      "required": "Obligatoriu",
+      "name": "Introduceți un nume valid",
+      "email": "Introduceți un email valid",
+      "phone": "Introduceți un număr de telefon valid",
+      "text": "Vă rugăm să nu folosiți < sau >",
+      "consent": "Vă rugăm să fiți de acord pentru a continua",
+      "age": "Introduceți o vârstă validă",
+      "group": "Alegeți o grupă",
+      "date": "Alegeți o dată",
+      "number": "Introduceți un număr"
+    }
+  },
+  "footer": {
+    "privacy": "Politica de confidențialitate",
+    "rights": "© {{year}} Next Engineers. Toate drepturile rezervate."
+  }
+}

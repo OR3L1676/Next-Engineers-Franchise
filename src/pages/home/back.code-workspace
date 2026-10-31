@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"name": "back",
+		"path": "../../../../back"
+	},
+	{
+		"name": "front",
+		"path": "../../.."
+	}
+],
+  "settings": {}
+}

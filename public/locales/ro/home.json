@@ -1,0 +1,102 @@
+{
+  "Summery": {
+    "header": "Academia Next Engineers - {{city}}",
+    "body": "Academia Next Engineers este acum disponibilă și în {{city}}, invitând copiii să învețe, să creeze și să exploreze prin experiențe STEAM distractive și îmbogățitoare.\n\nProgramele noastre combină ingineria, știința, creativitatea, tehnologia și gândirea practică, într-un mediu suportiv, pozitiv și curios. La centrul din Brașov, copiii se bucură de învățare activă, construind, experimentând și descoperind — în grupuri mici și sub îndrumarea unor instructori profesioniști.\n\nVizitați Academia Next Generation Engineers din Brașov și cunoașteți lumea noastră a învățării.",
+    "button": "Rezervați o activitate de la - Next Engineers"
+  },
+  "Interview": {
+    "header": "Metoda noastră",
+    "body": [
+      "Method Next Engineers este un program de învățare experiențială pentru copii, bazat pe învățare prin construire, joacă, explorare și experimentare.",
+      "În timpul activității, copiii învață într-un mod natural și distractiv și sunt expuși fundamentelor învățării - într-un mod simplu, practic și plăcut.",
+      "În fiecare lecție, ei construiesc un model unic dezvoltat de noi. Modelul ilustrează principiile și ideile predate, permițând copiilor să le înțeleagă prin acțiune, experimentare și descoperire."
+    ]
+  },
+  "OurMethodology": {
+    "header": "4 Reguli Aurii ale Metodologiei noastre",
+    "body": "The common ground for all our programs is the teaching methods. Our teaching method is based on four principals:",
+    "cards": [
+      {
+        "title": "Învățare autonomă:",
+        "description": "Învățarea autonomă, care permite experimentarea practică și implică simțurile și intuiția, îi ajută pe copii să se conecteze mai bine cu procesul educațional. De exemplu: cu toții am învățat despre forța gravitației, dar atunci când vedem un măr căzând dintr-un copac, înțelegem intuitiv că există o forță care îl atrage în jos.",
+        "img": "DSC_6388",
+        "color": "#FEDB03"
+      },
+      {
+        "title": "Întăriri pozitive:",
+        "description": "Credem că învățarea devine o experiență plăcută atunci când elevul nostru se simte bine cu el însuși. Atunci când îi lăudăm pe copii, fie prin întărire socială, fie prin recompense materiale, le consolidăm încrederea în sine și îi încurajăm să participe activ, să pună întrebări și să se exprime fără teamă de respingere sau eșec.",
+        "img": "kidSmile",
+        "color": "#37AEEF"
+      },
+      {
+        "title": "Învățare experiențială – prin joc și distracție:",
+        "description": "Credem că plăcerea de a învăța îmbunătățește calitatea educației. De aceea, programele noastre folosesc instinctul natural de joacă al copiilor. Astfel, învățarea devine mai profundă și le cultivă dragostea pentru cunoaștere pe viață.",
+        "img": "faces",
+        "color": "#3BC402"
+      },
+      {
+        "title": "Utilizarea simțurilor:",
+        "description": "Credem că, pe măsură ce sunt implicate mai multe simțuri, intensitatea experienței crește, iar odată cu ea – și eficiența învățării. Copiii din programele noastre învață prin observarea și interacțiunea cu modele fizice. Lecțiile noastre includ elemente vizuale și audio pentru a stimula procesul de învățare.",
+        "img": "shavuaz",
+        "color": "#FF0004"
+      }
+    ]
+  },
+  "WeBelive": {
+    "header": "Credem într-o învățare experimentală, plăcută și provocatoare",
+    "body": "Credem în învățarea prin experimentare – un proces care dezvoltă în copii pasiunea pentru cunoaștere, îmbogățește experiența de învățare și le stimulează creativitatea, gândirea critică și capacitatea de a învăța autonom. Particularitatea programului nostru constă în faptul că reușește să „atingă” fiecare elev, valorificând dorința naturală a copiilor de a se juca, construi și crea, transformând acest impuls într-un instrument de integrare a conținuturilor educaționale și a abilităților de gândire.",
+    "image": "weBelieveImage",
+    "video": "https://www.youtube.com/embed/YrQUX0WZO1k"
+  },
+  "ContactUs": {
+    "header": "Deci, ce mai aștepți? Hai să începem!",
+    "subHeader": "Alătură-te familiei noastre!",
+    "body": "Contactați-ne \n Rețeaua Inginerii Generației Viitoare",
+    "formInputs": [
+      {
+        "label": "Prenume",
+        "name": "firstName",
+        "required": true
+      },
+      {
+        "label": "Nume",
+        "name": "lastName",
+        "required": false
+      },
+      {
+        "label": "Adresă de email",
+        "name": "email",
+        "required": true
+      },
+      {
+        "label": "Telefon",
+        "name": "phoneNumber",
+        "required": true
+      },
+      {
+        "label": "Adresă",
+        "name": "address",
+        "required": false
+      },
+      {
+        "label": "Mesaj",
+        "name": "message",
+        "required": false
+      }
+    ],
+    "button": "Trimiteți",
+    "email": "Email: {{email}}"
+  },
+  "openingVideo": {
+    "title": "Viitorii Ingineri",
+    "city": "{{city}}",
+    "subtitle": "Învățăm să iubim să învățăm",
+    "contactButton": "Contactați-ne"
+  },
+  "Directory": {
+    "globalTitle": "Unde suntem",
+    "globalSubtitle": "Alegeți țara și orașul",
+    "countryTitle": "Orașele noastre din {{country}}",
+    "countrySubtitle": "Alegeți orașul"
+  }
+}
