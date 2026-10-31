@@ -22,6 +22,11 @@ const getJson = async (path) => {
     signal: AbortSignal.timeout(TIMEOUT_MS),
   });
   if (!response.ok) throw new Error(`GET ${path} → HTTP ${response.status}`);
+  // Example content (the /ro/demo franchise, rows flagged isExample) is for
+  // local development only; it must never be committed or bundled
+  if (response.headers.get("x-example-data") === "shown") {
+    throw new Error("the backend is showing example data (SHOW_EXAMPLE_DATA=true)");
+  }
   return response.json();
 };
 

@@ -56,7 +56,7 @@
       {
         "label": "שם פרטי",
         "name": "firstName",
-        "required": false
+        "required": true
       },
       {
         "label": "שם משפחה",

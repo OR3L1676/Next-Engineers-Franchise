@@ -4,7 +4,17 @@ import HttpBackend from "i18next-http-backend";
 import type { SiteVariables } from "../api/sites";
 
 // Every namespace in public/locales, loaded together so pages never wait for one
-const NAMESPACES = ["navbar", "home", "plans", "workshop", "about-us", "contact"];
+const NAMESPACES = [
+  "navbar",
+  "home",
+  "plans",
+  "workshop",
+  "about-us",
+  "contact",
+  "sections",
+  "franchisee",
+  "legal",
+];
 
 // {{city}}, {{franchiseName}}… for the current site, per language
 let siteVariables: Record<string, SiteVariables> = {};

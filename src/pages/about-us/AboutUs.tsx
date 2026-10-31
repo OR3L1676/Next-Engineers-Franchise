@@ -1,111 +1,54 @@
-import { useState } from "react";
-import { Box, Typography, Button } from "@mui/material";
+import { Box } from "@mui/material";
+import PartnersSection from "../../components/sections/PartnersSection";
+import StorySection from "../../components/sections/StorySection";
+import TeamSection from "../../components/sections/TeamSection";
+import { useLocalize } from "../../sites/useLocalize";
+import { useSite } from "../../sites/useSite";
 import ContactUsPage from "../home/contact-us/ContactUsPage";
-import { useTranslation } from "react-i18next";
-import PartContainer from "../../components/PartContainer";
+import Interview from "../home/Interview";
+import OurMethodology from "../home/OurMethodology";
+import WeBelive from "../home/WeBelive";
+import BrandAbout from "./BrandAbout";
 
+// About, per level:
+//  global    → the brand story + the full methodology
+//  country   → the country's story, team and partners
+//  franchise → "About Next Engineers" + "About Next Engineers {{city}}"
 const AboutUs = () => {
-  const { t } = useTranslation("about-us");
-  const header = t("header");
-  const body = t("body");
-
-  const [expanded, setExpanded] = useState(false);
+  const { level, sections } = useSite();
+  const localize = useLocalize();
+  // A country without its own story still gets the brand text
+  const countryHasStory = !!localize(sections.texts.story);
 
   return (
-    <PartContainer backgroundType="primary" padding={"0px"}>
-      <Box
-        sx={{
-          display: "grid",
-          gridTemplateColumns: "1fr",
-          gridTemplateRows: "auto auto",
-          marginBottom: "40px",
-        }}
-      >
-        <Box
-          sx={{
-            display: "flex",
-            flexDirection: "column",
-            justifyContent: "center",
-            alignItems: "center",
-            padding: { xs: "30px 20px", md: "50px 30px" },
-            gap: "10px",
-          }}
-        >
-          <Typography
-            variant="h2"
-            color="primary.contrastText"
-            sx={{
-              width: "min(80%, 1000px)",
-              textShadow: "1px 1px 3px rgba(0, 0, 0, 0.4)",
-              textAlign: "left",
-            }}
-          >
-            {header}
-          </Typography>
-
-          <Typography
-            variant="body2"
-            color="primary.contrastText"
-            sx={{
-              width: "min(80%, 1000px)",
-              textShadow: "1px 1px 3px rgba(0,0,0,0.4)",
-
-              // Only shorten on mobile
-              display: {
-                xs: "-webkit-box",
-                sm: "block",
-              },
-              WebkitBoxOrient: "vertical",
-              WebkitLineClamp: {
-                xs: expanded ? "unset" : 4,
-                sm: "unset",
-              },
-              overflow: {
-                xs: expanded ? "visible" : "hidden",
-                sm: "visible",
-              },
-
-              textAlign: {
-                xs: "left",
-                sm: "justify",
-              },
-            }}
-          >
-            {body}
-          </Typography>
-
-          {/* Button only appears on phone */}
-          <Button
-            onClick={() => setExpanded((prev) => !prev)}
-            sx={{
-              display: { xs: "inline-flex", sm: "none" },
-              alignSelf: "flex-start",
-              ml: { xs: "10%", sm: 0 },
-              mt: 1,
-
-              color: "primary.contrastText",
-              borderColor: "primary.contrastText",
-
-              textTransform: "none",
-              fontWeight: 600,
-              borderRadius: "20px",
-              px: 2.5,
-
-              "&:hover": {
-                backgroundColor: "rgba(255,255,255,0.1)",
-              },
-            }}
-            variant="outlined"
-          >
-            {expanded ? "Read less" : "Read more"}
-          </Button>
-        </Box>
-      </Box>
-
-      <Box sx={{ gridColumn: "-1 / 1", bgcolor: "white" }}>
+    <Box sx={{ width: "100%" }}>
+      {level === "global" && (
+        <>
+          <BrandAbout />
+          <Interview />
+          <OurMethodology />
+          <WeBelive />
+        </>
+      )}
+      {level === "country" && (
+        <>
+          {!countryHasStory && <BrandAbout />}
+          <StorySection />
+          <TeamSection />
+          <PartnersSection />
+        </>
+      )}
+      {level === "franchise" && (
+        <>
+          <BrandAbout />
+          <StorySection />
+          <TeamSection />
+        </>
+      )}
+      <Box sx={{ bgcolor: "white" }}>
         <ContactUsPage />
       </Box>
-    </PartContainer>
+    </Box>
   );
 };
 

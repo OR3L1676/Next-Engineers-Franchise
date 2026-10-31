@@ -1,0 +1,187 @@
+{
+  "hero": {
+    "franchiseTitle": "מהנדסי הדור הבא {{city}}",
+    "franchiseSubtitle": "תוכניות הנדסה ו-STEAM מעשיות לילדים ב{{areas}}",
+    "register": "הרשמה",
+    "contact": "צרו קשר",
+    "countryTitle": "מהנדסי הדור הבא {{country}}",
+    "countrySubtitle": "למידת STEAM חווייתית לילדים בכל רחבי {{country}}",
+    "findCity": "מצאו את העיר שלכם",
+    "forInstitutions": "לבתי ספר ולרשויות",
+    "globalTitle": "מצאו את מהנדסי הדור הבא לידכם",
+    "globalSubtitle": "תוכניות הנדסה ו-STEAM מעשיות לילדים, בערים ברחבי העולם",
+    "becomeFranchisee": "פתחו את מהנדסי הדור הבא בעיר שלכם"
+  },
+  "finder": {
+    "country": "מדינה",
+    "city": "עיר",
+    "go": "המשך"
+  },
+  "programs": {
+    "title": "התוכניות שלנו ב{{city}}",
+    "subtitle": "בחרו תוכנית ורשמו את ילדכם לקבוצה קרובה אליכם",
+    "ages": "גילאי {{range}}",
+    "register": "הרשמה",
+    "book": "הזמנה",
+    "registrationClosed": "ההרשמה סגורה",
+    "scheduleSoon": "מערכת השעות תפורסם בקרוב – צרו קשר",
+    "availableIn": "זמין ב:",
+    "comingSoon": "בקרוב",
+    "upcomingDates": "מועדים קרובים",
+    "seeAll": "לכל התוכניות"
+  },
+  "team": {
+    "title": "הכירו את הצוות",
+    "countryTitle": "הצוות שלנו ב{{country}}"
+  },
+  "story": {
+    "franchiseTitle": "על מהנדסי הדור הבא {{city}}",
+    "countryTitle": "מהנדסי הדור הבא ב{{country}}"
+  },
+  "locations": {
+    "title": "איפה אנחנו מלמדים ב{{city}}",
+    "directions": "הוראות הגעה",
+    "kinds": {
+      "own_center": "המרכז שלנו",
+      "school": "בית ספר",
+      "kindergarten": "גן ילדים",
+      "community_center": "מתנ\"ס",
+      "other": "מיקום"
+    }
+  },
+  "events": {
+    "title": "בקרוב ב{{city}}",
+    "signUp": "הרשמה",
+    "kinds": {
+      "camp": "קייטנה",
+      "open_day": "יום פתוח",
+      "workshop": "סדנה",
+      "other": "אירוע"
+    }
+  },
+  "testimonials": {
+    "title": "מה ההורים אומרים"
+  },
+  "gallery": {
+    "title": "מהשיעורים שלנו"
+  },
+  "partners": {
+    "title": "השותפים שלנו"
+  },
+  "stats": {
+    "title": "{{franchiseName}} במספרים"
+  },
+  "contact": {
+    "title": "צרו קשר עם {{franchiseName}}",
+    "phone": "טלפון",
+    "whatsapp": "וואטסאפ",
+    "email": "אימייל",
+    "address": "כתובת",
+    "floating": "כתבו לנו בוואטסאפ",
+    "call": "התקשרו אלינו"
+  },
+  "cities": {
+    "title": "הערים שלנו ב{{country}}",
+    "subtitle": "בחרו עיר כדי לראות תוכניות, מערכת שעות ופרטי קשר מקומיים",
+    "visit": "לאתר {{city}}",
+    "programs": "תוכניות: {{count}}"
+  },
+  "worldMap": {
+    "title": "איפה אנחנו",
+    "subtitle": "מהנדסי הדור הבא פועלים במדינות ובערים האלה"
+  },
+  "offer": {
+    "title": "מה אנחנו מציעים",
+    "subtitle": "תוכניות לכל גיל, מהגן ועד בית הספר היסודי, וגם סדנאות, קייטנות וימי הולדת",
+    "programs": "לכל התוכניות",
+    "workshops": "לסדנאות"
+  },
+  "institutions": {
+    "title": "לבתי ספר, גנים ורשויות",
+    "cta": "הביאו את מהנדסי הדור הבא למוסד שלכם"
+  },
+  "method": {
+    "title": "השיטה שלנו",
+    "text": "למידה דרך בנייה, משחק, חקירה וניסוי – פותחה על ידי מהנדסים ואנשי חינוך.",
+    "link": "גלו את השיטה"
+  },
+  "franchiseTeaser": {
+    "title": "פתחו את מהנדסי הדור הבא בעיר שלכם",
+    "countryTitle": "פתחו את מהנדסי הדור הבא בעיר נוספת ב{{country}}",
+    "text": "הצטרפו לרשת בינלאומית צומחת של מרכזי חינוך STEAM. אנחנו נותנים לכם את השיטה, החומרים, ההכשרה וליווי שוטף.",
+    "cta": "הצטרפו כזכיינים"
+  },
+  "about": {
+    "brandTitle": "על מהנדסי הדור הבא",
+    "brandLink": "עוד על מהנדסי הדור הבא"
+  },
+  "forms": {
+    "firstName": "שם פרטי",
+    "lastName": "שם משפחה",
+    "email": "אימייל",
+    "phone": "טלפון",
+    "send": "שליחה",
+    "sending": "שולח…",
+    "close": "סגירה",
+    "consent": "אני מסכים/ה שהפרטים שלי ישמשו לטיפול בפנייה זו, כמתואר ב",
+    "privacyLink": "מדיניות הפרטיות",
+    "contactSuccess": "ההודעה נשלחה. נחזור אליכם בקרוב!",
+    "error": "משהו השתבש. נסו שוב או התקשרו אלינו.",
+    "registration": {
+      "title": "הרשמה ל{{program}}",
+      "bookTitle": "הזמנת {{program}}",
+      "chooseTitle": "בקשת הרשמה",
+      "program": "תוכנית",
+      "workshop": "סדנה",
+      "group": "קבוצה",
+      "preferredDate": "תאריך מועדף",
+      "parent": "הורה / אפוטרופוס",
+      "participant": "ילד/ה",
+      "participantName": "שם פרטי של הילד/ה",
+      "participantAge": "גיל",
+      "heardFrom": "איך שמעתם עלינו?",
+      "notes": "הערות",
+      "success": "תודה! קיבלנו את הבקשה ונתקשר בקרוב לאישור."
+    },
+    "franchise": {
+      "title": "הצטרפו כזכיינים",
+      "countryOfInterest": "מדינה",
+      "cityOfInterest": "העיר שבה תרצו לפתוח",
+      "background": "הרקע שלכם (השכלה, ניסיון)",
+      "message": "הודעה",
+      "success": "תודה! צוות הזכיינות שלנו ייצור איתכם קשר בקרוב."
+    },
+    "institution": {
+      "title": "הביאו את מהנדסי הדור הבא למוסד שלכם",
+      "institutionName": "שם המוסד",
+      "institutionType": "סוג",
+      "types": {
+        "school": "בית ספר",
+        "kindergarten": "גן ילדים",
+        "municipality": "רשות מקומית",
+        "other": "אחר"
+      },
+      "contactRole": "התפקיד שלכם",
+      "city": "עיר",
+      "childrenCount": "מספר ילדים משוער",
+      "message": "הודעה",
+      "success": "תודה! ניצור איתכם קשר בקרוב."
+    },
+    "errors": {
+      "required": "שדה חובה",
+      "name": "נא להזין שם תקין",
+      "email": "נא להזין אימייל תקין",
+      "phone": "נא להזין מספר טלפון תקין",
+      "text": "נא לא להשתמש ב- < או >",
+      "consent": "נא לאשר כדי להמשיך",
+      "age": "נא להזין גיל תקין",
+      "group": "נא לבחור קבוצה",
+      "date": "נא לבחור תאריך",
+      "number": "נא להזין מספר"
+    }
+  },
+  "footer": {
+    "privacy": "מדיניות פרטיות",
+    "rights": "© {{year}} מהנדסי הדור הבא. כל הזכויות שמורות."
+  }
+}

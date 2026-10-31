@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "Deschideți Next Engineers în orașul dvs.",
+    "subtitle": "Aduceți educația practică de inginerie și STEAM copiilor din comunitatea dvs. – cu o metodă dovedită și o echipă alături de dvs."
+  },
+  "why": {
+    "title": "De ce Next Engineers",
+    "items": [
+      "O metodă experiențială dovedită, dezvoltată de ingineri și educatori",
+      "Programe pentru vârste 4–11 ani, plus ateliere, tabere și petreceri aniversare",
+      "Un brand internațional în creștere, în care părinții și școlile au încredere",
+      "O muncă cu sens: copii care iubesc să învețe, să construiască și să pună întrebări"
+    ]
+  },
+  "support": {
+    "title": "Ce primiți",
+    "items": [
+      "Curriculum complet, planuri de lecție și modelele construite de copii",
+      "Instruire inițială și certificare pentru dvs. și instructorii dvs.",
+      "Materiale de marketing și pagina dvs. locală pe acest site",
+      "Sprijin pedagogic, de afaceri și tehnic continuu"
+    ]
+  },
+  "steps": {
+    "title": "Cum funcționează",
+    "items": [
+      { "title": "Discuție introductivă", "text": "Ne spuneți despre dvs. și orașul dvs.; vă explicăm modelul." },
+      { "title": "Întâlnire și evaluare", "text": "Ne întâlnim, vă răspundem la întrebări și verificăm împreună potrivirea." },
+      { "title": "Contract și instruire", "text": "Semnați contractul și parcurgeți programul nostru de instruire." },
+      { "title": "Lansare", "text": "Deschideți primele grupe, cu sprijinul nostru la fiecare pas." }
+    ]
+  },
+  "faq": {
+    "title": "Întrebări frecvente",
+    "items": [
+      { "q": "Am nevoie de studii de inginerie?", "a": "Nu. Contează cel mai mult pasiunea pentru educație și pentru lucrul cu copiii; vă instruim noi în metodă." },
+      { "q": "Am nevoie de un centru propriu?", "a": "Nu la început. Mulți francizați încep în școli și grădinițe partenere." },
+      { "q": "Cât costă?", "a": "Depinde de țară și oraș. Discutăm detaliile personal, în discuția introductivă." },
+      { "q": "Cât durează până pot începe?", "a": "De obicei câteva luni de la prima discuție până la primele grupe." }
+    ]
+  },
+  "form": {
+    "title": "Vă interesează? Să vorbim",
+    "subtitle": "Lăsați-ne datele și echipa noastră de francize vă va contacta."
+  }
+}
